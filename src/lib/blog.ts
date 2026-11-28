@@ -1,8 +1,5 @@
 import "server-only";
 
-import fs from "node:fs";
-import path from "node:path";
-
 import matter from "gray-matter";
 import { remark } from "remark";
 import html from "remark-html";
@@ -15,7 +12,7 @@ import {
 import { getArticleSlug } from "@/lib/article-registry";
 import { CONTENT_FALLBACK_LOCALE, mayUseEnglishContentFallback } from "@/lib/i18n-fallback";
 import { BLOG_LOCALES, type Locale } from "@/lib/i18n-config";
-import { resolveContentDir } from "@/lib/resolve-content-dir";
+import { listContentSlugs, readContentFile } from "@/lib/content-store";
 
 export interface BlogPostSchemaHowTo {
   name: string;
@@ -38,28 +35,13 @@ export interface BlogPost {
   contentMarkdown: string;
 }
 
-let blogContentDir: string | undefined;
-
-function getBlogContentDir(): string {
-  if (blogContentDir) {
-    try {
-      if (fs.existsSync(blogContentDir)) return blogContentDir;
-    } catch {
-      blogContentDir = undefined;
-    }
-  }
-  blogContentDir = resolveContentDir("blog", import.meta.url);
-  return blogContentDir;
-}
-
 async function readPostFile(
   contentLocale: Locale,
   slug: string,
 ): Promise<{ data: Record<string, unknown>; contentHtml: string; content: string } | null> {
-  const filePath = path.join(getBlogContentDir(), contentLocale, `${slug}.mdx`);
-  if (!fs.existsSync(filePath)) return null;
+  const raw = readContentFile("blog", contentLocale, slug);
+  if (raw === null) return null;
 
-  const raw = fs.readFileSync(filePath, "utf8");
   const { data, content } = matter(raw);
   const processed = await remark().use(html).process(content);
   return { data, contentHtml: processed.toString(), content };
@@ -124,13 +106,7 @@ async function parsePost(locale: Locale, slug: string): Promise<BlogPost | null>
 export async function getBlogPosts(locale: Locale): Promise<BlogPost[]> {
   if (!BLOG_LOCALES.includes(locale)) return [];
 
-  const dir = path.join(getBlogContentDir(), locale);
-  if (!fs.existsSync(dir)) return [];
-
-  const slugs = fs
-    .readdirSync(dir)
-    .filter((f) => f.endsWith(".mdx"))
-    .map((f) => f.replace(/\.mdx$/, ""));
+  const slugs = listContentSlugs("blog", locale);
 
   const posts = await Promise.all(slugs.map((slug) => parsePost(locale, slug)));
   return posts
@@ -145,12 +121,8 @@ export async function getBlogPost(locale: Locale, slug: string): Promise<BlogPos
 export function getAllBlogSlugs(): { locale: Locale; slug: string }[] {
   const result: { locale: Locale; slug: string }[] = [];
   for (const locale of BLOG_LOCALES) {
-    const dir = path.join(getBlogContentDir(), locale);
-    if (!fs.existsSync(dir)) continue;
-    for (const file of fs.readdirSync(dir)) {
-      if (file.endsWith(".mdx")) {
-        result.push({ locale, slug: file.replace(/\.mdx$/, "") });
-      }
+    for (const slug of listContentSlugs("blog", locale)) {
+      result.push({ locale, slug });
     }
   }
   return result;
@@ -158,8 +130,8 @@ export function getAllBlogSlugs(): { locale: Locale; slug: string }[] {
 
 /** Front-matter `date` of a post, for sitemap `lastModified`. */
 export function getBlogPostDate(locale: Locale, slug: string): string | undefined {
-  const filePath = path.join(getBlogContentDir(), locale, `${slug}.mdx`);
-  if (!fs.existsSync(filePath)) return undefined;
-  const { data } = matter(fs.readFileSync(filePath, "utf8"));
+  const raw = readContentFile("blog", locale, slug);
+  if (raw === null) return undefined;
+  const { data } = matter(raw);
   return typeof data.date === "string" ? data.date : undefined;
 }

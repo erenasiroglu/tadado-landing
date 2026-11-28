@@ -3,7 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "content:manifest": "node scripts/build-content-manifest.mjs",
+    "prebuild": "node scripts/build-content-manifest.mjs",
     "build": "next build",
+    "predev": "node scripts/build-content-manifest.mjs",
     "dev": "next dev",
     "start": "next start",
     "lint": "eslint",

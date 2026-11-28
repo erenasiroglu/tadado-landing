@@ -17,10 +17,6 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
   },
   skipTrailingSlashRedirect: true,
-  // OpenNext on Workers: bundle content/ for every server route that reads blog/legal MDX (fs).
-  outputFileTracingIncludes: {
-    "*": ["./content/**/*"],
-  },
   async redirects() {
     return [
       {

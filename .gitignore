@@ -51,3 +51,6 @@ next-env.d.ts
 .wrangler
 .dev.vars*
 !.dev.vars.example
+
+# generated from content/ by scripts/build-content-manifest.mjs
+/src/generated/

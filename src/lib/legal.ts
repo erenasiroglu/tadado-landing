@@ -1,31 +1,14 @@
 import "server-only";
 
-import fs from "node:fs";
-import path from "node:path";
-
 import matter from "gray-matter";
 import { remark } from "remark";
 import html from "remark-html";
 
 import { CONTENT_FALLBACK_LOCALE, mayUseEnglishContentFallback } from "@/lib/i18n-fallback";
 import { LOCALES, type Locale } from "@/lib/i18n-config";
-import { resolveContentDir } from "@/lib/resolve-content-dir";
+import { readContentFile } from "@/lib/content-store";
 
 export type LegalPageId = "terms-of-use" | "privacy-policy";
-
-let legalContentDir: string | undefined;
-
-function getLegalContentDir(): string {
-  if (legalContentDir) {
-    try {
-      if (fs.existsSync(legalContentDir)) return legalContentDir;
-    } catch {
-      legalContentDir = undefined;
-    }
-  }
-  legalContentDir = resolveContentDir("legal", import.meta.url);
-  return legalContentDir;
-}
 
 export interface LegalPage {
   id: LegalPageId;
@@ -40,16 +23,12 @@ export async function getLegalPage(
   locale: Locale,
   id: LegalPageId,
 ): Promise<LegalPage | null> {
-  const contentDir = getLegalContentDir();
-  const localized = path.join(contentDir, locale, `${id}.mdx`);
-  let filePath = localized;
-  if (!fs.existsSync(filePath)) {
-    if (!mayUseEnglishContentFallback(locale)) return null;
-    filePath = path.join(contentDir, CONTENT_FALLBACK_LOCALE, `${id}.mdx`);
+  let raw = readContentFile("legal", locale, id);
+  if (raw === null && mayUseEnglishContentFallback(locale)) {
+    raw = readContentFile("legal", CONTENT_FALLBACK_LOCALE, id);
   }
-  if (!fs.existsSync(filePath)) return null;
+  if (raw === null) return null;
 
-  const raw = fs.readFileSync(filePath, "utf8");
   const { data, content } = matter(raw);
   const processed = await remark().use(html).process(content);
 

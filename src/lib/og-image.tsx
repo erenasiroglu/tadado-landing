@@ -1,7 +1,6 @@
-import { readFile } from "node:fs/promises";
-import { join } from "node:path";
-
 import { ImageResponse } from "next/og";
+
+import { getBundledAsset } from "@/lib/content-store";
 
 export const OG_SIZE = { width: 1200, height: 630 };
 
@@ -20,11 +19,10 @@ interface OgCopy {
 }
 
 export async function renderOgImage(copy: OgCopy) {
-  const [icon, poppins500, poppins800] = await Promise.all([
-    readFile(join(process.cwd(), "public/images/tadado-og-icon.png")),
-    readFile(join(process.cwd(), "src/assets/fonts/Poppins-500.ttf")),
-    readFile(join(process.cwd(), "src/assets/fonts/Poppins-800.ttf")),
-  ]);
+  // Bundled at build time: no filesystem on Cloudflare Workers.
+  const icon = getBundledAsset("ogIcon");
+  const poppins500 = getBundledAsset("poppins500");
+  const poppins800 = getBundledAsset("poppins800");
   const iconSrc = `data:image/png;base64,${icon.toString("base64")}`;
 
   return new ImageResponse(
