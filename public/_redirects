@@ -1,0 +1,6 @@
+# https://developers.cloudflare.com/workers/static-assets/redirects
+# Served from static assets, so these never run the Worker. Keep next.config.ts redirects in sync.
+/terms-of-use /en/terms-of-use 301
+/privacy-policy /en/privacy-policy 301
+/tr/blog/tabu-nasil-oynanir /tr/blog/yasakli-kelimeler-nasil-oynanir 301
+/en/blog/how-to-play-charades-heads-up /en/blog/how-to-play-heads-up 301

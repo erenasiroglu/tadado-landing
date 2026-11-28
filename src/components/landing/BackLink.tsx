@@ -1,5 +1,5 @@
 import { ChevronLeft } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 interface BackLinkProps {
   href: string;

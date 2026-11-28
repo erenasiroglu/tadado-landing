@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import { BRAND } from "@/lib/brand";
 import { localeHref, type Dictionary, type Locale } from "@/lib/i18n";

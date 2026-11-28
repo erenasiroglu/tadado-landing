@@ -9,12 +9,13 @@ const nextConfig: NextConfig = {
     root,
   },
   experimental: {
-    // Inline the (small) global CSS into the HTML so it no longer blocks first paint.
-    inlineCss: true,
     optimizePackageImports: ["motion"],
   },
   images: {
-    formats: ["image/avif", "image/webp"],
+    // Cloudflare Free plan: optimized images go through the Worker
+    // (/_next/image), and each one counts toward the 100k requests/day limit.
+    // Serve files from public/ as static assets instead; keep them pre-sized.
+    unoptimized: true,
   },
   skipTrailingSlashRedirect: true,
   async redirects() {

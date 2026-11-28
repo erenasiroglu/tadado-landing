@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import { localeHref, type Locale } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
@@ -14,7 +14,7 @@ export function BrandLockup({ locale, className, href = true }: BrandLockupProps
   const content = (
     <>
       <Image
-        src="/images/tadado_icon.png"
+        src="/images/tadado-icon-160.png"
         alt=""
         width={40}
         height={40}

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 import { Mail, Share2, Video } from "lucide-react";
 
 import { MotionLink } from "@/components/motion/MotionLink";

@@ -37,7 +37,7 @@ export function ComparisonTable({
             <th scope="col" className="bg-lilac/60 px-2 pt-5 pb-4 sm:px-4">
               <span className="flex flex-col items-center gap-2 sm:flex-row sm:justify-center">
                 <Image
-                  src="/images/tadado_icon.png"
+                  src="/images/tadado-icon-160.png"
                   alt=""
                   width={28}
                   height={28}

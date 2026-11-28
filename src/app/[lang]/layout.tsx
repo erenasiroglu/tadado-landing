@@ -1,7 +1,6 @@
 import type { Viewport } from "next";
 import { Poppins } from "next/font/google";
 import { notFound } from "next/navigation";
-import { Analytics } from "@vercel/analytics/next";
 
 import { AnalyticsScripts } from "@/components/analytics/AnalyticsScripts";
 import { MotionProvider } from "@/components/motion/MotionProvider";
@@ -78,7 +77,6 @@ export default async function LangLayout({
         <MotionProvider>
           <TooltipProvider>{children}</TooltipProvider>
         </MotionProvider>
-        <Analytics />
       </body>
     </html>
   );

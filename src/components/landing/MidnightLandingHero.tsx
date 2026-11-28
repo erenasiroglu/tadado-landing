@@ -1,7 +1,7 @@
 "use client";
 
 import { Ban, Fingerprint, Smartphone, Sparkles } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import { SectionViewTracker } from "@/components/analytics/SectionViewTracker";
 import { ForbiddenWordsScreen } from "@/components/landing/device/ForbiddenWordsScreen";

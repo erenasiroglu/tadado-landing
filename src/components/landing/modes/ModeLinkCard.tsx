@@ -1,5 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 /** Card linking to one game mode page, used on the modes hub and in "more ways to play". */
 export function ModeLinkCard({

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import { SectionViewTracker } from "@/components/analytics/SectionViewTracker";
 import { buttonVariants } from "@/components/ui/button";

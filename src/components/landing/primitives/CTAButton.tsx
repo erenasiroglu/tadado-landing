@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import { TrackedOutboundLink } from "@/components/analytics/TrackedOutboundLink";
 import { buttonVariants } from "@/components/ui/button";

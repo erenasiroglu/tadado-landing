@@ -1,5 +1,5 @@
 import { Check, ChevronDown } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import { Tag } from "@/components/brand/tag";
 import {

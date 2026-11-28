@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import { StoreButtons } from "@/components/landing/primitives/StoreButton";
 import { BRAND } from "@/lib/brand";
@@ -49,7 +49,7 @@ export function Footer({ locale, dict }: FooterProps) {
           <div className="max-w-sm">
             <div className="flex items-center gap-2">
               <Image
-                src="/images/tadado_icon.png"
+                src="/images/tadado-icon-160.png"
                 alt=""
                 width={32}
                 height={32}

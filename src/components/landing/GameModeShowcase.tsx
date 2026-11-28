@@ -3,7 +3,7 @@
 import { ChevronRight } from "lucide-react";
 import { Fragment, useRef, useState } from "react";
 import { AnimatePresence, m, useReducedMotion } from "motion/react";
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import { ModeDeviceStage } from "@/components/landing/device/ModeDeviceStage";
 import { buttonVariants } from "@/components/ui/button";

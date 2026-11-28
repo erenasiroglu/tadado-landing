@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 import { HelpCircle, Mail, Shield, ShoppingBag, Wrench } from "lucide-react";
 
 import { BRAND } from "@/lib/brand";

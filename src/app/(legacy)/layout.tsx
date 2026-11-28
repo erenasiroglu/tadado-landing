@@ -1,6 +1,5 @@
 import { Poppins } from "next/font/google";
 import type { Metadata } from "next";
-import { Analytics } from "@vercel/analytics/next";
 
 import { AnalyticsScripts } from "@/components/analytics/AnalyticsScripts";
 import { AttributionProvider } from "@/components/analytics/AttributionProvider";
@@ -36,7 +35,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <AnalyticsScripts />
         <AttributionProvider />
         <TooltipProvider>{children}</TooltipProvider>
-        <Analytics />
       </body>
     </html>
   );

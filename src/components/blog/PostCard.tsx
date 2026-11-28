@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import type { BlogPost } from "@/lib/blog";
 import { localeHref, type Locale } from "@/lib/i18n";

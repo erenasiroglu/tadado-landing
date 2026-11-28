@@ -1,4 +1,4 @@
-import { notFound, redirect } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import type { Metadata } from "next";
 
 import { getBlogPost } from "@/lib/blog";
@@ -46,8 +46,8 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
 
   const blogPost = await getBlogPost(locale, slug);
   if (blogPost) {
-    redirect(localeHref(locale, `blog/${slug}`));
+    permanentRedirect(localeHref(locale, `blog/${slug}`));
   }
 
-  redirect(localeHref(locale, "guides"));
+  permanentRedirect(localeHref(locale, "guides"));
 }

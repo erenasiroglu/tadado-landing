@@ -1,5 +1,5 @@
 import { CreditCard, Gift, HeartHandshake, UserRound } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import { localeHref, type Dictionary, type Locale } from "@/lib/i18n";
 

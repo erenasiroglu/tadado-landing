@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 import { Ban, ChevronRight, Fingerprint, Ghost, Menu, Smartphone, Sparkles, type LucideIcon } from "lucide-react";
 
 import { MobileStoreDownloadCta } from "@/components/landing/primitives/MobileStoreDownloadCta";
@@ -113,7 +113,7 @@ export function MobileNavSheet({ locale, dict }: MobileNavSheetProps) {
       >
         <div className="flex shrink-0 items-center gap-3 border-b border-border px-5 py-4 pr-14">
           <Image
-            src="/images/tadado_icon.png"
+            src="/images/tadado-icon-160.png"
             alt=""
             width={40}
             height={40}

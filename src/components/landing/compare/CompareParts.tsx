@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import type { DownloadSource } from "@/lib/analytics-events";
 import type { Dictionary, Locale } from "@/lib/i18n";
@@ -68,7 +68,7 @@ export function VersusCard({ game, dict }: { game: string; dict: Dictionary }) {
     <div className="relative grid grid-cols-2 gap-3 sm:gap-4">
       <div className="flex aspect-[5/6] flex-col sm:aspect-[4/5] justify-between rounded-lg surface-obsidian p-5 sm:p-6">
         <Image
-          src="/images/tadado_icon.png"
+          src="/images/tadado-icon-160.png"
           alt=""
           width={72}
           height={72}

@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import { PostCta } from "@/components/blog/PostCta";
 import { Footer } from "@/components/landing/Footer";

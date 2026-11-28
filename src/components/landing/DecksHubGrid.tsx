@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import { buildDeckOverlayStyle, DECK_CARD_CONFIGS } from "@/lib/deck-cards";
 import { SEO_DECK_KEYS } from "@/lib/deck-catalog";

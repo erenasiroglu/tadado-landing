@@ -2,7 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 import { Reveal } from "@/components/motion/Reveal";
 import { TeamMemberCard } from "@/components/team/TeamMemberCard";
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 import { localeHref, type Dictionary, type Locale } from "@/lib/i18n";
 import { TEAM_MEMBERS } from "@/lib/team";
 

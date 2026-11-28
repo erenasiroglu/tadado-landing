@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 
 import { SectionViewTracker } from "@/components/analytics/SectionViewTracker";
 import { buttonVariants } from "@/components/ui/button";

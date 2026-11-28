@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/app-link";
 import { m, useReducedMotion, type HTMLMotionProps } from "motion/react";
 
 import { ctaInteraction } from "@/lib/motion";
