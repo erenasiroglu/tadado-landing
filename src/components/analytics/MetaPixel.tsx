@@ -2,7 +2,7 @@ import Script from "next/script";
 
 import { deferredScriptLoader } from "@/lib/deferred-script";
 
-const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID;
+const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID ?? "1623087029440676";
 
 export function MetaPixel() {
   if (!META_PIXEL_ID) return null;
