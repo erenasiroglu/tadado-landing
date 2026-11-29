@@ -20,9 +20,12 @@ export const ALTERNATIVE_SLUGS: Record<AlternativeId, Partial<Record<Locale, str
     en: "nebuu",
     tr: "nebuu",
   },
+  splash: {
+    en: "splash",
+  },
 };
 
-export const SEO_ALTERNATIVE_IDS: AlternativeId[] = ["charades", "taboo", "heads-up", "nebuu"];
+export const SEO_ALTERNATIVE_IDS: AlternativeId[] = ["splash", "charades", "taboo", "heads-up", "nebuu"];
 
 export function alternativeSlugFor(locale: Locale, id: AlternativeId): string {
   return ALTERNATIVE_SLUGS[id][locale] ?? ALTERNATIVE_SLUGS[id].en ?? id;

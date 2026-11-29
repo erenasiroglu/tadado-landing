@@ -3,6 +3,7 @@ import Link from "@/components/ui/app-link";
 import { BrandLockup } from "@/components/brand/brand-lockup";
 import { blogHref, localeHref, type Dictionary, type Locale } from "@/lib/i18n";
 import { modePageHref } from "@/lib/mode-pages";
+import { getHomeCopy } from "@/lib/home-copy";
 import { isNightLandingTheme } from "@/lib/landing-theme";
 import { cn } from "@/lib/utils";
 
@@ -10,7 +11,6 @@ import { DecksNavCrawlLinks } from "./DecksNavCrawlLinks";
 import { DecksNavMenu } from "./DecksNavMenu";
 import { LanguageMenu } from "./LanguageMenu";
 import { MobileNavSheet } from "./MobileNavSheet";
-import { SeasonsNavMenu } from "./SeasonsNavMenu";
 
 interface HeaderProps {
   locale: Locale;
@@ -31,7 +31,7 @@ export function Header({ locale, dict, dark = false }: HeaderProps) {
   const primaryLinks = [
     { href: homeHref(locale, "#modes"), label: dict.nav.play },
     { href: modePageHref(locale, "ai-decks"), label: dict.nav.aiDecks, isPage: true },
-    { href: homeHref(locale, "#community"), label: dict.nav.community },
+    { href: homeHref(locale, "#faq"), label: dict.nav.faq },
     { href: blogHref(locale), label: dict.nav.blog, isPage: true },
     { href: localeHref(locale, "team"), label: dict.nav.team, isPage: true },
     { href: homeHref(locale, "#how-it-works"), label: dict.nav.howItWorks },
@@ -49,12 +49,13 @@ export function Header({ locale, dict, dark = false }: HeaderProps) {
 
         <DecksNavCrawlLinks locale={locale} dict={dict} />
         <nav className="hidden items-center gap-5 xl:gap-6 lg:flex" aria-label={dict.a11y.mainNav}>
-          <SeasonsNavMenu
-            locale={locale}
-            dict={dict}
-            linkClassName={navLinkClass}
-            night={night}
-          />
+          <a
+            href={homeHref(locale, "#christmas")}
+            className={cn(navLinkClass, "inline-flex items-center gap-1.5 font-bold", night && "header-season-link")}
+          >
+            <span aria-hidden>✦</span>
+            {getHomeCopy(locale).xmas.deck}
+          </a>
           {primaryLinks.map((link) =>
             "isPage" in link && link.isPage ? (
               <Link key={link.href} href={link.href} className={navLinkClass}>

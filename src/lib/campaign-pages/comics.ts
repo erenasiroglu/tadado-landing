@@ -1,0 +1,455 @@
+import type { CampaignCopyByLocale } from "./types";
+
+/**
+ * /[lang]/comics: superhero movie season page for the app's "heroes" deck (Comics in the app).
+ * Copyright-safe: no studio logos, art, or character names. The film is named once, descriptively,
+ * in meta + FAQ, with a non-affiliation note.
+ */
+export const COMICS_SECTION_IDS = ["deck", "villains", "ai"] as const;
+export type ComicsSectionId = (typeof COMICS_SECTION_IDS)[number];
+
+export const COMICS_COPY: CampaignCopyByLocale<ComicsSectionId> = {
+  en: {
+    metaTitle: "Superhero Movie Night Game: the Comics Deck | Tadado",
+    metaDescription:
+      "Getting the crew together for Doomsday? Warm up with Tadado's Comics deck: heroes, villains and secret identities in Taboo-style, Heads Up and Imposter modes.",
+    keywords: ["superhero party game", "doomsday movie night", "comics quiz game", "superhero heads up", "movie night games"],
+    eyebrow: "Superhero season",
+    h1: "The superhero game for movie night",
+    intro:
+      "The biggest superhero film of the year is almost here. Before the lights go down, play the Comics deck: capes, villains, secret identities and multiverse chaos, on one phone.",
+    sections: {
+      deck: {
+        badge: "Comics deck",
+        title: "Heroes, villains and everything in between",
+        body: "Describe the power without saying it, guess the hero on your forehead, or hide as the Imposter among true fans. Made for comic readers and casual movie fans alike.",
+        card: { word: "Secret identity", forbidden: ["Mask", "Hero", "Hide", "Real name"] },
+      },
+      villains: {
+        badge: "Villain night",
+        title: "Play the bad guys for once",
+        body: "Iron masks, evil plans and world-ending threats. The best villains steal the show, and in Tadado they steal points too.",
+        card: { word: "Arch-enemy", forbidden: ["Villain", "Rival", "Hero", "Hate"] },
+      },
+      ai: {
+        badge: "AI Studio",
+        title: "Make your own premiere-night deck",
+        body: "Type any franchise, team or theory and AI builds a fresh deck in seconds. Play it as Forbidden Words, Heads Up or Imposter.",
+        card: { word: "Multiverse", forbidden: ["Universe", "Parallel", "Many", "Worlds"] },
+      },
+    },
+    more: "Open the deck",
+    faqTitle: "Movie night questions",
+    faq: [
+      { q: "What can we play before watching Doomsday?", a: "Tadado's Comics deck: superhero words to describe, guess or bluff through in 3 modes. One phone, 10 minutes, and everyone is warmed up for the film." },
+      { q: "Is there a superhero version of Taboo or Heads Up?", a: "Yes. Tadado's Comics deck works in Forbidden Words (Taboo-style), Heads Up-style forehead guessing and Imposter." },
+      { q: "Can I make a deck about one specific movie?", a: "Yes. In AI Studio, type the movie, team or character type you want and Tadado builds a playable deck in seconds." },
+    ],
+    ctaTitle: "Suit up for movie night",
+    ctaBody: "Download Tadado free and open the Comics deck before the trailer even ends.",
+    disclaimer:
+      "Tadado is an independent party game. It is not affiliated with, endorsed or sponsored by any film studio or comic publisher. Film titles are mentioned only to describe the topic.",
+  },
+  tr: {
+    metaTitle: "Süper Kahraman Film Gecesi Oyunu: Çizgi Roman Destesi | Tadado",
+    metaDescription:
+      "Doomsday için ekibi topluyor musun? Tadado'nun Çizgi Roman destesiyle ısın: kahramanlar, kötüler ve gizli kimlikler Tabu, Alnında Tahmin ve Casus modlarında.",
+    keywords: ["süper kahraman oyunu", "doomsday film gecesi", "çizgi roman bilgi oyunu", "film gecesi oyunları", "arkadaşlarla oyun", "tabu oyunu"],
+    eyebrow: "Süper kahraman sezonu",
+    h1: "Film gecesinin süper kahraman oyunu",
+    intro:
+      "Yılın en büyük süper kahraman filmi kapıda. Işıklar sönmeden Çizgi Roman destesini aç: pelerinler, kötüler, gizli kimlikler ve çoklu evren kaosu, tek telefonda.",
+    sections: {
+      deck: {
+        badge: "Çizgi Roman destesi",
+        title: "Kahramanlar, kötüler ve aradaki her şey",
+        body: "Gücü adını söylemeden anlat, alnındaki kahramanı tahmin et ya da gerçek hayranların arasında Casus ol. Hem çizgi roman okurları hem film izleyicileri için.",
+        card: { word: "Gizli kimlik", forbidden: ["Maske", "Kahraman", "Saklamak", "Gerçek isim"] },
+      },
+      villains: {
+        badge: "Kötüler gecesi",
+        title: "Bu sefer kötüleri oyna",
+        body: "Demir maskeler, şeytani planlar ve dünyayı bitirecek tehditler. En iyi kötüler sahneyi çalar, Tadado'da puanları da.",
+        card: { word: "Ezeli düşman", forbidden: ["Kötü", "Rakip", "Kahraman", "Nefret"] },
+      },
+      ai: {
+        badge: "AI Studio",
+        title: "Vizyon gecesine özel desteni yap",
+        body: "Herhangi bir seriyi, ekibi ya da teoriyi yaz; yapay zeka saniyeler içinde yeni bir deste kursun. Yasaklı Kelimeler, Alnında Tahmin ya da Casus olarak oyna.",
+        card: { word: "Çoklu evren", forbidden: ["Evren", "Paralel", "Çok", "Dünyalar"] },
+      },
+    },
+    more: "Desteyi aç",
+    faqTitle: "Film gecesi soruları",
+    faq: [
+      { q: "Doomsday'i izlemeden önce ne oynanır?", a: "Tadado'nun Çizgi Roman destesi: süper kahraman kelimelerini 3 modda anlat, tahmin et ya da blöf yap. Tek telefon, 10 dakika ve herkes filme hazır." },
+      { q: "Tabu ya da Alnında Tahmin'in süper kahraman versiyonu var mı?", a: "Var. Tadado'nun Çizgi Roman destesi Yasaklı Kelimeler (Tabu tarzı), Alnında Tahmin ve Casus modlarında oynanıyor." },
+      { q: "Tek bir film hakkında deste yapabilir miyim?", a: "Evet. AI Studio'ya filmi, ekibi ya da karakter tipini yaz; Tadado saniyeler içinde oynanabilir bir deste hazırlasın." },
+    ],
+    ctaTitle: "Film gecesi için kuşan",
+    ctaBody: "Tadado'yu ücretsiz indir, fragman bitmeden Çizgi Roman destesini aç.",
+    disclaimer:
+      "Tadado bağımsız bir parti oyunudur; hiçbir film stüdyosu ya da çizgi roman yayıncısıyla bağlantılı değildir, onlar tarafından onaylanmamış ya da desteklenmemiştir. Film adları yalnızca konuyu tanımlamak için geçer.",
+  },
+  es: {
+    metaTitle: "Juego para noche de superhéroes: mazo Cómics | Tadado",
+    metaDescription:
+      "¿Quedas con tu grupo para ver Doomsday? Calienta con el mazo Cómics de Tadado: héroes, villanos e identidades secretas en modo Tabú, Heads Up e Impostor.",
+    keywords: ["juego de superhéroes", "noche de cine doomsday", "trivia de cómics", "juegos para noche de películas", "juegos con amigos", "tabú online"],
+    eyebrow: "Temporada de superhéroes",
+    h1: "El juego de superhéroes para tu noche de cine",
+    intro:
+      "La gran película de superhéroes del año está al caer. Antes de que se apaguen las luces, abre el mazo Cómics: capas, villanos, identidades secretas y caos multiversal en un solo móvil.",
+    sections: {
+      deck: { badge: "Mazo Cómics", title: "Héroes, villanos y todo lo demás", body: "Describe el poder sin nombrarlo, adivina el héroe de tu frente o escóndete como Impostor entre fans de verdad.", card: { word: "Identidad secreta", forbidden: ["Máscara", "Héroe", "Ocultar", "Nombre real"] } },
+      villains: { badge: "Noche de villanos", title: "Esta vez, juega con los malos", body: "Máscaras de hierro, planes malvados y amenazas que acaban con el mundo. Los mejores villanos roban la escena, y en Tadado también los puntos.", card: { word: "Archienemigo", forbidden: ["Villano", "Rival", "Héroe", "Odio"] } },
+      ai: { badge: "AI Studio", title: "Crea tu mazo para el estreno", body: "Escribe cualquier saga, equipo o teoría y la IA crea un mazo nuevo en segundos. Juégalo en los 3 modos.", card: { word: "Multiverso", forbidden: ["Universo", "Paralelo", "Muchos", "Mundos"] } },
+    },
+    more: "Abrir el mazo",
+    faqTitle: "Preguntas de noche de cine",
+    faq: [
+      { q: "¿A qué jugar antes de ver Doomsday?", a: "Al mazo Cómics de Tadado: palabras de superhéroes para describir, adivinar o engañar en 3 modos. Un móvil, 10 minutos y todos listos para la peli." },
+      { q: "¿Hay un Tabú o Heads Up de superhéroes?", a: "Sí. El mazo Cómics de Tadado funciona en Palabras prohibidas (estilo Tabú), adivinar en la frente estilo Heads Up e Impostor." },
+      { q: "¿Puedo crear un mazo sobre una película concreta?", a: "Sí. En AI Studio escribe la película, el equipo o el tipo de personaje y Tadado crea un mazo jugable en segundos." },
+    ],
+    ctaTitle: "Prepárate para la noche de cine",
+    ctaBody: "Descarga Tadado gratis y abre el mazo Cómics antes de que acabe el tráiler.",
+    disclaimer: "Tadado es un juego independiente y no está afiliado, respaldado ni patrocinado por ningún estudio de cine ni editorial de cómics. Los títulos se mencionan solo para describir el tema.",
+  },
+  "pt-BR": {
+    metaTitle: "Jogo para noite de filme de super-herói: Quadrinhos | Tadado",
+    metaDescription:
+      "Juntando a galera para ver Doomsday? Esquente com o baralho Quadrinhos do Tadado: heróis, vilões e identidades secretas nos modos Tabu, Na Testa e Impostor.",
+    keywords: ["jogo de super-herói", "noite de filme doomsday", "quiz de quadrinhos", "jogos para noite de filme", "jogos com amigos", "jogo tabu"],
+    eyebrow: "Temporada de super-heróis",
+    h1: "O jogo de super-herói para a noite de filme",
+    intro:
+      "O maior filme de super-herói do ano está chegando. Antes de as luzes apagarem, abra o baralho Quadrinhos: capas, vilões, identidades secretas e caos no multiverso, em um só celular.",
+    sections: {
+      deck: { badge: "Baralho Quadrinhos", title: "Heróis, vilões e tudo no meio", body: "Descreva o poder sem falar o nome, adivinhe o herói na sua testa ou se esconda como Impostor entre fãs de verdade.", card: { word: "Identidade secreta", forbidden: ["Máscara", "Herói", "Esconder", "Nome real"] } },
+      villains: { badge: "Noite dos vilões", title: "Desta vez, jogue com os vilões", body: "Máscaras de ferro, planos malignos e ameaças de fim do mundo. Os melhores vilões roubam a cena e, no Tadado, os pontos também.", card: { word: "Arqui-inimigo", forbidden: ["Vilão", "Rival", "Herói", "Ódio"] } },
+      ai: { badge: "AI Studio", title: "Monte seu baralho de estreia", body: "Digite qualquer franquia, equipe ou teoria e a IA monta um baralho novo em segundos. Jogue nos 3 modos.", card: { word: "Multiverso", forbidden: ["Universo", "Paralelo", "Vários", "Mundos"] } },
+    },
+    more: "Abrir o baralho",
+    faqTitle: "Perguntas da noite de filme",
+    faq: [
+      { q: "O que jogar antes de assistir Doomsday?", a: "O baralho Quadrinhos do Tadado: palavras de super-herói para descrever, adivinhar ou blefar em 3 modos. Um celular, 10 minutos e todo mundo no clima." },
+      { q: "Existe Tabu ou Na Testa de super-herói?", a: "Sim. O baralho Quadrinhos do Tadado funciona em Palavras Proibidas (estilo Tabu), Na Testa e Impostor." },
+      { q: "Dá para criar um baralho sobre um filme específico?", a: "Dá. No AI Studio, digite o filme, a equipe ou o tipo de personagem e o Tadado cria um baralho jogável em segundos." },
+    ],
+    ctaTitle: "Prepare-se para a noite de filme",
+    ctaBody: "Baixe o Tadado grátis e abra o baralho Quadrinhos antes do trailer acabar.",
+    disclaimer: "O Tadado é um jogo independente, sem afiliação, endosso ou patrocínio de qualquer estúdio de cinema ou editora de quadrinhos. Títulos de filmes aparecem só para descrever o tema.",
+  },
+  fr: {
+    metaTitle: "Jeu pour soirée film de super-héros : deck Super-héros | Tadado",
+    metaDescription:
+      "Soirée Doomsday entre amis ? Échauffez-vous avec le deck Super-héros de Tadado : héros, méchants et identités secrètes en modes Taboo, Heads Up et Imposteur.",
+    keywords: ["jeu super-héros", "soirée film doomsday", "quiz comics", "jeux soirée film", "jeux entre amis", "jeu taboo"],
+    eyebrow: "Saison des super-héros",
+    h1: "Le jeu de super-héros pour ta soirée film",
+    intro:
+      "Le plus gros film de super-héros de l'année arrive. Avant que la salle s'éteigne, ouvre le deck Super-héros : capes, méchants, identités secrètes et chaos du multivers, sur un seul téléphone.",
+    sections: {
+      deck: { badge: "Deck Super-héros", title: "Héros, méchants et tout le reste", body: "Décris le pouvoir sans le nommer, devine le héros sur ton front ou cache-toi en Imposteur parmi les vrais fans.", card: { word: "Identité secrète", forbidden: ["Masque", "Héros", "Cacher", "Vrai nom"] } },
+      villains: { badge: "Soirée des méchants", title: "Pour une fois, joue les méchants", body: "Masques de fer, plans diaboliques et menaces de fin du monde. Les meilleurs méchants volent la vedette, et dans Tadado, les points aussi.", card: { word: "Ennemi juré", forbidden: ["Méchant", "Rival", "Héros", "Haine"] } },
+      ai: { badge: "AI Studio", title: "Crée ton deck pour l'avant-première", body: "Tape n'importe quelle saga, équipe ou théorie et l'IA crée un deck en quelques secondes. Joue-le dans les 3 modes.", card: { word: "Multivers", forbidden: ["Univers", "Parallèle", "Plusieurs", "Mondes"] } },
+    },
+    more: "Ouvrir le deck",
+    faqTitle: "Questions soirée film",
+    faq: [
+      { q: "À quoi jouer avant de voir Doomsday ?", a: "Au deck Super-héros de Tadado : des mots de super-héros à faire deviner, deviner ou bluffer en 3 modes. Un téléphone, 10 minutes, et tout le monde est chaud pour le film." },
+      { q: "Existe-t-il un Taboo ou Heads Up de super-héros ?", a: "Oui. Le deck Super-héros de Tadado se joue en Mots interdits (façon Taboo), devinette sur le front façon Heads Up et Imposteur." },
+      { q: "Puis-je créer un deck sur un film précis ?", a: "Oui. Dans AI Studio, tape le film, l'équipe ou le type de personnage et Tadado crée un deck jouable en quelques secondes." },
+    ],
+    ctaTitle: "Enfile ta cape pour la soirée",
+    ctaBody: "Télécharge Tadado gratuitement et ouvre le deck Super-héros avant la fin de la bande-annonce.",
+    disclaimer: "Tadado est un jeu indépendant, sans lien, approbation ni parrainage d'un studio de cinéma ou d'un éditeur de comics. Les titres de films sont cités uniquement pour décrire le sujet.",
+  },
+  de: {
+    metaTitle: "Superhelden-Filmabend Spiel: das Comics-Deck | Tadado",
+    metaDescription:
+      "Filmabend zu Doomsday geplant? Wärm dich mit dem Comics-Deck von Tadado auf: Helden, Schurken und geheime Identitäten als Tabu, Heads Up und Hochstapler.",
+    keywords: ["superhelden spiel", "doomsday filmabend", "comic quiz", "spiele filmabend", "spiele mit freunden", "tabu spiel"],
+    eyebrow: "Superhelden-Saison",
+    h1: "Das Superhelden-Spiel für deinen Filmabend",
+    intro:
+      "Der größte Superheldenfilm des Jahres steht vor der Tür. Bevor das Licht ausgeht, öffne das Comics-Deck: Umhänge, Schurken, geheime Identitäten und Multiversum-Chaos, auf einem Handy.",
+    sections: {
+      deck: { badge: "Comics-Deck", title: "Helden, Schurken und alles dazwischen", body: "Beschreib die Kraft, ohne sie zu nennen, errate den Helden auf deiner Stirn oder versteck dich als Hochstapler unter echten Fans.", card: { word: "Geheime Identität", forbidden: ["Maske", "Held", "Verstecken", "Echter Name"] } },
+      villains: { badge: "Schurkenabend", title: "Spiel zur Abwechslung die Bösen", body: "Eiserne Masken, finstere Pläne und Weltuntergangsdrohungen. Die besten Schurken stehlen die Show, in Tadado auch die Punkte.", card: { word: "Erzfeind", forbidden: ["Schurke", "Rivale", "Held", "Hass"] } },
+      ai: { badge: "AI Studio", title: "Bau dein Premieren-Deck", body: "Tipp ein beliebiges Franchise, Team oder eine Theorie ein und die KI baut in Sekunden ein neues Deck. Spiel es in allen 3 Modi.", card: { word: "Multiversum", forbidden: ["Universum", "Parallel", "Viele", "Welten"] } },
+    },
+    more: "Deck öffnen",
+    faqTitle: "Fragen zum Filmabend",
+    faq: [
+      { q: "Was spielen wir, bevor wir Doomsday schauen?", a: "Das Comics-Deck von Tadado: Superhelden-Begriffe beschreiben, erraten oder bluffen in 3 Modi. Ein Handy, 10 Minuten, und alle sind bereit für den Film." },
+      { q: "Gibt es Tabu oder Heads Up mit Superhelden?", a: "Ja. Das Comics-Deck von Tadado läuft als Verbotene Wörter (Tabu-Stil), Stirnraten im Heads-Up-Stil und Hochstapler." },
+      { q: "Kann ich ein Deck zu einem bestimmten Film machen?", a: "Ja. Tipp in AI Studio den Film, das Team oder den Charaktertyp ein und Tadado baut in Sekunden ein spielbares Deck." },
+    ],
+    ctaTitle: "Bereit für den Filmabend",
+    ctaBody: "Lade Tadado gratis und öffne das Comics-Deck, bevor der Trailer zu Ende ist.",
+    disclaimer: "Tadado ist ein unabhängiges Partyspiel und steht in keiner Verbindung zu Filmstudios oder Comicverlagen, wird von ihnen weder unterstützt noch gesponsert. Filmtitel werden nur zur Beschreibung des Themas genannt.",
+  },
+  it: {
+    metaTitle: "Gioco per la serata film di supereroi: mazzo Fumetti | Tadado",
+    metaDescription:
+      "Serata Doomsday con gli amici? Scaldati con il mazzo Fumetti di Tadado: eroi, cattivi e identità segrete in modalità Taboo, Heads Up e Impostore.",
+    keywords: ["gioco supereroi", "serata film doomsday", "quiz fumetti", "giochi serata film", "giochi con amici", "gioco taboo"],
+    eyebrow: "Stagione dei supereroi",
+    h1: "Il gioco di supereroi per la serata film",
+    intro:
+      "Il film di supereroi più atteso dell'anno sta arrivando. Prima che si spengano le luci, apri il mazzo Fumetti: mantelli, cattivi, identità segrete e caos nel multiverso, su un solo telefono.",
+    sections: {
+      deck: { badge: "Mazzo Fumetti", title: "Eroi, cattivi e tutto quello che c'è in mezzo", body: "Descrivi il potere senza nominarlo, indovina l'eroe sulla tua fronte o nasconditi da Impostore tra i veri fan.", card: { word: "Identità segreta", forbidden: ["Maschera", "Eroe", "Nascondere", "Vero nome"] } },
+      villains: { badge: "Serata dei cattivi", title: "Per una volta, gioca con i cattivi", body: "Maschere di ferro, piani malvagi e minacce apocalittiche. I cattivi migliori rubano la scena e, in Tadado, anche i punti.", card: { word: "Nemico giurato", forbidden: ["Cattivo", "Rivale", "Eroe", "Odio"] } },
+      ai: { badge: "AI Studio", title: "Crea il tuo mazzo per la prima", body: "Scrivi qualsiasi saga, squadra o teoria e l'IA crea un mazzo nuovo in pochi secondi. Giocalo in tutte e 3 le modalità.", card: { word: "Multiverso", forbidden: ["Universo", "Parallelo", "Tanti", "Mondi"] } },
+    },
+    more: "Apri il mazzo",
+    faqTitle: "Domande sulla serata film",
+    faq: [
+      { q: "A cosa giocare prima di vedere Doomsday?", a: "Al mazzo Fumetti di Tadado: parole sui supereroi da descrivere, indovinare o bluffare in 3 modalità. Un telefono, 10 minuti e tutti pronti per il film." },
+      { q: "Esiste un Taboo o Heads Up sui supereroi?", a: "Sì. Il mazzo Fumetti di Tadado si gioca come Parole vietate (stile Taboo), indovina sulla fronte stile Heads Up e Impostore." },
+      { q: "Posso creare un mazzo su un film preciso?", a: "Sì. In AI Studio scrivi il film, la squadra o il tipo di personaggio e Tadado crea un mazzo giocabile in pochi secondi." },
+    ],
+    ctaTitle: "Pronti per la serata film",
+    ctaBody: "Scarica Tadado gratis e apri il mazzo Fumetti prima che finisca il trailer.",
+    disclaimer: "Tadado è un gioco indipendente, non affiliato, approvato o sponsorizzato da studi cinematografici o editori di fumetti. I titoli dei film sono citati solo per descrivere l'argomento.",
+  },
+  ru: {
+    metaTitle: "Игра для вечера фильма про супергероев: колода «Комиксы» | Tadado",
+    metaDescription:
+      "Собираетесь на «Судный день»? Разогрейтесь колодой «Комиксы» в Tadado: герои, злодеи и тайные личности в режимах Шляпа, Слово на лбу и Самозванец.",
+    keywords: ["игра про супергероев", "судный день фильм", "викторина по комиксам", "игры для киновечера", "игры с друзьями", "игра шляпа"],
+    eyebrow: "Сезон супергероев",
+    h1: "Супергеройская игра для киновечера",
+    intro:
+      "Главный супергеройский фильм года уже совсем близко. Пока не погас свет, открой колоду «Комиксы»: плащи, злодеи, тайные личности и хаос мультивселенной на одном телефоне.",
+    sections: {
+      deck: { badge: "Колода «Комиксы»", title: "Герои, злодеи и всё между ними", body: "Объясни суперсилу, не называя её, угадай героя на лбу или спрячься Самозванцем среди настоящих фанатов.", card: { word: "Тайная личность", forbidden: ["Маска", "Герой", "Скрывать", "Настоящее имя"] } },
+      villains: { badge: "Вечер злодеев", title: "Сыграй за злодеев", body: "Железные маски, коварные планы и угроза конца света. Лучшие злодеи крадут сцену, а в Tadado ещё и очки.", card: { word: "Заклятый враг", forbidden: ["Злодей", "Соперник", "Герой", "Ненависть"] } },
+      ai: { badge: "AI Studio", title: "Собери колоду к премьере", body: "Впиши любую франшизу, команду или теорию, и ИИ соберёт новую колоду за секунды. Играй во всех 3 режимах.", card: { word: "Мультивселенная", forbidden: ["Вселенная", "Параллельный", "Много", "Миры"] } },
+    },
+    more: "Открыть колоду",
+    faqTitle: "Вопросы о киновечере",
+    faq: [
+      { q: "Во что поиграть перед «Судным днём»?", a: "В колоду «Комиксы» в Tadado: супергеройские слова — объясняй, угадывай или блефуй в 3 режимах. Один телефон, 10 минут, и все готовы к фильму." },
+      { q: "Есть ли Шляпа или Слово на лбу про супергероев?", a: "Да. Колода «Комиксы» в Tadado работает в режимах Запретные слова, Слово на лбу и Самозванец." },
+      { q: "Можно сделать колоду про конкретный фильм?", a: "Да. В AI Studio впиши фильм, команду или тип персонажа, и Tadado за секунды соберёт колоду для игры." },
+    ],
+    ctaTitle: "Готовься к киновечеру",
+    ctaBody: "Скачай Tadado бесплатно и открой колоду «Комиксы», пока идёт трейлер.",
+    disclaimer: "Tadado — независимая игра, не связанная с киностудиями или издателями комиксов и не одобренная и не спонсируемая ими. Названия фильмов упоминаются только для описания темы.",
+  },
+  el: {
+    metaTitle: "Παιχνίδι για βραδιά ταινίας υπερηρώων: Κόμικς | Tadado",
+    metaDescription:
+      "Βραδιά Doomsday με την παρέα; Ζεσταθείτε με την τράπουλα Κόμικς του Tadado: ήρωες, κακοί και μυστικές ταυτότητες σε Ταμπού, Heads Up και Απατεώνα.",
+    keywords: ["παιχνίδι υπερηρώων", "doomsday ταινία", "κουίζ κόμικς", "παιχνίδια για βραδιά ταινίας", "παιχνίδια με φίλους", "ταμπού"],
+    eyebrow: "Σεζόν υπερηρώων",
+    h1: "Το παιχνίδι υπερηρώων για τη βραδιά ταινίας",
+    intro:
+      "Η μεγαλύτερη ταινία υπερηρώων της χρονιάς έρχεται. Πριν σβήσουν τα φώτα, άνοιξε την τράπουλα Κόμικς: κάπες, κακοί, μυστικές ταυτότητες και χάος στο πολυσύμπαν, σε ένα κινητό.",
+    sections: {
+      deck: { badge: "Τράπουλα Κόμικς", title: "Ήρωες, κακοί και όλα τα ενδιάμεσα", body: "Περιέγραψε τη δύναμη χωρίς να την πεις, μάντεψε τον ήρωα στο μέτωπό σου ή κρύψου ως Απατεώνας ανάμεσα σε φανατικούς.", card: { word: "Μυστική ταυτότητα", forbidden: ["Μάσκα", "Ήρωας", "Κρύβω", "Αληθινό όνομα"] } },
+      villains: { badge: "Βραδιά κακών", title: "Παίξε με τους κακούς", body: "Σιδερένιες μάσκες, σατανικά σχέδια και απειλές συντέλειας. Οι καλύτεροι κακοί κλέβουν την παράσταση, και στο Tadado τους πόντους.", card: { word: "Ορκισμένος εχθρός", forbidden: ["Κακός", "Αντίπαλος", "Ήρωας", "Μίσος"] } },
+      ai: { badge: "AI Studio", title: "Φτιάξε τράπουλα για την πρεμιέρα", body: "Γράψε οποιοδήποτε franchise, ομάδα ή θεωρία και η AI φτιάχνει νέα τράπουλα σε δευτερόλεπτα. Παίξ' την και στους 3 τρόπους.", card: { word: "Πολυσύμπαν", forbidden: ["Σύμπαν", "Παράλληλο", "Πολλά", "Κόσμοι"] } },
+    },
+    more: "Άνοιξε την τράπουλα",
+    faqTitle: "Ερωτήσεις για τη βραδιά ταινίας",
+    faq: [
+      { q: "Τι να παίξουμε πριν δούμε το Doomsday;", a: "Την τράπουλα Κόμικς του Tadado: λέξεις υπερηρώων για περιγραφή, μαντεψιά ή μπλόφα σε 3 τρόπους. Ένα κινητό, 10 λεπτά και όλοι έτοιμοι." },
+      { q: "Υπάρχει Ταμπού ή Heads Up με υπερήρωες;", a: "Ναι. Η τράπουλα Κόμικς του Tadado παίζεται ως Απαγορευμένες λέξεις, μαντεψιά στο μέτωπο και Απατεώνας." },
+      { q: "Μπορώ να φτιάξω τράπουλα για μια συγκεκριμένη ταινία;", a: "Ναι. Στο AI Studio γράψε την ταινία, την ομάδα ή τον τύπο χαρακτήρα και το Tadado φτιάχνει τράπουλα σε δευτερόλεπτα." },
+    ],
+    ctaTitle: "Έτοιμοι για τη βραδιά ταινίας",
+    ctaBody: "Κατέβασε το Tadado δωρεάν και άνοιξε την τράπουλα Κόμικς πριν τελειώσει το τρέιλερ.",
+    disclaimer: "Το Tadado είναι ανεξάρτητο παιχνίδι και δεν συνδέεται, δεν εγκρίνεται ούτε χορηγείται από κινηματογραφικό στούντιο ή εκδότη κόμικς. Οι τίτλοι ταινιών αναφέρονται μόνο για να περιγράψουν το θέμα.",
+  },
+  ar: {
+    metaTitle: "لعبة سهرة أفلام الأبطال الخارقين: مجموعة القصص المصورة | Tadado",
+    metaDescription:
+      "تجهّز مع أصحابك لفيلم Doomsday؟ سخّن الأجواء بمجموعة القصص المصورة في Tadado: أبطال وأشرار وهويات سرية في الكلمات الممنوعة وتخمين الجبين والمحتال.",
+    keywords: ["لعبة الأبطال الخارقين", "فيلم doomsday", "مسابقة قصص مصورة", "ألعاب سهرة أفلام", "ألعاب مع الأصدقاء", "لعبة كلمات"],
+    eyebrow: "موسم الأبطال الخارقين",
+    h1: "لعبة الأبطال الخارقين لسهرة الفيلم",
+    intro:
+      "أضخم فيلم أبطال خارقين هذا العام على الأبواب. قبل أن تنطفئ الأضواء، افتح مجموعة القصص المصورة: عباءات وأشرار وهويات سرية وفوضى الأكوان المتعددة على هاتف واحد.",
+    sections: {
+      deck: { badge: "مجموعة القصص المصورة", title: "أبطال وأشرار وكل ما بينهما", body: "صِف القوة دون أن تسمّيها، أو خمّن البطل على جبينك، أو اختبئ كمحتال بين المعجبين الحقيقيين.", card: { word: "هوية سرية", forbidden: ["قناع", "بطل", "يخفي", "الاسم الحقيقي"] } },
+      villains: { badge: "ليلة الأشرار", title: "العب دور الأشرار هذه المرة", body: "أقنعة حديدية وخطط شريرة وتهديدات بنهاية العالم. أفضل الأشرار يسرقون الأضواء، وفي Tadado يسرقون النقاط أيضًا.", card: { word: "العدو اللدود", forbidden: ["شرير", "منافس", "بطل", "كراهية"] } },
+      ai: { badge: "AI Studio", title: "اصنع مجموعتك لليلة العرض", body: "اكتب أي سلسلة أو فريق أو نظرية والذكاء الاصطناعي يبني مجموعة جديدة في ثوانٍ. العبها بالأوضاع الثلاثة.", card: { word: "الأكوان المتعددة", forbidden: ["كون", "موازٍ", "كثير", "عوالم"] } },
+    },
+    more: "افتح المجموعة",
+    faqTitle: "أسئلة سهرة الفيلم",
+    faq: [
+      { q: "ماذا نلعب قبل مشاهدة Doomsday؟", a: "مجموعة القصص المصورة في Tadado: كلمات عن الأبطال الخارقين للوصف أو التخمين أو الخداع في 3 أوضاع. هاتف واحد و10 دقائق والجميع جاهز للفيلم." },
+      { q: "هل توجد نسخة أبطال خارقين من لعبة الكلمات الممنوعة؟", a: "نعم. مجموعة القصص المصورة في Tadado تعمل في الكلمات الممنوعة وتخمين الجبين والمحتال." },
+      { q: "هل يمكنني صنع مجموعة عن فيلم محدد؟", a: "نعم. في AI Studio اكتب الفيلم أو الفريق أو نوع الشخصية وTadado يبني مجموعة قابلة للعب في ثوانٍ." },
+    ],
+    ctaTitle: "استعد لسهرة الفيلم",
+    ctaBody: "حمّل Tadado مجانًا وافتح مجموعة القصص المصورة قبل أن ينتهي الإعلان.",
+    disclaimer: "Tadado لعبة مستقلة غير تابعة لأي استوديو أفلام أو ناشر قصص مصورة، ولا تحظى بتأييده أو رعايته. تُذكر أسماء الأفلام لوصف الموضوع فقط.",
+  },
+  zh: {
+    metaTitle: "超级英雄电影之夜派对游戏：漫画英雄卡组 | Tadado",
+    metaDescription: "约朋友看《毁灭日》？先用 Tadado 的漫画英雄卡组热身：英雄、反派、秘密身份，支持禁词挑战、额头猜词和卧底模式。",
+    keywords: ["超级英雄游戏", "毁灭日 观影", "漫画知识问答", "观影派对游戏", "朋友聚会游戏", "猜词游戏"],
+    eyebrow: "超级英雄季",
+    h1: "观影之夜的超级英雄游戏",
+    intro: "年度最大的超级英雄电影即将上映。灯光熄灭前，打开漫画英雄卡组：披风、反派、秘密身份和多元宇宙的混乱，一部手机搞定。",
+    sections: {
+      deck: { badge: "漫画英雄卡组", title: "英雄、反派，以及中间的一切", body: "不说出能力来描述它，猜出额头上的英雄，或在真粉丝中伪装成卧底。", card: { word: "秘密身份", forbidden: ["面具", "英雄", "隐藏", "真名"] } },
+      villains: { badge: "反派之夜", title: "这次轮到反派登场", body: "铁面具、邪恶计划和毁灭世界的威胁。最好的反派抢走全场焦点，在 Tadado 还会抢走分数。", card: { word: "宿敌", forbidden: ["反派", "对手", "英雄", "仇恨"] } },
+      ai: { badge: "AI Studio", title: "做一套首映之夜专属卡组", body: "输入任何系列、团队或理论，AI 几秒内生成新卡组。三种模式都能玩。", card: { word: "多元宇宙", forbidden: ["宇宙", "平行", "很多", "世界"] } },
+    },
+    more: "打开卡组",
+    faqTitle: "观影之夜问答",
+    faq: [
+      { q: "看《毁灭日》之前玩什么？", a: "Tadado 的漫画英雄卡组：用三种模式描述、猜测或伪装超级英雄词语。一部手机，10 分钟，大家都热身完毕。" },
+      { q: "有超级英雄版的禁词或额头猜词游戏吗？", a: "有。Tadado 的漫画英雄卡组支持禁词挑战、额头猜词和卧底模式。" },
+      { q: "能做一套关于某部电影的卡组吗？", a: "可以。在 AI Studio 输入电影、团队或角色类型，Tadado 几秒内生成可玩的卡组。" },
+    ],
+    ctaTitle: "为观影之夜做好准备",
+    ctaBody: "免费下载 Tadado，预告片还没播完就能打开漫画英雄卡组。",
+    disclaimer: "Tadado 是独立派对游戏，与任何电影公司或漫画出版商无关，也未获其认可或赞助。提及电影名称仅为描述主题。",
+  },
+  ja: {
+    metaTitle: "ヒーロー映画の夜に遊べるゲーム：アメコミデッキ | Tadado",
+    metaDescription: "ドゥームズデイを観る前に、Tadadoのアメコミデッキで盛り上がろう。ヒーロー、ヴィラン、正体の秘密を禁止ワード・おでこ当て・インポスターで。",
+    keywords: ["ヒーロー ゲーム", "ドゥームズデイ 映画", "アメコミ クイズ", "映画鑑賞 パーティーゲーム", "友達と遊べるゲーム", "禁止ワードゲーム"],
+    eyebrow: "ヒーローシーズン",
+    h1: "映画の夜のためのヒーローゲーム",
+    intro: "今年いちばんのヒーロー映画がもうすぐ公開。明かりが消える前に、アメコミデッキを開こう。マント、ヴィラン、秘密の正体、マルチバースの大混乱をスマホ1台で。",
+    sections: {
+      deck: { badge: "アメコミデッキ", title: "ヒーローもヴィランも、その間も", body: "能力の名前を言わずに説明、おでこのヒーローを当てる、本物のファンにまぎれてインポスターになる。", card: { word: "秘密の正体", forbidden: ["マスク", "ヒーロー", "隠す", "本名"] } },
+      villains: { badge: "ヴィランの夜", title: "たまには悪役で遊ぼう", body: "鉄の仮面、悪の計画、世界の終わり。最高のヴィランは主役を奪い、Tadadoでは点数も奪います。", card: { word: "宿敵", forbidden: ["悪役", "ライバル", "ヒーロー", "憎しみ"] } },
+      ai: { badge: "AI Studio", title: "公開日の夜専用デッキを作ろう", body: "シリーズ、チーム、考察を入力するだけで、AIが数秒で新しいデッキを作成。3つのモードで遊べます。", card: { word: "マルチバース", forbidden: ["宇宙", "パラレル", "たくさん", "世界"] } },
+    },
+    more: "デッキを開く",
+    faqTitle: "映画の夜のQ&A",
+    faq: [
+      { q: "ドゥームズデイを観る前に何をして遊ぶ？", a: "Tadadoのアメコミデッキ。ヒーローの言葉を3つのモードで説明・推理・ブラフ。スマホ1台、10分でみんなの準備完了。" },
+      { q: "ヒーロー版の禁止ワードやおでこ当てはある？", a: "あります。Tadadoのアメコミデッキは禁止ワード、おでこ当て、インポスターで遊べます。" },
+      { q: "特定の映画のデッキは作れる？", a: "作れます。AI Studioに映画名、チーム、キャラクターのタイプを入力すると、数秒で遊べるデッキができます。" },
+    ],
+    ctaTitle: "映画の夜の準備はOK？",
+    ctaBody: "Tadadoを無料でダウンロードして、予告編が終わる前にアメコミデッキを開こう。",
+    disclaimer: "Tadadoは独立したパーティーゲームで、映画会社やコミック出版社とは提携・承認・後援の関係にありません。映画名はテーマ説明のためにのみ記載しています。",
+  },
+  ko: {
+    metaTitle: "히어로 영화 보는 날 파티 게임: 코믹스 덱 | Tadado",
+    metaDescription: "친구들과 둠스데이 보러 가나요? Tadado 코믹스 덱으로 먼저 달아오르세요. 히어로, 빌런, 비밀 정체를 금지어 게임·이마 퀴즈·임포스터로.",
+    keywords: ["히어로 게임", "둠스데이 영화", "코믹스 퀴즈", "영화 모임 게임", "친구랑 할 게임", "금지어 게임"],
+    eyebrow: "히어로 시즌",
+    h1: "영화 보는 날을 위한 히어로 게임",
+    intro: "올해 가장 큰 히어로 영화가 곧 개봉해요. 불이 꺼지기 전에 코믹스 덱을 여세요. 망토, 빌런, 비밀 정체, 멀티버스 대혼란을 폰 하나로.",
+    sections: {
+      deck: { badge: "코믹스 덱", title: "히어로, 빌런, 그리고 그 사이의 모든 것", body: "능력 이름을 말하지 않고 설명하고, 이마 위 히어로를 맞히고, 진짜 팬들 사이에 임포스터로 숨으세요.", card: { word: "비밀 정체", forbidden: ["가면", "히어로", "숨기다", "본명"] } },
+      villains: { badge: "빌런의 밤", title: "이번엔 악당 편에서", body: "철가면, 사악한 계획, 세상의 종말. 최고의 빌런은 무대를 훔치고, Tadado에선 점수도 훔쳐요.", card: { word: "숙적", forbidden: ["악당", "라이벌", "히어로", "증오"] } },
+      ai: { badge: "AI Studio", title: "개봉일 전용 덱 만들기", body: "시리즈, 팀, 떡밥 무엇이든 입력하면 AI가 몇 초 만에 새 덱을 만들어요. 3가지 모드로 플레이하세요.", card: { word: "멀티버스", forbidden: ["우주", "평행", "여러", "세계"] } },
+    },
+    more: "덱 열기",
+    faqTitle: "영화 모임 FAQ",
+    faq: [
+      { q: "둠스데이 보기 전에 뭐 하고 놀까요?", a: "Tadado 코믹스 덱이요. 히어로 단어를 3가지 모드로 설명하고 맞히고 속이세요. 폰 하나, 10분이면 모두 준비 완료." },
+      { q: "히어로 버전 금지어 게임이나 이마 퀴즈가 있나요?", a: "있어요. Tadado 코믹스 덱은 금지어 게임, 이마 퀴즈, 임포스터로 플레이할 수 있어요." },
+      { q: "특정 영화로 덱을 만들 수 있나요?", a: "네. AI Studio에 영화, 팀, 캐릭터 유형을 입력하면 몇 초 만에 플레이할 수 있는 덱이 생겨요." },
+    ],
+    ctaTitle: "영화 보는 날 준비 완료",
+    ctaBody: "Tadado를 무료로 받고 예고편이 끝나기 전에 코믹스 덱을 여세요.",
+    disclaimer: "Tadado는 독립 파티 게임으로, 영화사나 만화 출판사와 제휴·보증·후원 관계가 없습니다. 영화 제목은 주제 설명을 위해서만 언급됩니다.",
+  },
+  hi: {
+    metaTitle: "सुपरहीरो मूवी नाइट गेम: कॉमिक्स डेक | Tadado",
+    metaDescription: "दोस्तों के साथ Doomsday देखने जा रहे हैं? पहले Tadado के कॉमिक्स डेक से माहौल बनाएँ: हीरो, विलेन और सीक्रेट पहचान, Taboo, Heads Up और Imposter मोड में।",
+    keywords: ["सुपरहीरो गेम", "doomsday मूवी", "कॉमिक्स क्विज़", "मूवी नाइट गेम्स", "दोस्तों के साथ गेम", "टैबू गेम"],
+    eyebrow: "सुपरहीरो सीज़न",
+    h1: "मूवी नाइट के लिए सुपरहीरो गेम",
+    intro: "साल की सबसे बड़ी सुपरहीरो फ़िल्म आने वाली है। लाइट बंद होने से पहले कॉमिक्स डेक खोलें: केप, विलेन, सीक्रेट पहचान और मल्टीवर्स का हंगामा, एक फ़ोन पर।",
+    sections: {
+      deck: { badge: "कॉमिक्स डेक", title: "हीरो, विलेन और बीच का सब कुछ", body: "शक्ति का नाम लिए बिना समझाएँ, माथे पर हीरो का अंदाज़ा लगाएँ या असली फ़ैन्स के बीच Imposter बनकर छिपें।", card: { word: "सीक्रेट पहचान", forbidden: ["मास्क", "हीरो", "छिपाना", "असली नाम"] } },
+      villains: { badge: "विलेन नाइट", title: "इस बार विलेन बनकर खेलें", body: "लोहे के मास्क, शैतानी प्लान और दुनिया ख़त्म करने वाले ख़तरे। अच्छे विलेन शो चुरा लेते हैं, Tadado में पॉइंट्स भी।", card: { word: "कट्टर दुश्मन", forbidden: ["विलेन", "प्रतिद्वंद्वी", "हीरो", "नफ़रत"] } },
+      ai: { badge: "AI Studio", title: "प्रीमियर नाइट का अपना डेक बनाएँ", body: "कोई भी फ़्रैंचाइज़ी, टीम या थ्योरी लिखें, AI सेकंडों में नया डेक बना देगा। तीनों मोड में खेलें।", card: { word: "मल्टीवर्स", forbidden: ["ब्रह्मांड", "समानांतर", "कई", "दुनिया"] } },
+    },
+    more: "डेक खोलें",
+    faqTitle: "मूवी नाइट के सवाल",
+    faq: [
+      { q: "Doomsday देखने से पहले क्या खेलें?", a: "Tadado का कॉमिक्स डेक: सुपरहीरो शब्दों को 3 मोड में समझाएँ, अंदाज़ा लगाएँ या बहकाएँ। एक फ़ोन, 10 मिनट और सब फ़िल्म के लिए तैयार।" },
+      { q: "क्या Taboo या Heads Up का सुपरहीरो वर्ज़न है?", a: "हाँ। Tadado का कॉमिक्स डेक Forbidden Words, माथे पर अंदाज़ा और Imposter मोड में चलता है।" },
+      { q: "क्या किसी ख़ास फ़िल्म पर डेक बना सकते हैं?", a: "हाँ। AI Studio में फ़िल्म, टीम या किरदार का टाइप लिखें, Tadado सेकंडों में खेलने लायक डेक बना देगा।" },
+    ],
+    ctaTitle: "मूवी नाइट के लिए तैयार",
+    ctaBody: "Tadado मुफ़्त डाउनलोड करें और ट्रेलर ख़त्म होने से पहले कॉमिक्स डेक खोलें।",
+    disclaimer: "Tadado एक स्वतंत्र पार्टी गेम है और किसी फ़िल्म स्टूडियो या कॉमिक्स प्रकाशक से जुड़ा, समर्थित या प्रायोजित नहीं है। फ़िल्मों के नाम केवल विषय बताने के लिए हैं।",
+  },
+  id: {
+    metaTitle: "Game Malam Nonton Film Superhero: Dek Komik | Tadado",
+    metaDescription: "Mau nonton Doomsday bareng teman? Panaskan suasana dengan dek Komik di Tadado: pahlawan, penjahat, dan identitas rahasia dalam mode Tabu, Heads Up, dan Imposter.",
+    keywords: ["game superhero", "nonton doomsday", "kuis komik", "game nonton bareng", "game bareng teman", "tebak kata"],
+    eyebrow: "Musim superhero",
+    h1: "Game superhero untuk malam nonton film",
+    intro: "Film superhero terbesar tahun ini sebentar lagi tayang. Sebelum lampu bioskop padam, buka dek Komik: jubah, penjahat, identitas rahasia, dan kekacauan multiverse di satu HP.",
+    sections: {
+      deck: { badge: "Dek Komik", title: "Pahlawan, penjahat, dan semua di antaranya", body: "Jelaskan kekuatannya tanpa menyebut namanya, tebak pahlawan di dahimu, atau menyamar jadi Imposter di antara fans sejati.", card: { word: "Identitas rahasia", forbidden: ["Topeng", "Pahlawan", "Sembunyi", "Nama asli"] } },
+      villains: { badge: "Malam penjahat", title: "Kali ini, mainkan si jahat", body: "Topeng besi, rencana jahat, dan ancaman kiamat. Penjahat terbaik mencuri perhatian, di Tadado juga mencuri poin.", card: { word: "Musuh bebuyutan", forbidden: ["Penjahat", "Saingan", "Pahlawan", "Benci"] } },
+      ai: { badge: "AI Studio", title: "Bikin dek khusus malam premiere", body: "Ketik franchise, tim, atau teori apa pun dan AI membuat dek baru dalam hitungan detik. Mainkan di ketiga mode.", card: { word: "Multiverse", forbidden: ["Alam semesta", "Paralel", "Banyak", "Dunia"] } },
+    },
+    more: "Buka dek",
+    faqTitle: "Pertanyaan malam nonton",
+    faq: [
+      { q: "Main apa sebelum nonton Doomsday?", a: "Dek Komik di Tadado: kata-kata superhero untuk dijelaskan, ditebak, atau dibohongi dalam 3 mode. Satu HP, 10 menit, semua siap nonton." },
+      { q: "Ada versi superhero dari Tabu atau Heads Up?", a: "Ada. Dek Komik di Tadado bisa dimainkan sebagai Kata Terlarang, tebak di dahi, dan Imposter." },
+      { q: "Bisa bikin dek tentang satu film tertentu?", a: "Bisa. Di AI Studio, ketik filmnya, timnya, atau tipe karakternya dan Tadado membuat dek dalam hitungan detik." },
+    ],
+    ctaTitle: "Siap untuk malam nonton",
+    ctaBody: "Unduh Tadado gratis dan buka dek Komik sebelum trailer selesai.",
+    disclaimer: "Tadado adalah game independen yang tidak berafiliasi, didukung, atau disponsori studio film maupun penerbit komik mana pun. Judul film disebut hanya untuk menjelaskan topik.",
+  },
+  vi: {
+    metaTitle: "Trò chơi cho đêm xem phim siêu anh hùng: bộ Truyện tranh | Tadado",
+    metaDescription: "Hẹn bạn bè đi xem Doomsday? Khởi động với bộ Truyện tranh của Tadado: anh hùng, phản diện và danh tính bí mật ở chế độ Từ cấm, Heads Up và Kẻ mạo danh.",
+    keywords: ["trò chơi siêu anh hùng", "phim doomsday", "đố vui truyện tranh", "trò chơi xem phim", "trò chơi với bạn bè", "đoán từ"],
+    eyebrow: "Mùa siêu anh hùng",
+    h1: "Trò chơi siêu anh hùng cho đêm xem phim",
+    intro: "Bom tấn siêu anh hùng lớn nhất năm sắp ra rạp. Trước khi đèn tắt, mở bộ Truyện tranh: áo choàng, phản diện, danh tính bí mật và hỗn loạn đa vũ trụ, trên một điện thoại.",
+    sections: {
+      deck: { badge: "Bộ Truyện tranh", title: "Anh hùng, phản diện và mọi thứ ở giữa", body: "Mô tả siêu năng lực mà không nói tên, đoán anh hùng trên trán hoặc trốn làm Kẻ mạo danh giữa các fan thật.", card: { word: "Danh tính bí mật", forbidden: ["Mặt nạ", "Anh hùng", "Che giấu", "Tên thật"] } },
+      villains: { badge: "Đêm phản diện", title: "Lần này hãy vào vai kẻ xấu", body: "Mặt nạ sắt, âm mưu độc ác và mối đe dọa tận thế. Phản diện hay nhất luôn chiếm sân khấu, trong Tadado thì chiếm cả điểm.", card: { word: "Kẻ thù truyền kiếp", forbidden: ["Phản diện", "Đối thủ", "Anh hùng", "Căm ghét"] } },
+      ai: { badge: "AI Studio", title: "Tạo bộ bài cho đêm công chiếu", body: "Gõ bất kỳ thương hiệu, đội hay giả thuyết nào, AI tạo bộ bài mới trong vài giây. Chơi ở cả 3 chế độ.", card: { word: "Đa vũ trụ", forbidden: ["Vũ trụ", "Song song", "Nhiều", "Thế giới"] } },
+    },
+    more: "Mở bộ bài",
+    faqTitle: "Hỏi đáp đêm xem phim",
+    faq: [
+      { q: "Chơi gì trước khi xem Doomsday?", a: "Bộ Truyện tranh của Tadado: từ khóa siêu anh hùng để mô tả, đoán hoặc lừa ở 3 chế độ. Một điện thoại, 10 phút là cả nhóm sẵn sàng." },
+      { q: "Có phiên bản siêu anh hùng của Từ cấm hay Heads Up không?", a: "Có. Bộ Truyện tranh của Tadado chơi được ở Từ cấm, đoán trên trán và Kẻ mạo danh." },
+      { q: "Có thể tạo bộ bài về một bộ phim cụ thể không?", a: "Có. Trong AI Studio, gõ tên phim, đội hoặc kiểu nhân vật và Tadado tạo bộ bài chơi được trong vài giây." },
+    ],
+    ctaTitle: "Sẵn sàng cho đêm xem phim",
+    ctaBody: "Tải Tadado miễn phí và mở bộ Truyện tranh trước khi trailer kết thúc.",
+    disclaimer: "Tadado là trò chơi độc lập, không liên kết, không được bảo trợ hay tài trợ bởi bất kỳ hãng phim hoặc nhà xuất bản truyện tranh nào. Tên phim chỉ được nhắc để mô tả chủ đề.",
+  },
+  pl: {
+    metaTitle: "Gra na wieczór z filmem o superbohaterach: Komiksy | Tadado",
+    metaDescription: "Idziecie ekipą na Doomsday? Rozgrzejcie się talią Komiksy w Tadado: bohaterowie, złoczyńcy i sekretne tożsamości w trybach Tabu, Heads Up i Oszust.",
+    keywords: ["gra o superbohaterach", "doomsday film", "quiz komiksowy", "gry na wieczór filmowy", "gry ze znajomymi", "gra tabu"],
+    eyebrow: "Sezon superbohaterów",
+    h1: "Superbohaterska gra na wieczór filmowy",
+    intro: "Największy film o superbohaterach tego roku tuż-tuż. Zanim zgasną światła, otwórz talię Komiksy: peleryny, złoczyńcy, sekretne tożsamości i chaos multiwersum na jednym telefonie.",
+    sections: {
+      deck: { badge: "Talia Komiksy", title: "Bohaterowie, złoczyńcy i wszystko pomiędzy", body: "Opisz moc bez nazywania jej, zgadnij bohatera na czole albo ukryj się jako Oszust wśród prawdziwych fanów.", card: { word: "Sekretna tożsamość", forbidden: ["Maska", "Bohater", "Ukrywać", "Prawdziwe imię"] } },
+      villains: { badge: "Noc złoczyńców", title: "Tym razem zagraj złymi", body: "Żelazne maski, niecne plany i groźba końca świata. Najlepsi złoczyńcy kradną show, a w Tadado także punkty.", card: { word: "Arcywróg", forbidden: ["Złoczyńca", "Rywal", "Bohater", "Nienawiść"] } },
+      ai: { badge: "AI Studio", title: "Zrób talię na noc premiery", body: "Wpisz dowolną serię, drużynę albo teorię, a AI zbuduje nową talię w kilka sekund. Graj we wszystkich 3 trybach.", card: { word: "Multiwersum", forbidden: ["Wszechświat", "Równoległy", "Wiele", "Światy"] } },
+    },
+    more: "Otwórz talię",
+    faqTitle: "Pytania o wieczór filmowy",
+    faq: [
+      { q: "W co zagrać przed seansem Doomsday?", a: "W talię Komiksy w Tadado: superbohaterskie hasła do opisywania, zgadywania i blefowania w 3 trybach. Jeden telefon, 10 minut i wszyscy gotowi na film." },
+      { q: "Czy jest superbohaterska wersja Tabu albo Heads Up?", a: "Tak. Talia Komiksy w Tadado działa w trybach Zakazane słowa, zgadywanie z czoła i Oszust." },
+      { q: "Mogę zrobić talię o konkretnym filmie?", a: "Tak. W AI Studio wpisz film, drużynę albo typ postaci, a Tadado zbuduje grywalną talię w kilka sekund." },
+    ],
+    ctaTitle: "Gotowi na wieczór filmowy",
+    ctaBody: "Pobierz Tadado za darmo i otwórz talię Komiksy, zanim skończy się zwiastun.",
+    disclaimer: "Tadado to niezależna gra, niepowiązana z żadnym studiem filmowym ani wydawcą komiksów, ani przez nie popierana czy sponsorowana. Tytuły filmów podajemy wyłącznie dla opisu tematu.",
+  },
+};

@@ -3,6 +3,9 @@ import Link from "@/components/ui/app-link";
 
 import { StoreButtons } from "@/components/landing/primitives/StoreButton";
 import { BRAND } from "@/lib/brand";
+import { COMICS_COPY } from "@/lib/campaign-pages/comics";
+import { EVENTS_COPY } from "@/lib/campaign-pages/events";
+import { TRENDING_COPY } from "@/lib/campaign-pages/trending";
 import { getDecksHubHref } from "@/lib/deck-catalog";
 import { blogHref, localeHref, type Dictionary, type Locale } from "@/lib/i18n";
 import { modePageHref, modesHubHref } from "@/lib/mode-pages";
@@ -74,8 +77,7 @@ export function Footer({ locale, dict }: FooterProps) {
               <FooterLink href={modePageHref(locale, "imposter")}>{dict.modes.imposterTitle}</FooterLink>
               <FooterLink href={modePageHref(locale, "ai-decks")}>{dict.nav.aiDecks}</FooterLink>
               <FooterLink href={getDecksHubHref(locale)}>{dict.nav.decks}</FooterLink>
-              <FooterLink href="#community">{dict.nav.community}</FooterLink>
-              <FooterLink href="#how-it-works">{dict.nav.howItWorks}</FooterLink>
+              <FooterLink href={`${localeHref(locale)}#how-it-works`}>{dict.nav.howItWorks}</FooterLink>
             </FooterColumn>
 
             <FooterColumn title={dict.footer.discoverTitle}>
@@ -83,6 +85,9 @@ export function Footer({ locale, dict }: FooterProps) {
               <FooterLink href={localeHref(locale, "guides")}>{dict.nav.guides}</FooterLink>
               <FooterLink href={localeHref(locale, "team")}>{dict.nav.team}</FooterLink>
               <FooterLink href={localeHref(locale, "compare")}>{dict.nav.compare}</FooterLink>
+              <FooterLink href={localeHref(locale, "events")}>{EVENTS_COPY[locale].eyebrow}</FooterLink>
+              <FooterLink href={localeHref(locale, "comics")}>{COMICS_COPY[locale].eyebrow}</FooterLink>
+              <FooterLink href={localeHref(locale, "trending")}>{TRENDING_COPY[locale].eyebrow}</FooterLink>
             </FooterColumn>
 
             <FooterColumn title={dict.footer.growTitle}>
@@ -96,7 +101,7 @@ export function Footer({ locale, dict }: FooterProps) {
 
             <FooterColumn title={dict.footer.supportTitle}>
               <FooterLink href={localeHref(locale, "support")}>{dict.footer.supportPage}</FooterLink>
-              <FooterLink href="#faq">{dict.nav.faq}</FooterLink>
+              <FooterLink href={`${localeHref(locale)}#faq`}>{dict.nav.faq}</FooterLink>
               <li>
                 <a
                   href={`mailto:${BRAND.supportEmail}`}

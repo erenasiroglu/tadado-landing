@@ -87,7 +87,6 @@ export function MobileNavSheet({ locale, dict }: MobileNavSheetProps) {
 
   const discoverLinks: NavItem[] = [
     { href: homeHref(locale, "#how-it-works"), label: dict.nav.howItWorks },
-    { href: homeHref(locale, "#community"), label: dict.nav.community },
     { href: blogHref(locale), label: dict.nav.blog, isPage: true },
     { href: localeHref(locale, "guides"), label: dict.nav.guides, isPage: true },
     { href: localeHref(locale, "team"), label: dict.nav.team, isPage: true },

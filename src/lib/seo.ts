@@ -187,7 +187,7 @@ export function buildPageMetadata(
 export function buildLandingJsonLd(
   locale: Locale,
   dict: Dictionary,
-  { halloween = false }: { halloween?: boolean } = {},
+  { halloween = false, christmas }: { halloween?: boolean; christmas?: { deck: string; body: string } } = {},
 ) {
   const market = getMarketSeoProfile(locale);
 
@@ -265,6 +265,17 @@ export function buildLandingJsonLd(
                 priceCurrency: "USD",
                 name: `${dict.halloween.card.deck} deck`,
                 description: dict.halloween.deckBody,
+              },
+            ]
+          : []),
+        ...(christmas
+          ? [
+              {
+                "@type": "Offer",
+                price: "0",
+                priceCurrency: "USD",
+                name: `${christmas.deck} deck`,
+                description: christmas.body,
               },
             ]
           : []),

@@ -1,0 +1,1018 @@
+/* Home page (Christmas 2026). Palette mirrors tadado-v2 theme/colors.ts + the "holiday" season. */
+
+@font-face {
+  font-family: "Allo";
+  src: url("/fonts/allo-900.woff2") format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Allo";
+  src: url("/fonts/allo-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+/* Allo is Latin-only: Cyrillic/Greek fall back to Inter, Arabic to Rubik (same as the store art). */
+@font-face {
+  font-family: "Tadado Display Cyr";
+  src: url("/fonts/inter-900-cyrgreek.woff2") format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tadado Display Cyr";
+  src: url("/fonts/inter-700-cyrgreek.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tadado Display Ar";
+  src: url("/fonts/rubik-900-arabic.woff2") format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tadado Display Ar";
+  src: url("/fonts/rubik-700-arabic.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+.home-page {
+  --h-ink: #140b20;
+  --h-plum: #1f1033;
+  --h-grape: #2e1a4a;
+  --h-sheet: #231338;
+  --h-frost-night: #150c26;
+  --h-aurora: #2c1a4d;
+  --h-violet: #613b9e;
+  --h-violet-light: #6c44ac;
+  --h-lav: #c8bafb;
+  --h-lav-muted: #a994d0;
+  --h-cream: #f4ece0;
+  --h-gold: #e6d2a8;
+  --h-gold-bright: #f3dfa2;
+  --h-crimson: #c73653;
+  --h-bordo: #540d2b;
+  --h-border: rgb(200 186 251 / 0.16);
+  --h-border-strong: rgb(200 186 251 / 0.32);
+  --h-display: "Allo", "Tadado Display Cyr", "Tadado Display Ar", var(--font-poppins), ui-sans-serif, system-ui,
+    sans-serif;
+  background: linear-gradient(180deg, var(--h-frost-night) 0%, var(--h-plum) 38%, var(--h-ink) 100%);
+  color: var(--h-cream);
+}
+
+html:has(.home-page),
+html:has(.home-page) body {
+  background: var(--h-frost-night, #150c26);
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+html.lenis {
+  scroll-behavior: auto !important;
+}
+
+.home-display {
+  font-family: var(--h-display);
+}
+:lang(ru) .home-display,
+:lang(el) .home-display {
+  font-family: "Tadado Display Cyr", var(--font-poppins), sans-serif;
+}
+:lang(ar) .home-display {
+  font-family: "Tadado Display Ar", var(--font-poppins), sans-serif;
+  letter-spacing: 0 !important;
+}
+:lang(zh) .home-display,
+:lang(ja) .home-display,
+:lang(ko) .home-display,
+:lang(hi) .home-display {
+  font-family: var(--font-poppins), "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", "Noto Sans CJK SC",
+    "Noto Sans Devanagari", system-ui, sans-serif;
+  letter-spacing: -0.01em !important;
+}
+
+/* ---------- Hero ---------- */
+.home-hero {
+  background:
+    radial-gradient(60rem 42rem at 8% -10%, rgb(90 46 150 / 0.45), transparent 70%),
+    radial-gradient(48rem 36rem at 80% 55%, rgb(108 68 172 / 0.32), transparent 70%),
+    radial-gradient(28rem 18rem at 70% 0%, rgb(230 210 168 / 0.1), transparent 70%),
+    linear-gradient(160deg, var(--h-frost-night) 0%, var(--h-plum) 55%, #241040 100%);
+}
+.home-hero::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 7rem;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent, #190e2c);
+}
+
+.home-season-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.5rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: rgb(230 210 168 / 0.12);
+  border: 1px solid rgb(230 210 168 / 0.4);
+  color: var(--h-gold-bright);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.2;
+  transition: background-color 0.2s ease;
+}
+.home-season-pill:hover {
+  background: rgb(230 210 168 / 0.2);
+}
+
+.home-headline {
+  margin: 0;
+  color: #fff;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+  font-size: clamp(2.5rem, 11vw, 4.6rem);
+}
+.home-headline > span {
+  white-space: nowrap;
+}
+@media (min-width: 1024px) {
+  .home-headline {
+    font-size: clamp(3.4rem, 4.7vw, 5.4rem);
+  }
+}
+.home-hero[data-script="cyrgreek"] .home-headline {
+  font-size: clamp(2.2rem, 8.4vw, 5.4rem);
+  letter-spacing: -0.03em;
+}
+.home-hero[data-script="arabic"] .home-headline {
+  line-height: 1.3;
+  font-size: clamp(2.3rem, 9vw, 5.2rem);
+}
+.home-hero[data-script="cjk"] .home-headline,
+.home-hero[data-script="devanagari"] .home-headline {
+  line-height: 1.18;
+  font-size: clamp(2.5rem, 11vw, 5.8rem);
+}
+.home-ai-pill {
+  display: inline-block;
+  padding: 0.04em 0.16em 0.02em;
+  margin-block: -0.02em;
+  border-radius: 0.2em;
+  background: linear-gradient(135deg, #e4dbff, #bba6fb);
+  color: #2a1150;
+  letter-spacing: 0;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.35);
+}
+.home-sub {
+  margin: 0;
+  font-weight: 700;
+  font-size: clamp(1.25rem, 4.6vw, 2.1rem);
+  color: var(--h-lav);
+  letter-spacing: -0.01em;
+}
+.home-sub b {
+  color: #fff;
+  font-weight: 900;
+}
+
+/* Store badges: two equal buttons, side by side even on a 360px phone. */
+.home-stores {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 26rem;
+}
+.home-final .home-stores {
+  margin-inline: auto;
+}
+.home-page .home-store {
+  height: 3.5rem;
+  width: 100%;
+  justify-content: center;
+  border-radius: 1rem;
+  background: var(--h-cream);
+  color: var(--h-ink);
+  font-size: 1rem;
+  white-space: nowrap;
+  padding-inline: 0.75rem;
+  box-shadow: 0 12px 28px rgb(0 0 0 / 0.35);
+}
+@media (max-width: 380px) {
+  .home-page .home-store {
+    font-size: 0.9rem;
+  }
+}
+.home-page .home-store:hover {
+  background: #fff;
+}
+/* Store badges keep dark ink on cream everywhere (hero, final CTA, footer), whatever the surrounding theme sets. */
+.home-page .home-store,
+.home-page .home-store *,
+.home-page footer a.bg-cream,
+.home-page footer a.bg-cream * {
+  color: var(--h-ink) !important;
+}
+.home-page footer a.bg-cream {
+  background: var(--h-cream) !important;
+}
+
+/* Phones */
+.hp-stage {
+  container-type: inline-size;
+  width: 100%;
+}
+.hp-canvas {
+  --u: calc(100cqw / 850);
+  position: relative;
+  width: 100%;
+  aspect-ratio: 850 / 950;
+  font-family: var(--font-poppins), "Tadado Display Cyr", "Tadado Display Ar", system-ui, sans-serif;
+}
+.hp-phone {
+  position: absolute;
+  background: #0a0610;
+  border-radius: calc(var(--u) * 52);
+  padding: calc(var(--u) * 13);
+  box-shadow:
+    0 0 0 2px rgb(200 186 251 / 0.28),
+    0 30px 70px rgb(0 0 0 / 0.55);
+}
+.hp-screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: calc(var(--u) * 40);
+  overflow: hidden;
+}
+.hp-island {
+  position: absolute;
+  z-index: 5;
+  background: #000;
+  border-radius: calc(var(--u) * 20);
+}
+.hp-chip {
+  position: absolute;
+  z-index: 10;
+  white-space: nowrap;
+  background: #fff;
+  color: #2a1150;
+  font-weight: 900;
+  font-size: calc(var(--u) * 38);
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  padding: calc(var(--u) * 11) calc(var(--u) * 30) calc(var(--u) * 10);
+  border-radius: 999px;
+  box-shadow: 0 14px 34px rgb(0 0 0 / 0.45);
+}
+.hp-spark {
+  position: absolute;
+  color: var(--h-gold);
+  font-weight: 900;
+  line-height: 1;
+}
+
+/* ---------- Sections ---------- */
+.home-section {
+  padding-block: 4.5rem;
+}
+@media (min-width: 768px) {
+  .home-section {
+    padding-block: 6.5rem;
+  }
+}
+.home-h2 {
+  margin: 0;
+  font-weight: 900;
+  color: #fff;
+  font-size: clamp(2rem, 6.4vw, 3.6rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.home-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  color: var(--h-lav);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.home-eyebrow--gold {
+  color: var(--h-gold-bright);
+}
+
+.home-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3.25rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 1rem;
+  line-height: 1.2;
+  transition:
+    transform 0.2s var(--ease-pop, ease),
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+.home-btn:active {
+  transform: scale(0.98);
+}
+.home-btn--cream {
+  background: var(--h-cream);
+  color: var(--h-bordo);
+}
+.home-btn--cream:hover {
+  background: #fff;
+}
+.home-page .home-btn--gold {
+  background: linear-gradient(135deg, var(--h-gold-bright), var(--h-gold));
+  color: #2a1150;
+  box-shadow: 0 12px 30px rgb(230 210 168 / 0.22);
+}
+/* The old "Party ideas" button was cream text at 10% on a cream-ish card: invisible. Solid border + full-cream label now. */
+.home-btn--outline {
+  border: 1.5px solid rgb(244 236 224 / 0.55);
+  background: rgb(244 236 224 / 0.06);
+  color: var(--h-cream);
+}
+.home-btn--outline:hover {
+  border-color: var(--h-cream);
+  background: rgb(244 236 224 / 0.14);
+}
+
+/* AI Studio */
+.home-topics {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  padding-block: 0.3rem 0.5rem;
+  margin-inline: -1rem;
+  padding-inline: 1rem;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.home-topics::-webkit-scrollbar {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .home-topics {
+    flex-wrap: wrap;
+    overflow: visible;
+    margin-inline: 0;
+    padding-inline: 0;
+  }
+}
+.home-topic {
+  position: relative;
+  flex: 0 0 9.5rem;
+  scroll-snap-align: start;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--h-border);
+  background: var(--h-sheet);
+}
+
+.home-topic__img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: cover;
+}
+.home-topic__label {
+  display: block;
+  padding: 0.55rem 0.7rem 0.65rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--h-cream);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.home-ai-mock {
+  position: relative;
+  border-radius: 1.75rem;
+  padding: 1.25rem;
+  background:
+    radial-gradient(120% 90% at 0% 0%, rgb(90 46 150 / 0.75), transparent 60%),
+    linear-gradient(160deg, #3a1a66, #221038);
+  border: 1px solid var(--h-border-strong);
+  box-shadow: 0 30px 70px rgb(0 0 0 / 0.45);
+}
+@media (min-width: 640px) {
+  .home-ai-mock {
+    padding: 1.75rem;
+  }
+}
+.home-ai-mock__input {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.95rem 1.1rem;
+  border-radius: 1rem;
+  background: rgb(20 11 32 / 0.7);
+  border: 1px solid var(--h-border-strong);
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #fff;
+}
+.home-ai-mock__caret::after {
+  content: "";
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  margin-inline-start: 3px;
+  vertical-align: -0.18em;
+  background: var(--h-lav);
+  animation: home-blink 1s steps(2) infinite;
+}
+@keyframes home-blink {
+  50% {
+    opacity: 0;
+  }
+}
+.home-ai-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #e4dbff, #bba6fb);
+  color: #2a1150;
+  font-size: 0.75rem;
+  font-weight: 900;
+}
+.home-ai-mock__cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+@keyframes home-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+}
+/* "Deck ready" as a real iOS banner notification (light system material) */
+.home-notif {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 1.1rem;
+  padding: 0.72rem 0.9rem 0.72rem 0.72rem;
+  border-radius: 1.45rem;
+  background: rgb(246 244 250 / 0.82);
+  box-shadow:
+    0 18px 40px -14px rgb(0 0 0 / 0.6),
+    0 2px 6px rgb(0 0 0 / 0.12),
+    inset 0 0.5px 0 rgb(255 255 255 / 0.9);
+  backdrop-filter: blur(30px) saturate(1.8);
+  -webkit-backdrop-filter: blur(30px) saturate(1.8);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: #000;
+  animation: home-notif-in 0.6s cubic-bezier(0.18, 0.95, 0.3, 1.12) 0.45s both;
+}
+.home-notif__icon {
+  width: 2.375rem;
+  height: 2.375rem;
+  flex: none;
+  border-radius: 0.55rem;
+  box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.08);
+}
+.home-notif__text {
+  min-width: 0;
+  flex: 1;
+  line-height: 1.3;
+}
+.home-notif__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.home-notif__title {
+  font-size: 0.94rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.home-notif__time {
+  flex: none;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: rgb(60 60 67 / 0.6);
+}
+.home-notif__body {
+  margin-top: 0.05rem;
+  font-size: 0.94rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: #1c1c1e;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@keyframes home-notif-in {
+  from {
+    opacity: 0;
+    transform: translateY(-18px) scale(0.97);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-notif {
+    animation: none;
+  }
+}
+
+/* Christmas Soul */
+.home-xmas {
+  background:
+    radial-gradient(50rem 30rem at 30% 45%, rgb(230 210 168 / 0.08), transparent 70%),
+    linear-gradient(180deg, transparent, rgb(44 26 77 / 0.6) 50%, transparent);
+}
+.home-xmas__card {
+  display: grid;
+  gap: 1.75rem;
+  align-items: center;
+  padding: 1.25rem;
+  border-radius: 2rem;
+  background: linear-gradient(160deg, rgb(44 26 77 / 0.9), rgb(21 12 38 / 0.95));
+  border: 1px solid rgb(230 210 168 / 0.32);
+  box-shadow: 0 30px 80px rgb(0 0 0 / 0.4);
+}
+@media (min-width: 768px) {
+  .home-xmas__card {
+    grid-template-columns: 18rem minmax(0, 1fr);
+    gap: 2.5rem;
+    padding: 2rem;
+  }
+  .home-deck {
+    max-width: 18rem;
+  }
+}
+.home-deck {
+  position: relative;
+  width: 100%;
+  max-width: 15rem;
+  margin-inline: auto;
+  aspect-ratio: 3 / 4;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  background: #140825;
+  box-shadow:
+    0 0 0 1px rgb(230 210 168 / 0.4),
+    0 24px 50px rgb(0 0 0 / 0.5);
+}
+.home-deck__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.home-deck__shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(230 210 168 / 0.04) 0%, rgb(42 14 71 / 0.03) 44%, rgb(46 16 84 / 0.55) 70%, rgb(10 5 20 / 0.94) 100%);
+}
+.home-deck__badge {
+  position: absolute;
+  top: 0.85rem;
+  inset-inline-end: 0.85rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background: var(--h-gold);
+  color: #2a1150;
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.home-deck__meta {
+  position: absolute;
+  inset-inline: 1rem;
+  bottom: 1rem;
+}
+.home-deck__title {
+  display: block;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 900;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+.home-word-chip {
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  background: rgb(230 210 168 / 0.1);
+  border: 1px solid rgb(230 210 168 / 0.3);
+  color: var(--h-gold-bright);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+.home-tile {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  padding: 1.1rem 1.2rem;
+  border-radius: 1.25rem;
+  background: rgb(200 186 251 / 0.07);
+  border: 1px solid var(--h-border);
+}
+.home-tile__icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.8rem;
+  background: rgb(230 210 168 / 0.14);
+  color: var(--h-gold-bright);
+}
+
+/* Modes */
+.home-mode {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  background: rgb(200 186 251 / 0.07);
+  border: 1px solid var(--h-border);
+  transition:
+    transform 0.25s var(--ease-pop, ease),
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+.home-mode:hover {
+  transform: translateY(-3px);
+  border-color: var(--h-border-strong);
+  background: rgb(200 186 251 / 0.11);
+}
+.home-mode__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 1rem;
+  color: var(--h-cream);
+}
+.home-mode--crimson .home-mode__icon {
+  background: var(--h-crimson);
+}
+.home-mode--violet .home-mode__icon {
+  background: var(--h-violet-light);
+}
+.home-mode--rose .home-mode__icon {
+  background: #75374e;
+}
+.home-mode__title {
+  margin: 1rem 0 0;
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+}
+.home-mode__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--h-cream);
+}
+
+/* FAQ: native <details>, readable without JS and by crawlers. */
+.home-faq {
+  border-radius: 1.1rem;
+  background: rgb(200 186 251 / 0.07);
+  border: 1px solid var(--h-border);
+}
+.home-faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.05rem 1.2rem;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 800;
+  color: #fff;
+}
+.home-faq summary::-webkit-details-marker {
+  display: none;
+}
+.home-faq__chev {
+  flex-shrink: 0;
+  color: var(--h-lav);
+  transition: transform 0.2s ease;
+}
+.home-faq[open] .home-faq__chev {
+  transform: rotate(180deg);
+}
+.home-faq p {
+  margin: 0;
+  padding: 0 1.2rem 1.15rem;
+  color: var(--h-lav);
+  line-height: 1.6;
+}
+
+/* Final CTA */
+.home-final {
+  background:
+    radial-gradient(40rem 26rem at 50% 30%, rgb(108 68 172 / 0.4), transparent 70%),
+    linear-gradient(180deg, transparent, var(--h-frost-night));
+}
+.home-final__tado {
+  width: 7.5rem;
+  height: auto;
+  filter: drop-shadow(0 16px 30px rgb(0 0 0 / 0.45));
+}
+
+.home-page :focus-visible {
+  outline: 3px solid var(--h-gold-bright);
+  outline-offset: 3px;
+}
+
+.home-page .site-header--halloween {
+  background: rgb(21 12 38 / 0.82) !important;
+  backdrop-filter: blur(14px);
+}
+
+/* Footer on the dark home canvas */
+.home-page footer {
+  background: var(--h-ink) !important;
+  border-color: var(--h-border) !important;
+  --muted-foreground: var(--h-lav-muted);
+  --foreground: var(--h-cream);
+  color: var(--h-cream);
+}
+.home-page footer .text-ink:not(.bg-cream),
+.home-page footer a:not(.bg-cream):hover,
+.home-page footer .eyebrow {
+  color: var(--h-cream) !important;
+}
+.home-page footer .text-muted-foreground {
+  color: var(--h-lav-muted);
+}
+
+
+/* AI Studio layout: copy, topic picker and CTA on the left, deck mock on the right. */
+.home-ai-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-areas: "copy" "topics" "mock" "cta";
+}
+@media (min-width: 1024px) {
+  .home-ai-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas: "copy mock" "topics mock" "cta mock";
+    column-gap: 3.5rem;
+    row-gap: 1.75rem;
+    align-items: center;
+  }
+}
+.home-ai-demo {
+  display: contents;
+}
+.home-ai-grid__copy {
+  grid-area: copy;
+}
+.home-ai-demo > div:first-child {
+  grid-area: topics;
+  min-width: 0;
+}
+.home-ai-mock {
+  grid-area: mock;
+}
+.home-ai-grid__cta {
+  grid-area: cta;
+}
+button.home-topic {
+  padding: 0;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+  transition:
+    transform 0.2s var(--ease-pop, ease),
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+button.home-topic:hover {
+  transform: translateY(-2px);
+  border-color: var(--h-border-strong);
+}
+.home-topic--active,
+button.home-topic--active:hover {
+  border-color: var(--h-gold);
+  box-shadow:
+    0 0 0 2px var(--h-gold),
+    0 12px 28px rgb(0 0 0 / 0.35);
+}
+.home-topic--active .home-topic__label {
+  color: var(--h-gold-bright);
+}
+.home-ai-mock__cards {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 0;
+}
+.home-ai-mock__typed {
+  animation: home-type-in 0.35s ease both;
+}
+@keyframes home-type-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+/* In-app Forbidden Words card (tadado-v2 components/ai-studio/AiWordCard + theme/card-skins). */
+.tcard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1.6rem 0.7rem 0.8rem;
+  border-radius: 1.5rem;
+  border: 1px solid transparent;
+  font-family: var(--font-poppins), "Tadado Display Cyr", "Tadado Display Ar", system-ui, sans-serif;
+  box-shadow: 0 16px 34px rgb(0 0 0 / 0.35);
+  animation: home-card-in 0.55s var(--ease-pop, ease) both;
+  animation-delay: calc(var(--i) * 0.1s + 0.1s);
+}
+.tcard--crimson {
+  background: #540d2b;
+  --plate: #c73653;
+  --plate-ink: #f4ece0;
+  --row: #c73653;
+  --row-ink: #f4ece0;
+}
+.tcard--holiday {
+  background: linear-gradient(180deg, #2c1a4d, #1b1030);
+  border-color: rgb(230 210 168 / 0.28);
+  --plate: #e6d2a8;
+  --plate-ink: #1b1030;
+  --row: #2f1e4b;
+  --row-ink: #f4ece0;
+}
+.tcard--halloween {
+  background: linear-gradient(180deg, #2b1145, #1c0b2e);
+  border-color: rgb(242 113 28 / 0.42);
+  --plate: #f2711c;
+  --plate-ink: #1c0b2e;
+  --row: #3a1a57;
+  --row-ink: #f4ece0;
+}
+.tcard__no {
+  position: absolute;
+  top: 0.45rem;
+  inset-inline: 0;
+  text-align: center;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: rgb(244 236 224 / 0.45);
+}
+.tcard__word {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  width: 88%;
+  min-height: 3rem;
+  margin-bottom: 0.65rem;
+  padding: 0.5rem;
+  border-radius: 0.7rem;
+  background: var(--plate);
+  color: var(--plate-ink);
+  font-weight: 900;
+  font-size: clamp(0.8rem, 3.4vw, 1.05rem);
+  line-height: 1.25;
+  text-transform: uppercase;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.tcard__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.tcard__row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 1.75rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.5rem;
+  background: var(--row);
+  color: var(--row-ink);
+  font-weight: 700;
+  font-size: 0.8rem;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (min-width: 640px) {
+  .tcard__row {
+    font-size: 0.875rem;
+    min-height: 2rem;
+  }
+}
+
+/* "Tired of board games?" pitch */
+.home-pitch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2.25rem 1.25rem;
+  border-radius: 2rem;
+  background:
+    radial-gradient(70% 90% at 50% 0%, rgb(108 68 172 / 0.45), transparent 70%),
+    rgb(200 186 251 / 0.05);
+  border: 1px solid var(--h-border);
+}
+@media (min-width: 768px) {
+  .home-pitch {
+    padding: 3.5rem 3rem;
+  }
+}
+.home-pitch__body {
+  max-width: 40rem;
+  margin: 1rem 0 0;
+  color: var(--h-lav);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+@media (min-width: 768px) {
+  .home-pitch__body {
+    font-size: 1.2rem;
+  }
+}
+.home-perks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+  width: 100%;
+  max-width: 48rem;
+  margin-top: 1.75rem;
+}
+@media (min-width: 768px) {
+  .home-perks {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.home-perk {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.9rem 0.6rem;
+  border-radius: 1rem;
+  background: rgb(20 11 32 / 0.55);
+  border: 1px solid var(--h-border);
+  color: var(--h-cream);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.home-perk svg {
+  color: var(--h-gold-bright);
+}
+.home-modes-title {
+  margin: 4rem 0 0;
+  text-align: center;
+  font-size: clamp(1.6rem, 4.6vw, 2.4rem);
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: -0.02em;
+}

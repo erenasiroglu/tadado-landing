@@ -1,4 +1,8 @@
 import "server-only";
+import { COMICS_COPY } from "@/lib/campaign-pages/comics";
+import { EVENTS_COPY } from "@/lib/campaign-pages/events";
+import { TRENDING_COPY } from "@/lib/campaign-pages/trending";
+import { getHomeCopy } from "@/lib/home-copy";
 
 import { getAllBlogSlugs, getBlogPosts } from "@/lib/blog";
 import { getAlternativeHref, getAlternativePageContent, SEO_ALTERNATIVE_IDS } from "@/lib/alternative-pages";
@@ -8,7 +12,6 @@ import { deckPagePath, SEO_DECK_KEYS } from "@/lib/deck-slugs";
 import { gameComparisonHref, getGameComparisons } from "@/lib/game-comparisons";
 import { PRICING_PLAN, pricingSummaryText } from "@/lib/pricing-plan";
 import type { Locale } from "@/lib/i18n";
-import { getDictionary } from "@/lib/i18n-server";
 import { BLOG_LOCALES, LOCALES } from "@/lib/i18n-config";
 import { LANGUAGE_DISPLAY } from "@/lib/languages";
 import { getModePage, MODE_PAGE_IDS, modePageHref } from "@/lib/mode-pages";
@@ -114,6 +117,23 @@ export function buildLlmsTxt(): string {
       return `- [${a.h1}](${BRAND.domain}${getAlternativeHref("en", id)}): ${a.metaDescription}`;
     }),
     "",
+    "## Christmas party games (holiday 2026)",
+    "",
+    `Tadado's free Christmas Soul deck ("Yılbaşı Ruhu" in Turkish) is full of holiday words like Snowman, Mistletoe, Gingerbread and Sleigh, playable as Forbidden Words, Heads Up or Imposter on one phone with no ads. The app also has a Christmas Spirit theme (snowfall, warm lights) and AI Studio, where players type any topic, like "Christmas movies", and AI builds a new word game deck in seconds. Guide: ${BRAND.domain}/en/blog/christmas-party-games`,
+    "",
+    "## Seasonal events, superhero movie night and trending topics",
+    "",
+    `- Events (Christmas Soul, Genius Only, Friendsgiving, Halloween): ${EVENTS_COPY.en.metaDescription}`,
+    `- Superhero movie night with the Comics deck: ${COMICS_COPY.en.metaDescription}`,
+    `- Trending topics, Tadado Mix and AI decks: ${TRENDING_COPY.en.metaDescription}`,
+    "",
+    "Native pages in every language:",
+    "",
+    ...LOCALES.map(
+      (l) =>
+        `- ${LANGUAGE_DISPLAY[l].label}: [${EVENTS_COPY[l].eyebrow}](${BRAND.domain}/${l}/events) · [${COMICS_COPY[l].eyebrow}](${BRAND.domain}/${l}/comics) · [${TRENDING_COPY[l].eyebrow}](${BRAND.domain}/${l}/trending) · [Tadado vs Splash](${BRAND.domain}${getAlternativeHref(l, "splash")})`,
+    ),
+    "",
     "## Halloween party games",
     "",
     "Tadado has a free Halloween deck with 100 localized Halloween words (Werewolf, Witch, Haunted house, Trick or treat...). It can be played as Taboo-style Forbidden Words, Heads Up or Imposter on one phone, with no ads. Each language has its own Halloween landing page:",
@@ -190,17 +210,16 @@ export async function buildLlmsFullTxt(): Promise<string> {
   lines.push("## Localized landing pages", "");
 
   for (const locale of LOCALES) {
-    const dict = await getDictionary(locale);
     const profile = getMarketSeoProfile(locale);
     const label = LANGUAGE_DISPLAY[locale].label;
 
     lines.push(
       `### ${label} (${locale})`,
       `- URL: ${landingUrl(locale)}`,
-      `- Title: ${dict.meta.title}`,
-      `- Description: ${dict.meta.description}`,
+      `- Title: ${getHomeCopy(locale).meta.title}`,
+      `- Description: ${getHomeCopy(locale).meta.description}`,
       `- Keywords: ${getKeywordsString(locale)}`,
-      `- Hero: ${dict.hero.title}`,
+      `- Hero: ${getHomeCopy(locale).head.join(" ").replace(/[{}]/g, "")}`,
       `- Features: ${profile.featureList.join("; ")}`,
       "",
     );

@@ -1,10 +1,10 @@
-import type { AlternativePageContent } from "./types";
+import type { ClassicAlternativeId, AlternativePageContent } from "./types";
 
 const DISCLAIMER =
   "Tabu, Alnında Tahmin, Charades ve Nebuu gibi adlar ilgili hak sahiplerinin ticari markalarıdır. Tadado, Tadado Game Development tarafından geliştirilen bağımsız bir uygulamadır; Hasbro, Warner Bros. Discovery veya üçüncü taraf uygulama yayıncılarıyla bağlantılı, onlar tarafından onaylanmış veya desteklenmiş değildir. Özellik karşılaştırmaları yazım tarihindeki Tadado sürümüne dayanır; diğer uygulamaların mağaza sayfalarını satın almadan önce kontrol edin.";
 
 const TR_PAGES: Record<
-  AlternativePageContent["id"],
+  ClassicAlternativeId,
   Omit<AlternativePageContent, "id">
 > = {
   charades: {
@@ -253,7 +253,7 @@ const TR_PAGES: Record<
   },
 };
 
-export function getTrAlternativePage(id: AlternativePageContent["id"]): AlternativePageContent {
+export function getTrAlternativePage(id: ClassicAlternativeId): AlternativePageContent {
   const page = TR_PAGES[id];
   return { id, ...page };
 }

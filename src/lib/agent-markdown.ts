@@ -1,4 +1,9 @@
 import "server-only";
+import { COMICS_COPY } from "@/lib/campaign-pages/comics";
+import { EVENTS_COPY } from "@/lib/campaign-pages/events";
+import { TRENDING_COPY } from "@/lib/campaign-pages/trending";
+import type { CampaignCopy } from "@/lib/campaign-pages/types";
+import { getHomeCopy } from "@/lib/home-copy";
 
 import {
   getAlternativeHref,
@@ -88,8 +93,27 @@ function doc(
 
 async function homeMarkdown(locale: Locale): Promise<string> {
   const dict = await getDictionary(locale);
+  const home = getHomeCopy(locale);
+  const headline = home.head.map((l) => l.replace(/[{}]/g, "")).join(" ");
   const body: string[] = [
-    `**${dict.hero.title}** ${dict.hero.subtitle}`,
+    `**${headline}** ${home.subLead} ${home.subBold}`,
+    "",
+    home.intro,
+    "",
+    `## ${home.ai.eyebrow}: ${home.ai.title}`,
+    "",
+    home.ai.body,
+    "",
+    `- ${home.ai.examplesLabel}: ${home.ai.topics.join(", ")}`,
+    `- ${home.ai.hint}`,
+    "",
+    `## ${home.xmas.deck} (${home.xmas.eyebrow})`,
+    "",
+    home.xmas.body,
+    "",
+    `- ${home.xmas.words.join(", ")}`,
+    `- ${home.xmas.themeTitle}: ${home.xmas.themeBody}`,
+    `- ${home.xmas.giftTitle}: ${home.xmas.giftBody}`,
     "",
     `## ${dict.howItWorks.title}`,
     "",
@@ -113,9 +137,12 @@ async function homeMarkdown(locale: Locale): Promise<string> {
     "",
     ...pricingMarkdownLines(),
     "",
-    ...faqBlock(dict.faq.items, dict.faq.title),
+    ...faqBlock(
+      [{ q: home.xmas.faqQ, a: home.xmas.faqA }, ...dict.faq.items.filter((_, i) => i !== 3)],
+      dict.faq.title,
+    ),
   ];
-  return doc(locale, `/${locale}`, dict.meta.title, dict.meta.description, body);
+  return doc(locale, `/${locale}`, home.meta.title, home.meta.description, body);
 }
 
 function modesHubMarkdown(locale: Locale): string {
@@ -274,6 +301,24 @@ function alternativesHubMarkdown(locale: Locale): string {
   return doc(locale, `/${locale}/alternatives`, "Tadado alternatives", "", body);
 }
 
+function campaignMarkdown<S extends string>(locale: Locale, path: string, copy: CampaignCopy<S>): string {
+  const body = [
+    copy.intro,
+    "",
+    ...Object.values<CampaignCopy<S>["sections"][S]>(copy.sections).flatMap((s) => [
+      `## ${s.title}`,
+      "",
+      s.body,
+      ...(s.card ? ["", `Example card: **${s.card.word}** (forbidden: ${s.card.forbidden.join(", ")})`] : []),
+      "",
+    ]),
+    ...faqBlock([...copy.faq], copy.faqTitle),
+    `${copy.ctaTitle}: ${copy.ctaBody}`,
+    ...(copy.disclaimer ? ["", `_${copy.disclaimer}_`] : []),
+  ];
+  return doc(locale, `/${locale}/${path}`, copy.h1, copy.metaDescription, body);
+}
+
 /** Returns Markdown for a site path (segments without the `.md` suffix), or null if unknown. */
 export async function renderPageMarkdown(segments: string[]): Promise<string | null> {
   const [lang = "en", section, slug, ...rest] = segments.map(decodeURIComponent);
@@ -293,6 +338,12 @@ export async function renderPageMarkdown(segments: string[]): Promise<string | n
       return slug ? compareMarkdown(locale, slug) : compareHubMarkdown(locale);
     case "alternatives":
       return slug ? alternativeMarkdown(locale, slug) : alternativesHubMarkdown(locale);
+    case "events":
+      return slug ? null : campaignMarkdown(locale, "events", EVENTS_COPY[locale]);
+    case "comics":
+      return slug ? null : campaignMarkdown(locale, "comics", COMICS_COPY[locale]);
+    case "trending":
+      return slug ? null : campaignMarkdown(locale, "trending", TRENDING_COPY[locale]);
     default:
       return null;
   }
@@ -312,6 +363,9 @@ export function allMarkdownPaths(): string[][] {
       [locale, "compare"],
       ...getGameComparisons(locale).map((c) => [locale, "compare", c.slug]),
       [locale, "alternatives"],
+      [locale, "events"],
+      [locale, "comics"],
+      [locale, "trending"],
       ...SEO_ALTERNATIVE_IDS.map((id) => [locale, "alternatives", alternativeSlugFor(locale, id)]),
     );
   }

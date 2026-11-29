@@ -1,11 +1,11 @@
 import type { Locale } from "@/lib/i18n-config";
 
-import type { AlternativeId, AlternativePageContent } from "./types";
+import type { AlternativePageContent, ClassicAlternativeId } from "./types";
 
 type PageBody = Omit<AlternativePageContent, "id">;
 
 /** Localized alternative pages for locales other than EN/TR. */
-export const LOCALE_ALTERNATIVE_PAGES: Partial<Record<Locale, Record<AlternativeId, PageBody>>> = {
+export const LOCALE_ALTERNATIVE_PAGES: Partial<Record<Locale, Record<ClassicAlternativeId, PageBody>>> = {
   es: {
     charades: {
       metaTitle: "Alternativa a las apps de charadas | Tadado, juego de palabras para fiestas",

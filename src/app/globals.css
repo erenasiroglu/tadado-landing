@@ -2251,3 +2251,17 @@ body.season-night:has(main.landing-home) {
     padding: 0.35rem 0.65rem;
   }
 }
+
+.header-season-link {
+  color: #f3dfa2 !important;
+}
+
+/* Site-wide snowfall canvas (components/seasonal/Snowfall.tsx). Above backgrounds, under the header. */
+.site-snowfall {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}

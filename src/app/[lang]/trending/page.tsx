@@ -1,67 +1,49 @@
 import { notFound } from "next/navigation";
-import type { Metadata } from "next";
 
-import { BackLink } from "@/components/landing/BackLink";
-import { Footer } from "@/components/landing/Footer";
-import { Header } from "@/components/landing/Header";
+import { CampaignPage, type CampaignSectionVisual } from "@/components/campaign/CampaignPage";
 import { TrendingCardsGrid } from "@/components/landing/TrendingCardsGrid";
-import { Badge } from "@/components/ui/badge";
-import { hasLocale, localeHref, LOCALES, type Locale } from "@/lib/i18n-config";
+import { campaignMetadata } from "@/lib/campaign-pages/metadata";
+import { TRENDING_COPY, type TrendingSectionId } from "@/lib/campaign-pages/trending";
+import { getDeckHref } from "@/lib/deck-catalog";
+import { hasLocale, LOCALES, type Locale } from "@/lib/i18n-config";
 import { getDictionary } from "@/lib/i18n-server";
-import { buildLanguageAlternates } from "@/lib/seo";
+import { modePageHref } from "@/lib/mode-pages";
 
 export function generateStaticParams() {
   return LOCALES.map((lang) => ({ lang }));
 }
 
-export async function generateMetadata({
-  params,
-}: PageProps<"/[lang]/trending">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/[lang]/trending">) {
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
-  const dict = await getDictionary(lang);
-  return {
-    title: `${dict.trending.title} | Tadado`,
-    description: dict.trending.subtitle,
-    alternates: {
-      canonical: `https://tadado.app/${lang}/trending`,
-      languages: buildLanguageAlternates("trending"),
-    },
-  };
+  return campaignMetadata(lang, "trending", TRENDING_COPY[lang]);
 }
 
+/** "Whatever is trending → a party game tonight": Tadado Mix, game/movie hype and AI Studio. */
 export default async function TrendingPage({ params }: PageProps<"/[lang]/trending">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
-
   const locale = lang as Locale;
   const dict = await getDictionary(locale);
 
+  const visuals: CampaignSectionVisual<TrendingSectionId>[] = [
+    { id: "mix", href: getDeckHref(locale, "mix"), skin: "crimson", image: "/images/deck-cards/classic-mix-deck-illustration.webp" },
+    { id: "games", href: modePageHref(locale, "ai-decks"), skin: "neon", image: "/images/deck-cards/cars-deck-illustration.webp" },
+    { id: "movies", href: `/${locale}/comics`, skin: "doom", image: "/images/deck-cards/heroes-deck-illustration.webp" },
+    { id: "ai", href: modePageHref(locale, "ai-decks"), skin: "neon", image: "/images/home/ai-celebrities.webp" },
+  ];
+
   return (
-    <>
-      <Header locale={locale} dict={dict} />
-      <main className="flex-1 py-12 md:py-16">
+    <CampaignPage locale={locale} dict={dict} path="trending" theme="trending" copy={TRENDING_COPY[locale]} visuals={visuals}>
+      <section className="home-section cp-trending-cards">
         <div className="section-shell">
-          <BackLink href={localeHref(locale)}>{dict.compare.back}</BackLink>
-
-          <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-            <div className="max-w-2xl">
-              <h1 className="text-balance text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl">
-                {dict.trending.title}
-              </h1>
-              <p className="mt-3 text-base text-muted-foreground sm:text-lg">{dict.trending.subtitle}</p>
-            </div>
-            <Badge variant="outline" className="w-fit border-border bg-lilac text-ink">
-              {dict.trending.badge}
-            </Badge>
-          </div>
-
+          <h2 className="home-h2 home-display text-center">{dict.trending.title}</h2>
+          <p className="mx-auto mt-3 max-w-2xl text-center text-[var(--h-lav)]">{dict.trending.subtitle}</p>
           <div className="mt-10">
             <TrendingCardsGrid locale={locale} dict={dict} />
           </div>
         </div>
-      </main>
-      <Footer locale={locale} dict={dict} />
-    </>
+      </section>
+    </CampaignPage>
   );
 }

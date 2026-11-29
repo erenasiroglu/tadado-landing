@@ -1,68 +1,31 @@
-import dynamic from "next/dynamic";
 import { notFound } from "next/navigation";
 
-import { BlogTeaser } from "@/components/landing/BlogTeaser";
-import { Faq } from "@/components/landing/Faq";
-import { FinalCTA } from "@/components/landing/FinalCTA";
+import {
+  HomeAiStudio,
+  HomeChristmas,
+  HomeFaq,
+  HomeFinalCta,
+  HomeHero,
+  HomeModes,
+  homeFaqItems,
+} from "@/components/home/HomeSections";
+import { SmoothScroll } from "@/components/home/SmoothScroll";
 import { Footer } from "@/components/landing/Footer";
-import { GameModeShowcase } from "@/components/landing/GameModeShowcase";
-import { LandingEvents } from "@/components/landing/LandingEvents";
 import { Header } from "@/components/landing/Header";
-import { HowItWorks } from "@/components/landing/HowItWorks";
-import { NewsletterSignup } from "@/components/landing/NewsletterSignup";
-import { Pricing } from "@/components/landing/Pricing";
-import { ProductBenefits } from "@/components/landing/ProductBenefits";
-import { ProductHuntBadge } from "@/components/landing/primitives/ProductHuntBadge";
-import { SeoGuides } from "@/components/landing/SeoGuides";
-import { TrustPromise } from "@/components/landing/TrustPromise";
-import { Hero } from "@/components/landing/Hero";
-import { MidnightLandingHero } from "@/components/landing/MidnightLandingHero";
-import { getBlogPosts } from "@/lib/blog";
+import { getHomeCopy } from "@/lib/home-copy";
 import { hasLocale, type Locale } from "@/lib/i18n";
 import { getDictionary } from "@/lib/i18n-server";
 import { applyLandingVariant } from "@/lib/landing-variants";
-import { isHalloweenSeasonalContent, isNightLandingTheme } from "@/lib/landing-theme";
-import { buildLandingJsonLd } from "@/lib/seo";
-import { cn } from "@/lib/utils";
+import { buildLandingJsonLd, buildPageMetadata } from "@/lib/seo";
 
-function SectionFallback({ className }: { className?: string }) {
-  return (
-    <div
-      className={cn("mx-auto max-w-6xl animate-pulse rounded-2xl surface-paper", className)}
-      aria-hidden
-    />
-  );
+import "@/components/home/home.css";
+
+export async function generateMetadata({ params }: PageProps<"/[lang]">) {
+  const { lang } = await params;
+  if (!hasLocale(lang)) return {};
+  const dict = await getDictionary(lang);
+  return buildPageMetadata(lang, { ...dict, meta: getHomeCopy(lang).meta });
 }
-
-const AiDeckBuilderDemo = dynamic(
-  () => import("@/components/landing/AiDeckBuilderDemo").then((m) => m.AiDeckBuilderDemo),
-  { loading: () => <SectionFallback className="min-h-[28rem] w-full" /> },
-);
-
-const PersonalizationSection = dynamic(
-  () => import("@/components/landing/PersonalizationSection").then((m) => m.PersonalizationSection),
-  { loading: () => <SectionFallback className="min-h-80 w-full" /> },
-);
-
-const DeckCarousel = dynamic(
-  () => import("@/components/landing/DeckCarousel").then((m) => m.DeckCarousel),
-  { loading: () => <SectionFallback className="min-h-96 w-full" /> },
-);
-
-const CommunitySection = dynamic(
-  () => import("@/components/landing/CommunitySection").then((m) => m.CommunitySection),
-  { loading: () => <SectionFallback className="min-h-[32rem] w-full" /> },
-);
-
-const TrendingCards = dynamic(
-  () => import("@/components/landing/TrendingCards").then((m) => m.TrendingCards),
-  { loading: () => <SectionFallback className="min-h-80 w-full" /> },
-);
-
-const Testimonials = dynamic(
-  () => import("@/components/landing/Testimonials").then((m) => m.Testimonials),
-  { loading: () => <SectionFallback className="min-h-72 w-full" /> },
-);
 
 export default async function LandingPage({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -70,39 +33,25 @@ export default async function LandingPage({ params }: PageProps<"/[lang]">) {
 
   const locale = lang as Locale;
   const dict = applyLandingVariant(locale, await getDictionary(locale));
-  const posts = await getBlogPosts(locale);
-  const night = isNightLandingTheme();
-  const jsonLd = buildLandingJsonLd(locale, dict, { halloween: isHalloweenSeasonalContent() });
+  const copy = getHomeCopy(locale);
+  const seoDict = { ...dict, meta: copy.meta, faq: { ...dict.faq, items: homeFaqItems(dict, copy) } };
+  const jsonLd = buildLandingJsonLd(locale, seoDict, { christmas: copy.xmas });
 
   return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <Header locale={locale} dict={dict} dark={night} />
+    <div className="home-page flex min-h-dvh flex-col">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <link rel="preload" href="/fonts/allo-900.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      <Header locale={locale} dict={dict} dark />
       <main className="landing-home flex-1">
-        {night ? <MidnightLandingHero locale={locale} dict={dict} /> : <Hero locale={locale} dict={dict} />}
-        <GameModeShowcase locale={locale} dict={dict} halloween={false} />
-        <LandingEvents locale={locale} dict={dict} />
-        <Testimonials locale={locale} dict={dict} />
-        <AiDeckBuilderDemo locale={locale} dict={dict} />
-        <DeckCarousel dict={dict} locale={locale} />
-        <HowItWorks dict={dict} />
-        <Pricing locale={locale} dict={dict} />
-        <TrustPromise locale={locale} dict={dict} />
-        <PersonalizationSection dict={dict} />
-        <ProductBenefits dict={dict} />
-        <CommunitySection dict={dict} locale={locale} />
-        <TrendingCards locale={locale} dict={dict} />
-        <SeoGuides locale={locale} dict={dict} landing />
-        <Faq dict={dict} />
-        <BlogTeaser locale={locale} dict={dict} posts={posts.slice(0, 1)} compact />
-        <NewsletterSignup dict={dict} locale={locale} compact />
-        <FinalCTA locale={locale} dict={dict} />
+        <HomeHero locale={locale} dict={dict} copy={copy} />
+        <HomeAiStudio locale={locale} dict={dict} copy={copy} />
+        <HomeChristmas locale={locale} dict={dict} copy={copy} />
+        <HomeModes locale={locale} dict={dict} copy={copy} />
+        <HomeFaq locale={locale} dict={dict} copy={copy} />
+        <HomeFinalCta locale={locale} dict={dict} copy={copy} />
       </main>
       <Footer locale={locale} dict={dict} />
-      <ProductHuntBadge copy={dict.productHunt} tone={night ? "night" : "light"} location="floating" />
-    </>
+      <SmoothScroll />
+    </div>
   );
 }

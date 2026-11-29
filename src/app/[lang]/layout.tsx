@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 
 import { AnalyticsScripts } from "@/components/analytics/AnalyticsScripts";
 import { MotionProvider } from "@/components/motion/MotionProvider";
+import { Snowfall } from "@/components/seasonal/Snowfall";
 import { AttributionProvider } from "@/components/analytics/AttributionProvider";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { hasLocale, isRtlLocale, LOCALES, type Locale } from "@/lib/i18n";
@@ -77,6 +78,7 @@ export default async function LangLayout({
         <MotionProvider>
           <TooltipProvider>{children}</TooltipProvider>
         </MotionProvider>
+        <Snowfall />
       </body>
     </html>
   );

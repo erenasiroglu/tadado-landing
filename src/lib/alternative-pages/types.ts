@@ -1,4 +1,7 @@
-export type AlternativeId = "charades" | "taboo" | "heads-up" | "nebuu";
+export type AlternativeId = "charades" | "taboo" | "heads-up" | "nebuu" | "splash";
+
+/** Ids whose copy lives in en.ts / tr.ts / locales.ts (splash has its own file). */
+export type ClassicAlternativeId = Exclude<AlternativeId, "splash">;
 
 export type AlternativeCompareCell = "yes" | "no" | "partial" | string;
 

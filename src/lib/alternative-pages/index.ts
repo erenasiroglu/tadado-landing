@@ -7,6 +7,7 @@ import {
   alternativeSlugFor,
   SEO_ALTERNATIVE_IDS,
 } from "./slugs";
+import { SPLASH_PAGES } from "./splash";
 import { getTrAlternativePage } from "./tr";
 import type { AlternativeId, AlternativePageContent } from "./types";
 
@@ -20,6 +21,9 @@ export {
 } from "./slugs";
 
 export function getAlternativePageContent(locale: Locale, id: AlternativeId): AlternativePageContent {
+  if (id === "splash") {
+    return { id, ...SPLASH_PAGES[locale] };
+  }
   if (locale === "tr") {
     return getTrAlternativePage(id);
   }

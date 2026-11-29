@@ -1,10 +1,10 @@
-import type { AlternativePageContent } from "./types";
+import type { ClassicAlternativeId, AlternativePageContent } from "./types";
 
 const DISCLAIMER =
   "Game names such as Taboo®, Heads Up!®, and Charades refer to well-known party game formats. Third-party app names (including Nebuu) are trademarks of their respective owners. Tadado is developed by Tadado Game Development and is not affiliated with, endorsed by, or sponsored by Hasbro, Warner Bros. Discovery, or other publishers. Feature notes reflect our product at the time of writing and may differ in other apps; check each store listing before you buy.";
 
 const EN_PAGES: Record<
-  AlternativePageContent["id"],
+  ClassicAlternativeId,
   Omit<AlternativePageContent, "id">
 > = {
   charades: {
@@ -245,7 +245,7 @@ const EN_PAGES: Record<
   },
 };
 
-export function getEnAlternativePage(id: AlternativePageContent["id"]): AlternativePageContent {
+export function getEnAlternativePage(id: ClassicAlternativeId): AlternativePageContent {
   const page = EN_PAGES[id];
   return { id, ...page };
 }

@@ -79,6 +79,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const guidesLanguages = buildLanguageAlternates("guides");
   const teamLanguages = buildLanguageAlternates("team");
   const trendingLanguages = buildLanguageAlternates("trending");
+  const eventsLanguages = buildLanguageAlternates("events");
+  const comicsLanguages = buildLanguageAlternates("comics");
   const supportLanguages = buildLanguageAlternates("support");
   const marketingLanguages = buildLanguageAlternates("marketing");
 
@@ -123,8 +125,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       {
         url: `${base}/${locale}/trending`,
         changeFrequency: "weekly",
-        priority: 0.8,
+        priority: 0.85,
         alternates: { languages: trendingLanguages },
+      },
+      {
+        url: `${base}/${locale}/events`,
+        changeFrequency: "weekly",
+        priority: 0.85,
+        alternates: { languages: eventsLanguages },
+      },
+      {
+        url: `${base}/${locale}/comics`,
+        changeFrequency: "weekly",
+        priority: 0.85,
+        alternates: { languages: comicsLanguages },
       },
       {
         url: `${base}/${locale}/support`,

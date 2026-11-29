@@ -71,7 +71,8 @@ export type DownloadSource =
   | "trending_deck"
   | "ai_demo"
   | "share_link"
-  | "halloween_event";
+  | "halloween_event"
+  | "campaign_page";
 
 export type SectionId =
   | "hero"
