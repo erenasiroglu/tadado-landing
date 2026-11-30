@@ -101,8 +101,8 @@ html.lenis {
 
 /* ---------- Hero ---------- */
 .home-hero {
-  --section-bg:
-    linear-gradient(160deg, var(--h-frost-night) 0%, var(--h-plum) 55%, #241040 100%);
+  /* No purple wash: the hero sits on the plain page gradient. */
+  --section-bg: none;
 }
 /* ---------- Seamless sections ----------
    Every section glow lives on a masked ::before, so it fades to transparent before the section edge

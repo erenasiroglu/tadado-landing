@@ -2,8 +2,9 @@
 
 /* ---------- Worldwide ---------- */
 .home-world {
-  /* No decorative glows: the page gradient shows through. */
-  --section-bg: none;
+  /* Only glow on the section: warm light cast down by the fairy lights along the top. */
+  --section-bg: radial-gradient(50rem 20rem at 50% 1.5rem, rgb(230 210 168 / 0.12), transparent 70%);
+  --seam-top: 2.5rem;
 }
 
 /* String of warm fairy lights across the top. */
