@@ -101,20 +101,56 @@ html.lenis {
 
 /* ---------- Hero ---------- */
 .home-hero {
-  background:
+  --section-bg:
     radial-gradient(60rem 42rem at 8% -10%, rgb(90 46 150 / 0.45), transparent 70%),
     radial-gradient(48rem 36rem at 80% 55%, rgb(108 68 172 / 0.32), transparent 70%),
     radial-gradient(28rem 18rem at 70% 0%, rgb(230 210 168 / 0.1), transparent 70%),
     linear-gradient(160deg, var(--h-frost-night) 0%, var(--h-plum) 55%, #241040 100%);
 }
-.home-hero::after {
+/* ---------- Seamless sections ----------
+   Every section glow lives on a masked ::before, so it fades to transparent before the section edge
+   and the page gradient underneath carries straight through. No section ever shows a seam.
+   A section sets its glows with --section-bg; heroes under the header only fade at the bottom. */
+.home-hero,
+.home-xmas,
+.home-world,
+.home-price,
+.home-final,
+.cp-hero,
+.bp-hero,
+.bp-post-hero {
+  --seam-top: 8rem;
+  --seam-bottom: 8rem;
+  position: relative;
+  isolation: isolate;
+}
+.home-hero,
+.cp-hero,
+.bp-hero,
+.bp-post-hero {
+  --seam-top: 0px;
+}
+:is(.home-hero, .home-xmas, .home-world, .home-price, .home-final, .cp-hero, .bp-hero, .bp-post-hero)::before {
   content: "";
   position: absolute;
-  inset: auto 0 0;
-  height: 7rem;
-  z-index: 1;
+  inset: 0;
+  z-index: -1;
   pointer-events: none;
-  background: linear-gradient(180deg, transparent, #190e2c);
+  background: var(--section-bg, none);
+  -webkit-mask-image: linear-gradient(
+    180deg,
+    transparent 0,
+    #000 var(--seam-top),
+    #000 calc(100% - var(--seam-bottom)),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    180deg,
+    transparent 0,
+    #000 var(--seam-top),
+    #000 calc(100% - var(--seam-bottom)),
+    transparent 100%
+  );
 }
 
 .home-season-pill {
@@ -549,7 +585,7 @@ html.lenis {
 
 /* Christmas Soul */
 .home-xmas {
-  background:
+  --section-bg:
     radial-gradient(50rem 30rem at 30% 45%, rgb(230 210 168 / 0.08), transparent 70%),
     linear-gradient(180deg, transparent, rgb(44 26 77 / 0.6) 50%, transparent);
 }
@@ -745,7 +781,7 @@ html.lenis {
 
 /* Final CTA */
 .home-final {
-  background:
+  --section-bg:
     /* Glow sized as a % of the section height so it fades out before the top edge
        (a fixed 26rem ellipse at 30% overflowed the section and left a hard line under the FAQ). */
     radial-gradient(40rem 44% at 50% 50%, rgb(108 68 172 / 0.42), transparent 100%),
@@ -769,8 +805,9 @@ html.lenis {
 
 /* Footer on the dark home canvas */
 .home-page footer {
-  background: var(--h-ink) !important;
-  border-color: var(--h-border) !important;
+  /* Transparent and borderless: the page gradient runs straight into the footer with no seam. */
+  background: transparent !important;
+  border-color: transparent !important;
   --muted-foreground: var(--h-lav-muted);
   --foreground: var(--h-cream);
   color: var(--h-cream);

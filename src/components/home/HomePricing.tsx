@@ -116,7 +116,7 @@ export function HomePricing({ locale, copy }: Props) {
             <Gift aria-hidden className="size-4" />
             {p.eyebrow}
           </p>
-          <h2 id="home-price-title" className="home-h2 home-display mt-4">
+          <h2 id="home-price-title" className="home-h2 home-display mt-7">
             {p.title}
           </h2>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-[var(--h-lav)] sm:text-lg">{p.body}</p>
