@@ -102,7 +102,6 @@ html.lenis {
 /* ---------- Hero ---------- */
 .home-hero {
   --section-bg:
-    radial-gradient(28rem 18rem at 70% 0%, rgb(230 210 168 / 0.1), transparent 70%),
     linear-gradient(160deg, var(--h-frost-night) 0%, var(--h-plum) 55%, #241040 100%);
 }
 /* ---------- Seamless sections ----------
@@ -583,9 +582,7 @@ html.lenis {
 
 /* Christmas Soul */
 .home-xmas {
-  --section-bg:
-    radial-gradient(50rem 30rem at 30% 45%, rgb(230 210 168 / 0.08), transparent 70%),
-    linear-gradient(180deg, transparent, rgb(44 26 77 / 0.6) 50%, transparent);
+  --section-bg: none;
 }
 .home-xmas__card {
   display: grid;
@@ -1072,9 +1069,7 @@ button.home-topic--active:hover {
   padding: 1.75rem;
   border-radius: 1.75rem;
   border: 1px solid var(--h-border);
-  background:
-    radial-gradient(28rem 14rem at 0% 0%, rgb(255 97 84 / 0.14), transparent 70%),
-    rgb(200 186 251 / 0.05);
+  background: rgb(200 186 251 / 0.05);
 }
 @media (min-width: 860px) {
   .home-ph {
