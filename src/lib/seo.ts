@@ -307,6 +307,7 @@ export function buildLandingJsonLd(
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
+      inLanguage: locale,
       mainEntity: dict.faq.items.map((item) => ({
         "@type": "Question",
         name: item.q,
@@ -326,28 +327,62 @@ export function buildBlogPostJsonLd(
     description: string;
     slug: string;
     date: string;
+    updated?: string;
     author?: string;
+    summary?: string;
+    keywords?: string[];
+    category?: string;
+    wordCount?: number;
     schemaItemList?: string[];
     schemaHowTo?: { name: string; steps: string[] };
     alternateSlug?: string;
     alternateLocale?: Locale;
     contentHtml?: string;
   },
+  labels: { home: string; blog: string } = { home: "Tadado", blog: "Blog" },
 ) {
   const url = `${BRAND.domain}/${locale}/blog/${post.slug}`;
+  const publisher = {
+    "@type": "Organization",
+    "@id": `${BRAND.domain}/#organization`,
+    name: BRAND.developer,
+    url: BRAND.domain,
+    logo: { "@type": "ImageObject", url: `${BRAND.domain}/icon.png` },
+  };
+  const app = {
+    "@type": "MobileApplication",
+    "@id": `${BRAND.domain}/#app`,
+    name: BRAND.name,
+    applicationCategory: "GameApplication",
+    operatingSystem: "iOS, Android",
+    url: `${BRAND.domain}/${locale}`,
+    downloadUrl: [getAppStoreUrl(locale), getPlayStoreUrl(locale)],
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  };
   const graph: Record<string, unknown>[] = [
     {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
+      "@id": `${url}#article`,
       headline: post.title,
       description: post.description,
+      abstract: post.summary ?? post.description,
       datePublished: post.date,
+      dateModified: post.updated ?? post.date,
       inLanguage: locale,
+      url,
+      image: `${BRAND.domain}/${locale}/opengraph-image`,
+      ...(post.keywords && post.keywords.length > 0 ? { keywords: post.keywords.join(", ") } : {}),
+      ...(post.category ? { articleSection: post.category } : {}),
+      ...(post.wordCount ? { wordCount: post.wordCount } : {}),
       author: post.author
-        ? { "@type": "Person", name: post.author }
-        : { "@type": "Organization", name: BRAND.developer },
-      publisher: { "@type": "Organization", name: BRAND.developer },
-      mainEntityOfPage: url,
+        ? { "@type": "Person", name: post.author, worksFor: { "@id": `${BRAND.domain}/#organization` } }
+        : publisher,
+      publisher,
+      about: app,
+      mainEntityOfPage: { "@type": "WebPage", "@id": url },
+      isPartOf: { "@type": "Blog", "@id": `${BRAND.domain}/${locale}/blog#blog`, name: `${BRAND.name} Blog` },
+      speakable: { "@type": "SpeakableSpecification", cssSelector: [".bp-h1", ".bp-tldr"] },
       isAccessibleForFree: true,
     },
     {
@@ -357,13 +392,13 @@ export function buildBlogPostJsonLd(
         {
           "@type": "ListItem",
           position: 1,
-          name: "Home",
+          name: labels.home,
           item: `${BRAND.domain}/${locale}`,
         },
         {
           "@type": "ListItem",
           position: 2,
-          name: "Blog",
+          name: labels.blog,
           item: `${BRAND.domain}/${locale}/blog`,
         },
         {
@@ -422,7 +457,7 @@ export function buildBlogPostJsonLd(
 function extractFaqPairs(html: string): { q: string; a: string }[] {
   const strip = (value: string) => value.replace(/<[^>]+>/g, "").trim();
   const pairs: { q: string; a: string }[] = [];
-  const pattern = /<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g;
+  const pattern = /<h3[^>]*>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g;
   for (const match of html.matchAll(pattern)) {
     const q = strip(match[1]);
     if (/[?？]$/.test(q)) pairs.push({ q, a: strip(match[2]) });

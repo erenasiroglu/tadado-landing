@@ -1,29 +1,28 @@
-import type { Dictionary, Locale } from "@/lib/i18n";
+import Image from "next/image";
 
-import { StoreBadges } from "@/components/landing/StoreBadges";
-import { SOCIAL_LINKS } from "@/lib/social";
+import { HomeStoreButtons } from "@/components/home/HomeSections";
+import type { BlogCopy } from "@/lib/blog-copy";
+import type { Dictionary, Locale } from "@/lib/i18n";
+import { cn } from "@/lib/utils";
 
 interface PostCtaProps {
   locale: Locale;
   dict: Dictionary;
+  copy: BlogCopy;
+  className?: string;
+  compact?: boolean;
 }
 
-export function PostCta({ locale, dict }: PostCtaProps) {
+/** Download card with Tado: end of article (full) and sticky sidebar (compact). */
+export function PostCta({ locale, dict, copy, className, compact = false }: PostCtaProps) {
   return (
-    <aside className="glass mt-12 rounded-2xl p-8 text-center">
-      <h3 className="text-xl font-bold text-foreground">{dict.cta.title}</h3>
-      <StoreBadges locale={locale} a11y={dict.a11y} className="mt-6 justify-center" />
-      <p className="mt-6 text-sm text-muted-foreground">
-        Join the community on{" "}
-        <a href={SOCIAL_LINKS.instagram.href} className="text-ink hover:underline" target="_blank" rel="noopener noreferrer">
-          Instagram
-        </a>{" "}
-        and{" "}
-        <a href={SOCIAL_LINKS.tiktok.href} className="text-ink hover:underline" target="_blank" rel="noopener noreferrer">
-          TikTok
-        </a>
-        .
-      </p>
+    <aside className={cn("bp-cta", compact && "bp-cta--compact", className)} aria-label={copy.ctaTitle}>
+      <Image src="/images/home/tado.webp" alt="" width={400} height={415} loading="lazy" className="bp-cta__tado" />
+      <div className="bp-cta__text">
+        <p className="bp-cta__title home-display">{copy.ctaTitle}</p>
+        <p className="bp-cta__body">{copy.ctaBody}</p>
+        <HomeStoreButtons locale={locale} dict={dict} source="blog_post" className="bp-cta__stores" />
+      </div>
     </aside>
   );
 }

@@ -72,7 +72,9 @@ export type DownloadSource =
   | "ai_demo"
   | "share_link"
   | "halloween_event"
-  | "campaign_page";
+  | "campaign_page"
+  | "blog_index"
+  | "blog_post";
 
 export type SectionId =
   | "hero"

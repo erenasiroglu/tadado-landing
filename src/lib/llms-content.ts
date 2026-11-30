@@ -4,7 +4,7 @@ import { EVENTS_COPY } from "@/lib/campaign-pages/events";
 import { TRENDING_COPY } from "@/lib/campaign-pages/trending";
 import { getHomeCopy } from "@/lib/home-copy";
 
-import { getAllBlogSlugs, getBlogPosts } from "@/lib/blog";
+import { getBlogPostHeadlines, getBlogPosts } from "@/lib/blog";
 import { getAlternativeHref, getAlternativePageContent, SEO_ALTERNATIVE_IDS } from "@/lib/alternative-pages";
 import { BRAND } from "@/lib/brand";
 import { getDeckPageContent } from "@/lib/deck-seo-content";
@@ -72,6 +72,7 @@ export function buildLlmsTxt(): string {
     "",
     `- ${PRICING_PLAN.mix.name}: free. ${PRICING_PLAN.mix.description.replace(/^Free for everyone\. /, "")}`,
     `- ${PRICING_PLAN.premiumWeekly.name}: ${PRICING_PLAN.premiumWeekly.description}`,
+    `- ${PRICING_PLAN.lifetime.name}: ${PRICING_PLAN.lifetime.description}`,
     ...PRICING_PLAN.aiCreditPacks.map((a) => `- ${a.name}: $${a.priceUsd} one-time`),
     "",
     "## Landing pages (all languages)",
@@ -149,9 +150,8 @@ export function buildLlmsTxt(): string {
     const label = LANGUAGE_DISPLAY[locale].label;
     lines.push(`### ${label}`, "");
     lines.push(`- [Blog index](${BRAND.domain}/${locale}/blog)`, "");
-    for (const { locale: postLocale, slug } of getAllBlogSlugs()) {
-      if (postLocale !== locale) continue;
-      lines.push(`- [${slug}](${blogUrl(locale, slug)})`);
+    for (const { slug, title, description } of getBlogPostHeadlines(locale)) {
+      lines.push(`- [${title}](${blogUrl(locale, slug)}.md): ${description}`);
     }
     lines.push("");
   }
@@ -236,8 +236,10 @@ export async function buildLlmsFullTxt(): Promise<string> {
       lines.push(
         `#### ${post.title}`,
         `- URL: ${blogUrl(locale, post.slug)}`,
-        `- Date: ${post.date}`,
+        `- Date: ${post.date}${post.updated !== post.date ? ` (updated ${post.updated})` : ""}`,
         `- Description: ${post.description}`,
+        ...(post.summary ? [`- Answer: ${post.summary}`] : []),
+        `- Markdown: ${blogUrl(locale, post.slug)}.md`,
       );
       for (const alt of post.alternates.filter((a) => a.locale !== locale)) {
         lines.push(`- Alternate (${alt.locale}): ${blogUrl(alt.locale, alt.slug)}`);

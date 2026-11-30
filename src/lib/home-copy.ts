@@ -69,7 +69,7 @@ const en: HomeCopy = {
   subBold: "friends.",
   intro:
     "Type any topic and AI turns it into a deck in seconds. Play it as Forbidden Words, Heads Up or Imposter, all on one phone.",
-  storeNote: "Free on iPhone and Android · No ads",
+  storeNote: "3 days free, every deck · iPhone & Android · No ads",
   rating: "5.0 on the App Store",
   phones: {
     tabooWord: "SNOWMAN",
@@ -111,11 +111,11 @@ const en: HomeCopy = {
   pitch: {
     title: "Tired of board games?",
     body: "Buy Tadado once and the fun is yours: anywhere, in any language, any time, with 3 game modes on one phone. No box, no lost cards, no setup.",
-    perks: ["Buy once, no subscription", "Yours on every device", "Play in 17 languages", "3 game modes, one phone"],
+    perks: ["Lifetime: buy once, keep forever", "Yours on every device", "Play in 17 languages", "3 game modes, one phone"],
   },
   modesTitle: "Three ways to play",
   modesMore: "How to play",
-  final: { title: "Game night starts here.", body: "One phone. Any topic. Everyone's invited." },
+  final: { title: "Game night starts here.", body: "One phone. Any topic. Start with 3 days free." },
 };
 
 const tr: HomeCopy = {
@@ -130,7 +130,7 @@ const tr: HomeCopy = {
   subBold: "arkadaşlarınla oyna.",
   intro:
     "Aklındaki konuyu yaz, yapay zeka saniyeler içinde desteyi hazırlasın. Yasaklı Kelimeler, Alnında Tahmin ya da Casus olarak tek telefonda oyna.",
-  storeNote: "iPhone ve Android'de ücretsiz · Reklamsız",
+  storeNote: "3 gün tüm desteler ücretsiz · iPhone ve Android · Reklamsız",
   rating: "App Store'da 5.0",
   phones: {
     tabooWord: "KARDAN ADAM",
@@ -172,11 +172,11 @@ const tr: HomeCopy = {
   pitch: {
     title: "Kutu oyunlarından sıkıldın mı?",
     body: "Tadado'yu bir kez al, eğlence hep seninle: istediğin yerde, istediğin dilde, istediğin an. Tek telefonda 3 farklı oyun modu. Kutu yok, kaybolan kart yok, kurulum yok.",
-    perks: ["Bir kez al, abonelik yok", "Tüm cihazlarında senin", "17 dilde oyna", "Tek telefonda 3 oyun modu"],
+    perks: ["Ömür boyu: bir kez al, hep senin", "Tüm cihazlarında senin", "17 dilde oyna", "Tek telefonda 3 oyun modu"],
   },
   modesTitle: "Üç farklı oyun",
   modesMore: "Nasıl oynanır",
-  final: { title: "Oyun gecesi burada başlar.", body: "Tek telefon. İstediğin konu. Herkes davetli." },
+  final: { title: "Oyun gecesi burada başlar.", body: "Tek telefon. İstediğin konu. 3 gün ücretsiz başla." },
 };
 
 const es: HomeCopy = {
@@ -191,7 +191,7 @@ const es: HomeCopy = {
   subBold: "amigos.",
   intro:
     "Escribe un tema y la IA lo convierte en un mazo en segundos. Juégalo como Palabras prohibidas, Heads Up o Impostor en un solo móvil.",
-  storeNote: "Gratis en iPhone y Android · Sin anuncios",
+  storeNote: "3 días gratis, todos los mazos · iPhone y Android · Sin anuncios",
   rating: "5.0 en el App Store",
   phones: {
     tabooWord: "MUÑECO DE NIEVE",
@@ -233,11 +233,11 @@ const es: HomeCopy = {
   pitch: {
     title: "¿Cansado de los juegos de mesa?",
     body: "Compra Tadado una vez y la diversión es tuya: en cualquier lugar, en cualquier idioma, cuando quieras. 3 modos de juego en un solo móvil. Sin caja, sin cartas perdidas, sin preparación.",
-    perks: ["Paga una vez, sin suscripción", "Tuyo en todos tus dispositivos", "Juega en 17 idiomas", "3 modos en un solo móvil"],
+    perks: ["Vitalicio: paga una vez, para siempre", "Tuyo en todos tus dispositivos", "Juega en 17 idiomas", "3 modos en un solo móvil"],
   },
   modesTitle: "Tres formas de jugar",
   modesMore: "Cómo se juega",
-  final: { title: "La noche de juegos empieza aquí.", body: "Un móvil. Cualquier tema. Todos invitados." },
+  final: { title: "La noche de juegos empieza aquí.", body: "Un móvil. Cualquier tema. Empieza con 3 días gratis." },
 };
 
 const ptBR: HomeCopy = {
@@ -252,7 +252,7 @@ const ptBR: HomeCopy = {
   subBold: "amigos.",
   intro:
     "Escreva um tema e a IA transforma em baralho em segundos. Jogue como Palavras Proibidas, Na Testa ou Impostor em um só celular.",
-  storeNote: "Grátis no iPhone e Android · Sem anúncios",
+  storeNote: "3 dias grátis, todos os baralhos · iPhone e Android · Sem anúncios",
   rating: "5.0 na App Store",
   phones: {
     tabooWord: "BONECO DE NEVE",
@@ -294,11 +294,11 @@ const ptBR: HomeCopy = {
   pitch: {
     title: "Cansou dos jogos de tabuleiro?",
     body: "Compre o Tadado uma vez e a diversão é sua: em qualquer lugar, em qualquer idioma, a qualquer hora. 3 modos de jogo em um só celular. Sem caixa, sem cartas perdidas, sem preparação.",
-    perks: ["Pague uma vez, sem assinatura", "Seu em todos os aparelhos", "Jogue em 17 idiomas", "3 modos em um só celular"],
+    perks: ["Vitalício: pague uma vez, para sempre", "Seu em todos os aparelhos", "Jogue em 17 idiomas", "3 modos em um só celular"],
   },
   modesTitle: "Três jeitos de jogar",
   modesMore: "Como jogar",
-  final: { title: "A noite de jogos começa aqui.", body: "Um celular. Qualquer tema. Todo mundo convidado." },
+  final: { title: "A noite de jogos começa aqui.", body: "Um celular. Qualquer tema. Comece com 3 dias grátis." },
 };
 
 const fr: HomeCopy = {
@@ -313,7 +313,7 @@ const fr: HomeCopy = {
   subBold: "amis.",
   intro:
     "Écris un thème et l'IA en fait un deck en quelques secondes. Joue en Mots interdits, Heads Up ou Imposteur sur un seul téléphone.",
-  storeNote: "Gratuit sur iPhone et Android · Sans pub",
+  storeNote: "3 jours gratuits, tous les decks · iPhone et Android · Sans pub",
   rating: "5,0 sur l'App Store",
   phones: {
     tabooWord: "BONHOMME DE NEIGE",
@@ -355,11 +355,11 @@ const fr: HomeCopy = {
   pitch: {
     title: "Marre des jeux de société ?",
     body: "Achète Tadado une fois et le fun est à toi : partout, dans toutes les langues, à tout moment. 3 modes de jeu sur un seul téléphone. Pas de boîte, pas de cartes perdues, pas de mise en place.",
-    perks: ["Payé une fois, sans abonnement", "À toi sur tous tes appareils", "Joue en 17 langues", "3 modes sur un seul téléphone"],
+    perks: ["À vie : payé une fois, pour toujours", "À toi sur tous tes appareils", "Joue en 17 langues", "3 modes sur un seul téléphone"],
   },
   modesTitle: "Trois façons de jouer",
   modesMore: "Comment jouer",
-  final: { title: "La soirée jeux commence ici.", body: "Un téléphone. N'importe quel sujet. Tout le monde est invité." },
+  final: { title: "La soirée jeux commence ici.", body: "Un téléphone. N'importe quel sujet. Commence avec 3 jours gratuits." },
 };
 
 const de: HomeCopy = {
@@ -374,7 +374,7 @@ const de: HomeCopy = {
   subBold: "Freunden spielen.",
   intro:
     "Gib ein Thema ein und die KI macht daraus in Sekunden ein Deck. Spiel es als Verbotene Wörter, Heads Up oder Hochstapler auf einem Handy.",
-  storeNote: "Gratis für iPhone und Android · Keine Werbung",
+  storeNote: "3 Tage gratis, alle Decks · iPhone und Android · Keine Werbung",
   rating: "5,0 im App Store",
   phones: {
     tabooWord: "SCHNEEMANN",
@@ -416,11 +416,11 @@ const de: HomeCopy = {
   pitch: {
     title: "Keine Lust mehr auf Brettspiele?",
     body: "Kauf Tadado einmal und der Spaß gehört dir: überall, in jeder Sprache, jederzeit. 3 Spielmodi auf einem Handy. Keine Schachtel, keine verlorenen Karten, kein Aufbau.",
-    perks: ["Einmal kaufen, kein Abo", "Auf all deinen Geräten", "In 17 Sprachen spielen", "3 Spielmodi, ein Handy"],
+    perks: ["Lifetime: einmal kaufen, für immer", "Auf all deinen Geräten", "In 17 Sprachen spielen", "3 Spielmodi, ein Handy"],
   },
   modesTitle: "Drei Arten zu spielen",
   modesMore: "So wird gespielt",
-  final: { title: "Der Spieleabend startet hier.", body: "Ein Handy. Jedes Thema. Alle sind dabei." },
+  final: { title: "Der Spieleabend startet hier.", body: "Ein Handy. Jedes Thema. Starte mit 3 Tagen gratis." },
 };
 
 const it: HomeCopy = {
@@ -435,7 +435,7 @@ const it: HomeCopy = {
   subBold: "amici.",
   intro:
     "Scrivi un tema e l'IA lo trasforma in un mazzo in pochi secondi. Giocalo come Parole vietate, Heads Up o Impostore su un solo telefono.",
-  storeNote: "Gratis su iPhone e Android · Senza pubblicità",
+  storeNote: "3 giorni gratis, tutti i mazzi · iPhone e Android · Senza pubblicità",
   rating: "5,0 sull'App Store",
   phones: {
     tabooWord: "PUPAZZO DI NEVE",
@@ -477,11 +477,11 @@ const it: HomeCopy = {
   pitch: {
     title: "Stanco dei giochi da tavolo?",
     body: "Compra Tadado una volta e il divertimento è tuo: ovunque, in ogni lingua, quando vuoi. 3 modalità di gioco su un solo telefono. Niente scatola, niente carte perse, niente preparazione.",
-    perks: ["Paghi una volta, nessun abbonamento", "Tuo su tutti i dispositivi", "Gioca in 17 lingue", "3 modalità, un telefono"],
+    perks: ["A vita: paghi una volta, per sempre", "Tuo su tutti i dispositivi", "Gioca in 17 lingue", "3 modalità, un telefono"],
   },
   modesTitle: "Tre modi di giocare",
   modesMore: "Come si gioca",
-  final: { title: "La serata giochi inizia qui.", body: "Un telefono. Qualsiasi tema. Tutti invitati." },
+  final: { title: "La serata giochi inizia qui.", body: "Un telefono. Qualsiasi tema. Inizia con 3 giorni gratis." },
 };
 
 const ru: HomeCopy = {
@@ -496,7 +496,7 @@ const ru: HomeCopy = {
   subBold: "друзьями.",
   intro:
     "Напиши тему, и ИИ за секунды превратит её в колоду. Играй в Запретные слова, Слово на лбу или Самозванца на одном телефоне.",
-  storeNote: "Бесплатно на iPhone и Android · Без рекламы",
+  storeNote: "3 дня бесплатно, все колоды · iPhone и Android · Без рекламы",
   rating: "5.0 в App Store",
   phones: {
     tabooWord: "СНЕГОВИК",
@@ -538,11 +538,11 @@ const ru: HomeCopy = {
   pitch: {
     title: "Надоели настольные игры?",
     body: "Купи Tadado один раз, и веселье всегда с тобой: где угодно, на любом языке, в любой момент. 3 игровых режима на одном телефоне. Ни коробки, ни потерянных карточек, ни подготовки.",
-    perks: ["Покупка один раз, без подписки", "На всех твоих устройствах", "Играй на 17 языках", "3 режима на одном телефоне"],
+    perks: ["Навсегда: купи один раз", "На всех твоих устройствах", "Играй на 17 языках", "3 режима на одном телефоне"],
   },
   modesTitle: "Три способа играть",
   modesMore: "Как играть",
-  final: { title: "Игровой вечер начинается здесь.", body: "Один телефон. Любая тема. Все приглашены." },
+  final: { title: "Игровой вечер начинается здесь.", body: "Один телефон. Любая тема. Начни с 3 бесплатных дней." },
 };
 
 const el: HomeCopy = {
@@ -557,7 +557,7 @@ const el: HomeCopy = {
   subBold: "φίλους.",
   intro:
     "Γράψε ένα θέμα και το AI το κάνει τράπουλα σε δευτερόλεπτα. Παίξε Απαγορευμένες λέξεις, Heads Up ή Απατεώνα σε ένα κινητό.",
-  storeNote: "Δωρεάν σε iPhone και Android · Χωρίς διαφημίσεις",
+  storeNote: "3 ημέρες δωρεάν, όλες οι τράπουλες · iPhone και Android · Χωρίς διαφημίσεις",
   rating: "5.0 στο App Store",
   phones: {
     tabooWord: "ΧΙΟΝΑΝΘΡΩΠΟΣ",
@@ -599,11 +599,11 @@ const el: HomeCopy = {
   pitch: {
     title: "Βαρέθηκες τα επιτραπέζια;",
     body: "Αγόρασε το Tadado μία φορά και η διασκέδαση είναι δική σου: παντού, σε κάθε γλώσσα, όποτε θες. 3 τρόποι παιχνιδιού σε ένα κινητό. Χωρίς κουτί, χωρίς χαμένες κάρτες, χωρίς στήσιμο.",
-    perks: ["Μία αγορά, χωρίς συνδρομή", "Δικό σου σε όλες τις συσκευές", "Παίξε σε 17 γλώσσες", "3 τρόποι σε ένα κινητό"],
+    perks: ["Εφ' όρου ζωής: μία αγορά, για πάντα", "Δικό σου σε όλες τις συσκευές", "Παίξε σε 17 γλώσσες", "3 τρόποι σε ένα κινητό"],
   },
   modesTitle: "Τρεις τρόποι να παίξεις",
   modesMore: "Πώς παίζεται",
-  final: { title: "Η βραδιά παιχνιδιών ξεκινά εδώ.", body: "Ένα κινητό. Όποιο θέμα θες. Όλοι καλεσμένοι." },
+  final: { title: "Η βραδιά παιχνιδιών ξεκινά εδώ.", body: "Ένα κινητό. Όποιο θέμα θες. Ξεκίνα με 3 ημέρες δωρεάν." },
 };
 
 const ar: HomeCopy = {
@@ -618,7 +618,7 @@ const ar: HomeCopy = {
   subBold: "أصدقائك.",
   intro:
     "اكتب أي موضوع وسيحوّله الذكاء الاصطناعي إلى مجموعة في ثوانٍ. العبها كالكلمات الممنوعة أو تخمين الجبين أو المحتال على هاتف واحد.",
-  storeNote: "مجاني على iPhone وAndroid · بدون إعلانات",
+  storeNote: "3 أيام مجانًا لكل المجموعات · iPhone وAndroid · بدون إعلانات",
   rating: "5.0 على App Store",
   phones: {
     tabooWord: "رجل الثلج",
@@ -660,11 +660,11 @@ const ar: HomeCopy = {
   pitch: {
     title: "مللت من ألعاب الطاولة؟",
     body: "اشترِ Tadado مرة واحدة والمتعة لك: في أي مكان وبأي لغة وفي أي وقت. ثلاثة أنماط لعب على هاتف واحد. بلا علبة ولا بطاقات ضائعة ولا تجهيز.",
-    perks: ["ادفع مرة واحدة بلا اشتراك", "لك على كل أجهزتك", "العب بـ17 لغة", "3 أنماط على هاتف واحد"],
+    perks: ["مدى الحياة: ادفع مرة واحدة للأبد", "لك على كل أجهزتك", "العب بـ17 لغة", "3 أنماط على هاتف واحد"],
   },
   modesTitle: "ثلاث طرق للعب",
   modesMore: "طريقة اللعب",
-  final: { title: "ليلة الألعاب تبدأ هنا.", body: "هاتف واحد. أي موضوع. الجميع مدعو." },
+  final: { title: "ليلة الألعاب تبدأ هنا.", body: "هاتف واحد. أي موضوع. ابدأ بـ3 أيام مجانًا." },
 };
 
 const zh: HomeCopy = {
@@ -678,7 +678,7 @@ const zh: HomeCopy = {
   subLead: "然后和",
   subBold: "朋友一起玩！",
   intro: "输入任意主题，AI 几秒生成卡组。用一部手机玩禁词挑战、额头猜词或卧底。",
-  storeNote: "iPhone 与 Android 免费 · 无广告",
+  storeNote: "所有卡组免费 3 天 · iPhone 与 Android · 无广告",
   rating: "App Store 5.0 分",
   phones: {
     tabooWord: "雪人",
@@ -720,11 +720,11 @@ const zh: HomeCopy = {
   pitch: {
     title: "玩腻了桌游？",
     body: "Tadado 一次购买，乐趣随身：随时随地，任何语言。一部手机，3 种玩法。没有盒子，不丢卡牌，无需准备。",
-    perks: ["一次购买，无需订阅", "所有设备通用", "支持 17 种语言", "一部手机 3 种玩法"],
+    perks: ["终身版：一次购买，永久拥有", "所有设备通用", "支持 17 种语言", "一部手机 3 种玩法"],
   },
   modesTitle: "三种玩法",
   modesMore: "玩法说明",
-  final: { title: "游戏之夜从这里开始。", body: "一部手机，任意话题，人人都能玩。" },
+  final: { title: "游戏之夜从这里开始。", body: "一部手机，任意话题，先免费玩 3 天。" },
 };
 
 const ja: HomeCopy = {
@@ -738,7 +738,7 @@ const ja: HomeCopy = {
   subLead: "あとは",
   subBold: "友だちと遊ぶだけ。",
   intro: "テーマを入力するだけでAIが数秒でデッキを作成。禁止ワード、おでこ当て、インポスターをスマホ1台で。",
-  storeNote: "iPhone・Androidで無料 · 広告なし",
+  storeNote: "全デッキ3日間無料 · iPhone・Android · 広告なし",
   rating: "App Storeで5.0",
   phones: {
     tabooWord: "雪だるま",
@@ -780,11 +780,11 @@ const ja: HomeCopy = {
   pitch: {
     title: "ボードゲームに飽きた？",
     body: "Tadadoは一度買えばずっと楽しめる。どこでも、どの言語でも、いつでも。スマホ1台で3つのゲームモード。箱もカードの紛失も準備もいらない。",
-    perks: ["買い切り、サブスクなし", "すべての端末で使える", "17言語でプレイ", "スマホ1台で3モード"],
+    perks: ["買い切り：一度買えばずっと", "すべての端末で使える", "17言語でプレイ", "スマホ1台で3モード"],
   },
   modesTitle: "3つの遊び方",
   modesMore: "遊び方",
-  final: { title: "ゲームナイトはここから。", body: "スマホ1台。テーマは自由。みんなで遊ぼう。" },
+  final: { title: "ゲームナイトはここから。", body: "スマホ1台。テーマは自由。まずは3日間無料。" },
 };
 
 const ko: HomeCopy = {
@@ -798,7 +798,7 @@ const ko: HomeCopy = {
   subLead: "그다음",
   subBold: "친구들과 플레이!",
   intro: "주제만 입력하면 AI가 몇 초 만에 덱을 만들어요. 금지어 게임, 이마 퀴즈, 임포스터를 폰 하나로 즐기세요.",
-  storeNote: "iPhone·Android 무료 · 광고 없음",
+  storeNote: "모든 덱 3일 무료 · iPhone·Android · 광고 없음",
   rating: "App Store 5.0",
   phones: {
     tabooWord: "눈사람",
@@ -840,11 +840,11 @@ const ko: HomeCopy = {
   pitch: {
     title: "보드게임이 지겨워졌나요?",
     body: "Tadado는 한 번 구매로 끝. 어디서든, 어떤 언어로든, 언제든 즐기세요. 폰 하나로 3가지 게임 모드. 상자도, 잃어버릴 카드도, 준비도 필요 없어요.",
-    perks: ["한 번 구매, 구독 없음", "모든 기기에서 사용", "17개 언어로 플레이", "폰 하나로 3가지 모드"],
+    perks: ["평생 이용권: 한 번 구매로 영원히", "모든 기기에서 사용", "17개 언어로 플레이", "폰 하나로 3가지 모드"],
   },
   modesTitle: "세 가지 플레이 방식",
   modesMore: "플레이 방법",
-  final: { title: "게임 나이트는 여기서 시작.", body: "폰 하나. 어떤 주제든. 모두 초대." },
+  final: { title: "게임 나이트는 여기서 시작.", body: "폰 하나. 어떤 주제든. 3일 무료로 시작하세요." },
 };
 
 const hi: HomeCopy = {
@@ -858,7 +858,7 @@ const hi: HomeCopy = {
   subLead: "फिर खेलें",
   subBold: "दोस्तों के साथ।",
   intro: "कोई भी विषय लिखें, AI पलों में डेक बना देगा। एक ही फ़ोन पर Forbidden Words, Heads Up या Imposter खेलें।",
-  storeNote: "iPhone और Android पर मुफ़्त · कोई विज्ञापन नहीं",
+  storeNote: "3 दिन सभी डेक मुफ़्त · iPhone और Android · कोई विज्ञापन नहीं",
   rating: "App Store पर 5.0",
   phones: {
     tabooWord: "स्नोमैन",
@@ -900,11 +900,11 @@ const hi: HomeCopy = {
   pitch: {
     title: "बोर्ड गेम्स से ऊब गए?",
     body: "Tadado एक बार खरीदें और मज़ा हमेशा आपका: कहीं भी, किसी भी भाषा में, कभी भी। एक फ़ोन पर 3 गेम मोड। न डिब्बा, न खोए कार्ड, न कोई तैयारी।",
-    perks: ["एक बार खरीदें, कोई सब्सक्रिप्शन नहीं", "आपके हर डिवाइस पर", "17 भाषाओं में खेलें", "एक फ़ोन, 3 गेम मोड"],
+    perks: ["लाइफ़टाइम: एक बार खरीदें, हमेशा के लिए", "आपके हर डिवाइस पर", "17 भाषाओं में खेलें", "एक फ़ोन, 3 गेम मोड"],
   },
   modesTitle: "खेलने के तीन तरीके",
   modesMore: "कैसे खेलें",
-  final: { title: "गेम नाइट यहीं से शुरू।", body: "एक फ़ोन। कोई भी विषय। सब आमंत्रित।" },
+  final: { title: "गेम नाइट यहीं से शुरू।", body: "एक फ़ोन। कोई भी विषय। 3 दिन मुफ़्त से शुरू करें।" },
 };
 
 const id: HomeCopy = {
@@ -918,7 +918,7 @@ const id: HomeCopy = {
   subLead: "Lalu mainkan bareng",
   subBold: "teman.",
   intro: "Tulis topik apa saja dan AI menjadikannya dek dalam hitungan detik. Mainkan sebagai Kata Terlarang, Heads Up atau Imposter di satu HP.",
-  storeNote: "Gratis di iPhone dan Android · Tanpa iklan",
+  storeNote: "3 hari gratis, semua dek · iPhone dan Android · Tanpa iklan",
   rating: "5.0 di App Store",
   phones: {
     tabooWord: "MANUSIA SALJU",
@@ -960,11 +960,11 @@ const id: HomeCopy = {
   pitch: {
     title: "Bosan dengan board game?",
     body: "Beli Tadado sekali dan keseruannya milikmu: di mana saja, dalam bahasa apa saja, kapan saja. 3 mode permainan di satu HP. Tanpa kotak, tanpa kartu hilang, tanpa persiapan.",
-    perks: ["Beli sekali, tanpa langganan", "Milikmu di semua perangkat", "Main dalam 17 bahasa", "3 mode di satu HP"],
+    perks: ["Seumur Hidup: beli sekali, selamanya", "Milikmu di semua perangkat", "Main dalam 17 bahasa", "3 mode di satu HP"],
   },
   modesTitle: "Tiga cara bermain",
   modesMore: "Cara bermain",
-  final: { title: "Malam game dimulai di sini.", body: "Satu HP. Topik apa saja. Semua diundang." },
+  final: { title: "Malam game dimulai di sini.", body: "Satu HP. Topik apa saja. Mulai dengan 3 hari gratis." },
 };
 
 const vi: HomeCopy = {
@@ -978,7 +978,7 @@ const vi: HomeCopy = {
   subLead: "Rồi chơi cùng",
   subBold: "bạn bè.",
   intro: "Nhập chủ đề bất kỳ, AI biến nó thành bộ bài trong vài giây. Chơi Từ cấm, Heads Up hoặc Kẻ mạo danh trên một điện thoại.",
-  storeNote: "Miễn phí trên iPhone và Android · Không quảng cáo",
+  storeNote: "3 ngày miễn phí mọi bộ bài · iPhone và Android · Không quảng cáo",
   rating: "5.0 trên App Store",
   phones: {
     tabooWord: "NGƯỜI TUYẾT",
@@ -1020,11 +1020,11 @@ const vi: HomeCopy = {
   pitch: {
     title: "Chán board game rồi?",
     body: "Mua Tadado một lần, niềm vui là của bạn: ở bất cứ đâu, bằng mọi ngôn ngữ, bất cứ lúc nào. 3 chế độ chơi trên một điện thoại. Không hộp, không mất thẻ, không cần chuẩn bị.",
-    perks: ["Mua một lần, không thuê bao", "Dùng trên mọi thiết bị", "Chơi bằng 17 ngôn ngữ", "3 chế độ trên một điện thoại"],
+    perks: ["Trọn đời: mua một lần, dùng mãi", "Dùng trên mọi thiết bị", "Chơi bằng 17 ngôn ngữ", "3 chế độ trên một điện thoại"],
   },
   modesTitle: "Ba cách chơi",
   modesMore: "Cách chơi",
-  final: { title: "Đêm trò chơi bắt đầu từ đây.", body: "Một điện thoại. Chủ đề bất kỳ. Ai cũng được mời." },
+  final: { title: "Đêm trò chơi bắt đầu từ đây.", body: "Một điện thoại. Chủ đề bất kỳ. Bắt đầu với 3 ngày miễn phí." },
 };
 
 const pl: HomeCopy = {
@@ -1038,7 +1038,7 @@ const pl: HomeCopy = {
   subLead: "Potem zagraj ze",
   subBold: "znajomymi.",
   intro: "Wpisz dowolny temat, a AI w kilka sekund zrobi z niego talię. Graj w Zakazane słowa, Heads Up albo Oszusta na jednym telefonie.",
-  storeNote: "Za darmo na iPhone i Android · Bez reklam",
+  storeNote: "3 dni za darmo, wszystkie talie · iPhone i Android · Bez reklam",
   rating: "5,0 w App Store",
   phones: {
     tabooWord: "BAŁWAN",
@@ -1080,11 +1080,11 @@ const pl: HomeCopy = {
   pitch: {
     title: "Masz dość gier planszowych?",
     body: "Kup Tadado raz, a zabawa jest twoja: wszędzie, w każdym języku, o każdej porze. 3 tryby gry na jednym telefonie. Bez pudełka, bez zgubionych kart, bez przygotowań.",
-    perks: ["Płacisz raz, bez subskrypcji", "Twoje na każdym urządzeniu", "Graj w 17 językach", "3 tryby na jednym telefonie"],
+    perks: ["Dożywotni: płacisz raz, na zawsze", "Twoje na każdym urządzeniu", "Graj w 17 językach", "3 tryby na jednym telefonie"],
   },
   modesTitle: "Trzy sposoby gry",
   modesMore: "Jak grać",
-  final: { title: "Wieczór gier zaczyna się tutaj.", body: "Jeden telefon. Dowolny temat. Wszyscy zaproszeni." },
+  final: { title: "Wieczór gier zaczyna się tutaj.", body: "Jeden telefon. Dowolny temat. Zacznij od 3 dni za darmo." },
 };
 
 export const HOME_COPY: Record<Locale, HomeCopy> = {

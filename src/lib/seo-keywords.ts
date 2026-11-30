@@ -12,8 +12,8 @@ function profile(keywords: string[], featureList: string[]): MarketSeoProfile {
 
 /** Imposter mode (2026) and Halloween search terms per market, merged into every profile below. */
 const IMPOSTER_AND_HALLOWEEN: Record<Locale, { keywords: string[]; feature: string }> = {
-  en: { keywords: ["imposter game", "imposter word game", "halloween party games", "halloween games for groups", "halloween taboo"], feature: "Imposter (hidden word) mode" },
-  tr: { keywords: ["casus oyunu", "casus kim oyunu", "cadılar bayramı oyunları", "cadılar bayramı parti oyunları", "halloween oyunları"], feature: "Casus (gizli kelime) modu" },
+  en: { keywords: ["imposter game", "imposter word game", "spy game", "spy word game", "heads up words", "game night ideas", "christmas word games", "new years eve party games", "halloween party games", "halloween games for groups", "halloween taboo"], feature: "Imposter (hidden word) mode" },
+  tr: { keywords: ["imposter oyunu", "casus oyunu", "casus kim oyunu", "tabu oyna", "kelime oyunu oyna", "kelime tahmin oyunu ai", "yapay zeka kelime oyunu", "yılbaşı oyunları", "cadılar bayramı oyunları", "cadılar bayramı parti oyunları", "halloween oyunları"], feature: "Casus (gizli kelime) modu" },
   es: { keywords: ["juego del impostor", "impostor palabra secreta", "juegos de halloween", "juegos para fiesta de halloween"], feature: "Modo Impostor (palabra secreta)" },
   "pt-BR": { keywords: ["jogo do impostor", "impostor palavra secreta", "jogos de halloween", "brincadeiras de halloween para festa"], feature: "Modo Impostor (palavra secreta)" },
   fr: { keywords: ["jeu de l'imposteur", "imposteur mot secret", "jeux d'halloween", "jeux pour soirée halloween"], feature: "Mode Imposteur (mot secret)" },

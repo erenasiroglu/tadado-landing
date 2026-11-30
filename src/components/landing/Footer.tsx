@@ -3,10 +3,8 @@ import Link from "@/components/ui/app-link";
 
 import { StoreButtons } from "@/components/landing/primitives/StoreButton";
 import { BRAND } from "@/lib/brand";
-import { COMICS_COPY } from "@/lib/campaign-pages/comics";
-import { EVENTS_COPY } from "@/lib/campaign-pages/events";
-import { TRENDING_COPY } from "@/lib/campaign-pages/trending";
 import { getDecksHubHref } from "@/lib/deck-catalog";
+import { getDiscoverLinks } from "@/lib/discover-links";
 import { blogHref, localeHref, type Dictionary, type Locale } from "@/lib/i18n";
 import { modePageHref, modesHubHref } from "@/lib/mode-pages";
 import { SOCIAL_LINKS } from "@/lib/social";
@@ -81,13 +79,14 @@ export function Footer({ locale, dict }: FooterProps) {
             </FooterColumn>
 
             <FooterColumn title={dict.footer.discoverTitle}>
+              {getDiscoverLinks(locale, dict).map((link) => (
+                <FooterLink key={link.href} href={link.href}>
+                  {link.label}
+                </FooterLink>
+              ))}
               <FooterLink href={blogHref(locale)}>{dict.nav.blog}</FooterLink>
               <FooterLink href={localeHref(locale, "guides")}>{dict.nav.guides}</FooterLink>
               <FooterLink href={localeHref(locale, "team")}>{dict.nav.team}</FooterLink>
-              <FooterLink href={localeHref(locale, "compare")}>{dict.nav.compare}</FooterLink>
-              <FooterLink href={localeHref(locale, "events")}>{EVENTS_COPY[locale].eyebrow}</FooterLink>
-              <FooterLink href={localeHref(locale, "comics")}>{COMICS_COPY[locale].eyebrow}</FooterLink>
-              <FooterLink href={localeHref(locale, "trending")}>{TRENDING_COPY[locale].eyebrow}</FooterLink>
             </FooterColumn>
 
             <FooterColumn title={dict.footer.growTitle}>

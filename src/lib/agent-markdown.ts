@@ -4,6 +4,7 @@ import { EVENTS_COPY } from "@/lib/campaign-pages/events";
 import { TRENDING_COPY } from "@/lib/campaign-pages/trending";
 import type { CampaignCopy } from "@/lib/campaign-pages/types";
 import { getHomeCopy } from "@/lib/home-copy";
+import { getHomeFaq, homeFaqPlain } from "@/lib/home-faq";
 
 import {
   getAlternativeHref,
@@ -13,6 +14,7 @@ import {
   alternativeSlugFor,
 } from "@/lib/alternative-pages";
 import { getAllBlogSlugs, getBlogPost, getBlogPosts } from "@/lib/blog";
+import { BLOG_CATEGORIES, getBlogCopy } from "@/lib/blog-copy";
 import { BRAND } from "@/lib/brand";
 import { getDeckHubCopy, getDeckPageContent } from "@/lib/deck-seo-content";
 import { deckKeyFromSlug, deckPagePath, deckSlugFor, SEO_DECK_KEYS } from "@/lib/deck-slugs";
@@ -137,10 +139,7 @@ async function homeMarkdown(locale: Locale): Promise<string> {
     "",
     ...pricingMarkdownLines(),
     "",
-    ...faqBlock(
-      [{ q: home.xmas.faqQ, a: home.xmas.faqA }, ...dict.faq.items.filter((_, i) => i !== 3)],
-      dict.faq.title,
-    ),
+    ...faqBlock(homeFaqPlain(locale), getHomeFaq(locale).title),
   ];
   return doc(locale, `/${locale}`, home.meta.title, home.meta.description, body);
 }
@@ -217,16 +216,31 @@ function deckMarkdown(locale: Locale, slug: string): string | null {
 
 async function blogIndexMarkdown(locale: Locale): Promise<string> {
   const posts = await getBlogPosts(locale);
-  const body = posts.map(
-    (p) => `- [${p.title}](${abs(`/${locale}/blog/${p.slug}`)}.md) (${p.date}): ${p.description}`,
-  );
-  return doc(locale, `/${locale}/blog`, "Tadado blog", "", body);
+  const copy = getBlogCopy(locale);
+  const body: string[] = [`## ${copy.aboutTitle}`, "", copy.about, ""];
+  for (const cat of BLOG_CATEGORIES) {
+    const items = posts.filter((p) => p.category === cat);
+    if (items.length === 0) continue;
+    body.push(`## ${copy.categories[cat]}`, "");
+    for (const p of items) {
+      body.push(`- [${p.title}](${abs(`/${locale}/blog/${p.slug}`)}.md) (updated ${p.updated}): ${p.summary ?? p.description}`);
+    }
+    body.push("");
+  }
+  return doc(locale, `/${locale}/blog`, copy.metaTitle, copy.metaDescription, body);
 }
 
 async function blogPostMarkdown(locale: Locale, slug: string): Promise<string | null> {
   const post = await getBlogPost(locale, slug);
   if (!post) return null;
-  const body = [`_Published ${post.date}${post.author ? ` by ${post.author}` : ""}_`, "", post.contentMarkdown];
+  const copy = getBlogCopy(locale);
+  const body = [
+    `_${copy.categories[post.category]} · Published ${post.date} · Updated ${post.updated}${post.author ? ` · By ${post.author}` : ""} · ${copy.minRead(post.readingMinutes)}_`,
+    "",
+    ...(post.summary ? [`**${copy.tldr}:** ${post.summary}`, ""] : []),
+    post.contentMarkdown,
+    ...(post.disclaimer ? ["", `_${post.disclaimer}_`] : []),
+  ];
   return doc(locale, `/${locale}/blog/${slug}`, post.title, post.description, body);
 }
 

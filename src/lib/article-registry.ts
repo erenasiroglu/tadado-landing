@@ -16,7 +16,17 @@ export type ArticleId =
   | "taboo-words-list"
   | "imposter-game-words"
   | "games-to-play-with-friends"
-  | "black-friday-deal";
+  | "black-friday-deal"
+  | "how-to-play-imposter"
+  | "play-taboo-online"
+  | "word-guessing-game"
+  | "game-night-ideas"
+  | "gta-6-game-night"
+  | "heads-up-words"
+  | "christmas-word-games"
+  | "new-years-eve-games"
+  | "ai-word-game"
+  | "tablet-party-games";
 
 export const ARTICLE_REGISTRY: Record<ArticleId, Partial<Record<Locale, string>>> = {
   "how-to-play-taboo": {
@@ -202,6 +212,43 @@ export const ARTICLE_REGISTRY: Record<ArticleId, Partial<Record<Locale, string>>
   },
   "black-friday-deal": {
     en: "black-friday-deal",
+  },
+  "how-to-play-imposter": {
+    en: "how-to-play-imposter-game",
+    tr: "imposter-oyunu-nasil-oynanir",
+    es: "como-jugar-al-impostor",
+    "pt-BR": "como-jogar-jogo-do-impostor",
+  },
+  "play-taboo-online": {
+    tr: "tabu-oyna",
+  },
+  "word-guessing-game": {
+    tr: "kelime-tahmin-oyunu",
+  },
+  "game-night-ideas": {
+    en: "game-night-ideas",
+  },
+  "gta-6-game-night": {
+    en: "gta-6-game-night",
+    tr: "gta-6-oyun-gecesi",
+  },
+  "heads-up-words": {
+    en: "heads-up-words-list",
+  },
+  "christmas-word-games": {
+    en: "christmas-word-games",
+  },
+  "new-years-eve-games": {
+    en: "new-years-eve-party-games",
+    tr: "yilbasi-oyunlari",
+  },
+  "ai-word-game": {
+    en: "ai-word-game",
+    tr: "yapay-zeka-kelime-oyunu",
+  },
+  "tablet-party-games": {
+    en: "best-ipad-party-games",
+    tr: "tablette-oynanacak-oyunlar",
   },
 };
 

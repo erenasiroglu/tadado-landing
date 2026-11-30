@@ -9,6 +9,7 @@ import {
   HomeModes,
   homeFaqItems,
 } from "@/components/home/HomeSections";
+import { HomePricing, HomeWorldwide } from "@/components/home/HomePricing";
 import { SmoothScroll } from "@/components/home/SmoothScroll";
 import { Footer } from "@/components/landing/Footer";
 import { Header } from "@/components/landing/Header";
@@ -34,7 +35,7 @@ export default async function LandingPage({ params }: PageProps<"/[lang]">) {
   const locale = lang as Locale;
   const dict = applyLandingVariant(locale, await getDictionary(locale));
   const copy = getHomeCopy(locale);
-  const seoDict = { ...dict, meta: copy.meta, faq: { ...dict.faq, items: homeFaqItems(dict, copy) } };
+  const seoDict = { ...dict, meta: copy.meta, faq: { ...dict.faq, items: homeFaqItems(locale) } };
   const jsonLd = buildLandingJsonLd(locale, seoDict, { christmas: copy.xmas });
 
   return (
@@ -47,6 +48,8 @@ export default async function LandingPage({ params }: PageProps<"/[lang]">) {
         <HomeAiStudio locale={locale} dict={dict} copy={copy} />
         <HomeChristmas locale={locale} dict={dict} copy={copy} />
         <HomeModes locale={locale} dict={dict} copy={copy} />
+        <HomeWorldwide locale={locale} copy={copy} />
+        <HomePricing locale={locale} copy={copy} />
         <HomeFaq locale={locale} dict={dict} copy={copy} />
         <HomeFinalCta locale={locale} dict={dict} copy={copy} />
       </main>

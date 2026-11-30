@@ -10,6 +10,7 @@ import { getArticleSlug } from "@/lib/article-registry";
 import { getHalloweenSamples } from "@/lib/halloween-samples";
 import type { HomeCopy } from "@/lib/home-copy";
 import { headlineScript } from "@/lib/home-copy";
+import { getHomeFaq, homeFaqPlain } from "@/lib/home-faq";
 import { blogHref, localeHref, type Dictionary, type Locale } from "@/lib/i18n";
 import { modePageHref } from "@/lib/mode-pages";
 import { cn } from "@/lib/utils";
@@ -311,26 +312,44 @@ export function HomeModes({ locale, dict, copy }: SectionProps) {
   );
 }
 
-export function homeFaqItems(dict: Dictionary, copy: HomeCopy) {
-  // Item 3 is the seasonal (Halloween) question in every locale; the Christmas one replaces it.
-  const evergreen = dict.faq.items.filter((_, i) => i !== 3);
-  return [{ q: copy.xmas.faqQ, a: copy.xmas.faqA }, ...evergreen];
+/** FAQ items for JSON-LD / the .md twin (same list the section renders). */
+export function homeFaqItems(locale: Locale) {
+  return homeFaqPlain(locale);
 }
 
-export function HomeFaq({ dict, copy }: SectionProps) {
-  const items = homeFaqItems(dict, copy);
+/** SEO/GEO FAQ: question = real search query, bold first sentence = quotable direct answer. */
+export function HomeFaq({ locale }: SectionProps) {
+  const faq = getHomeFaq(locale);
   return (
-    <section id="faq" className="home-section">
+    <section id="faq" className="home-section" aria-labelledby="home-faq-title">
       <div className="section-shell max-w-3xl">
-        <h2 className="home-h2 home-display text-center">{dict.faq.title}</h2>
+        <p className="text-center text-xs font-extrabold uppercase tracking-[0.18em] text-[var(--h-lav)]">{faq.kicker}</p>
+        <h2 id="home-faq-title" className="home-h2 home-display mt-2 text-center">
+          {faq.title}
+        </h2>
+        <p className="mx-auto mt-3 max-w-2xl text-center text-base leading-relaxed text-[var(--h-lav)]">{faq.subtitle}</p>
         <div className="mt-8 flex flex-col gap-3">
-          {items.map((item, i) => (
+          {faq.entries.map((item, i) => (
             <details key={item.q} className="home-faq" open={i === 0}>
               <summary>
-                <span>{item.q}</span>
+                <h3 className="text-base font-extrabold leading-snug">{item.q}</h3>
                 <ChevronDown aria-hidden className="home-faq__chev size-5" />
               </summary>
-              <p>{item.a}</p>
+              <p>
+                <strong className="font-bold text-white">{item.a}</strong> {item.more}
+                {item.href ? (
+                  <>
+                    {" "}
+                    <Link
+                      href={item.href}
+                      className="inline-flex items-center gap-1 font-bold text-[var(--h-cream)] underline-offset-4 hover:underline"
+                    >
+                      {faq.more}
+                      <ArrowRight aria-hidden className="size-3.5 rtl:rotate-180" />
+                    </Link>
+                  </>
+                ) : null}
+              </p>
             </details>
           ))}
         </div>

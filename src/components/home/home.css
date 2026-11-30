@@ -746,7 +746,9 @@ html.lenis {
 /* Final CTA */
 .home-final {
   background:
-    radial-gradient(40rem 26rem at 50% 30%, rgb(108 68 172 / 0.4), transparent 70%),
+    /* Glow sized as a % of the section height so it fades out before the top edge
+       (a fixed 26rem ellipse at 30% overflowed the section and left a hard line under the FAQ). */
+    radial-gradient(40rem 44% at 50% 50%, rgb(108 68 172 / 0.42), transparent 100%),
     linear-gradient(180deg, transparent, var(--h-frost-night));
 }
 .home-final__tado {

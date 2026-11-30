@@ -16,11 +16,14 @@ import { getDecksHubHref, SEO_DECK_KEYS } from "@/lib/deck-catalog";
 import { deckSlugFor } from "@/lib/deck-slugs";
 import { blogHref, localeHref, type Dictionary, type Locale } from "@/lib/i18n";
 import { modePageHref } from "@/lib/mode-pages";
+import type { DiscoverLink } from "@/lib/discover-links";
 import { cn } from "@/lib/utils";
 
 interface MobileNavSheetProps {
   locale: Locale;
   dict: Dictionary;
+  /** Trending, Superhero season, Compare, Events (built on the server by `getDiscoverLinks`). */
+  discoverLinks?: readonly DiscoverLink[];
 }
 
 interface NavItem {
@@ -71,7 +74,7 @@ function NavGroup({
   );
 }
 
-export function MobileNavSheet({ locale, dict }: MobileNavSheetProps) {
+export function MobileNavSheet({ locale, dict, discoverLinks: featuredLinks = [] }: MobileNavSheetProps) {
   const modeLinks: ModeItem[] = [
     { href: modePageHref(locale, "forbidden-words"), label: dict.modes.tabooTitle, icon: Ban, isPage: true },
     { href: modePageHref(locale, "heads-up"), label: dict.modes.headsUpTitle, icon: Smartphone, isPage: true },
@@ -142,6 +145,36 @@ export function MobileNavSheet({ locale, dict }: MobileNavSheetProps) {
             </NavLink>
           </div>
 
+          <NavGroup title={dict.footer.discoverTitle}>
+            {featuredLinks.length > 0 ? (
+              <div className="flex flex-col gap-1">
+                {featuredLinks.map((link) => (
+                  <NavLink
+                    key={link.href}
+                    href={link.href}
+                    isPage
+                    className="-mx-2 flex min-h-12 items-center justify-between gap-3 rounded-xl px-2 text-[15px] font-semibold text-foreground transition-colors hover:bg-mist active:bg-lilac"
+                  >
+                    {link.label}
+                    <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground rtl:rotate-180" aria-hidden />
+                  </NavLink>
+                ))}
+              </div>
+            ) : null}
+            <div className="mt-2 grid grid-cols-2 gap-x-4">
+                {discoverLinks.map((link) => (
+                  <NavLink
+                    key={link.href}
+                    href={link.href}
+                    isPage={link.isPage}
+                    className="flex min-h-11 items-center text-[14px] font-medium text-muted-foreground transition-colors hover:text-foreground"
+                  >
+                    {link.label}
+                  </NavLink>
+                ))}
+              </div>
+          </NavGroup>
+
           <NavGroup title={dict.nav.seasons}>
             <div className="flex flex-col gap-1">
               <NavLink
@@ -195,21 +228,6 @@ export function MobileNavSheet({ locale, dict }: MobileNavSheetProps) {
                   href={link.href}
                   isPage
                   className="inline-flex min-h-9 items-center rounded-full border border-border px-3.5 text-[13px] font-semibold text-foreground transition-colors hover:bg-mist active:bg-lilac"
-                >
-                  {link.label}
-                </NavLink>
-              ))}
-            </div>
-          </NavGroup>
-
-          <NavGroup title={dict.footer.discoverTitle}>
-            <div className="grid grid-cols-2 gap-x-4">
-              {discoverLinks.map((link) => (
-                <NavLink
-                  key={link.href}
-                  href={link.href}
-                  isPage={link.isPage}
-                  className="flex min-h-11 items-center text-[14px] font-medium text-muted-foreground transition-colors hover:text-foreground"
                 >
                   {link.label}
                 </NavLink>
