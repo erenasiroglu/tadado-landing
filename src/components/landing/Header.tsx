@@ -1,10 +1,8 @@
 import Link from "@/components/ui/app-link";
 
 import { BrandLockup } from "@/components/brand/brand-lockup";
-import { blogHref, localeHref, type Dictionary, type Locale } from "@/lib/i18n";
-import { modePageHref } from "@/lib/mode-pages";
+import { blogHref, type Dictionary, type Locale } from "@/lib/i18n";
 import { getDiscoverLinks } from "@/lib/discover-links";
-import { getHomeCopy } from "@/lib/home-copy";
 import { isNightLandingTheme } from "@/lib/landing-theme";
 import { cn } from "@/lib/utils";
 
@@ -23,19 +21,13 @@ interface HeaderProps {
 const navLinkClass =
   "cursor-pointer text-sm font-medium text-muted-foreground transition-colors hover:text-ink";
 
-function homeHref(locale: Locale, hash: string) {
-  return `${localeHref(locale)}${hash}`;
-}
-
 export function Header({ locale, dict, dark = false }: HeaderProps) {
   const night = dark && isNightLandingTheme();
-  // Campaign pages first (Trending, Superhero season, Compare, Events), then the evergreen pages.
-  // Home anchors (Play, FAQ, How it works) and Team stay in the mobile menu and the footer.
+  // Kept short on purpose: the four campaign pages (Trending, Superhero season, Events, Compare),
+  // the Decks menu and Blog. Modes, AI Decks, seasons, FAQ and Team live in the Decks menu,
+  // the mobile menu and the footer; every deck page stays crawlable through DecksNavCrawlLinks.
   const discoverLinks = getDiscoverLinks(locale, dict);
-  const pageLinks = [
-    { href: modePageHref(locale, "ai-decks"), label: dict.nav.aiDecks },
-    { href: blogHref(locale), label: dict.nav.blog },
-  ];
+  const blogLink = { href: blogHref(locale), label: dict.nav.blog };
 
   return (
     <header
@@ -48,25 +40,25 @@ export function Header({ locale, dict, dark = false }: HeaderProps) {
         <BrandLockup locale={locale} />
 
         <DecksNavCrawlLinks locale={locale} dict={dict} />
-        <nav className="hidden items-center gap-5 xl:gap-6 lg:flex" aria-label={dict.a11y.mainNav}>
-          <a
-            href={homeHref(locale, "#christmas")}
-            className={cn(navLinkClass, "inline-flex items-center gap-1.5 whitespace-nowrap font-bold", night && "header-season-link")}
-          >
-            <span aria-hidden>✦</span>
-            {getHomeCopy(locale).xmas.deck}
-          </a>
-          {discoverLinks.map((link) => (
-            <Link key={link.href} href={link.href} className={cn(navLinkClass, "whitespace-nowrap")}>
-              {link.label}
-            </Link>
-          ))}
-          {pageLinks.map((link) => (
-            <Link key={link.href} href={link.href} className={cn(navLinkClass, "hidden whitespace-nowrap xl:inline")}>
-              {link.label}
-            </Link>
-          ))}
-          <DecksNavMenu locale={locale} dict={dict} linkClassName={navLinkClass} />
+        <nav className="hidden items-center gap-6 lg:flex xl:gap-7" aria-label={dict.a11y.mainNav}>
+          <ul className="flex items-center gap-6 xl:gap-7">
+            {discoverLinks.map((link) => (
+              <li key={link.href}>
+                <Link href={link.href} className={cn(navLinkClass, "whitespace-nowrap")}>
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <DecksNavMenu locale={locale} dict={dict} linkClassName={navLinkClass} />
+            </li>
+            <li className="hidden xl:list-item">
+              <Link href={blogLink.href} className={cn(navLinkClass, "whitespace-nowrap")}>
+                {blogLink.label}
+              </Link>
+            </li>
+          </ul>
+          <span aria-hidden className={cn("h-5 w-px bg-border", night && "bg-white/15")} />
           <LanguageMenu
             currentLocale={locale}
             label={dict.language.label}

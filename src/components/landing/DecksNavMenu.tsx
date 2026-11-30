@@ -2,13 +2,14 @@
 
 import Image from "next/image";
 import Link from "@/components/ui/app-link";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, Sparkles } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import { buildDeckOverlayStyle, DECK_CARD_CONFIGS } from "@/lib/deck-cards";
 import { getDecksHubHref, SEO_DECK_KEYS } from "@/lib/deck-catalog";
 import { deckSlugFor } from "@/lib/deck-slugs";
 import type { Dictionary, Locale } from "@/lib/i18n";
+import { modePageHref } from "@/lib/mode-pages";
 import { cn } from "@/lib/utils";
 
 interface DecksNavMenuProps {
@@ -52,6 +53,16 @@ export function DecksNavMenu({ locale, dict, linkClassName }: DecksNavMenuProps)
             onClick={() => setOpen(false)}
           />
           <div className="site-popover absolute left-0 z-50 mt-2 w-[min(calc(100vw-2rem),17rem)] rounded-[1.25rem] border border-border bg-paper p-2 shadow-[0_24px_48px_rgb(26_15_41/0.18)] lg:left-auto lg:right-0">
+            <Link
+              href={modePageHref(locale, "ai-decks")}
+              className="mb-1.5 flex items-center gap-3 rounded-sm border-b border-border px-2 pb-2.5 pt-1.5 transition hover:bg-lilac"
+              onClick={() => setOpen(false)}
+            >
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-lilac text-ink">
+                <Sparkles className="h-4 w-4" aria-hidden />
+              </span>
+              <span className="min-w-0 flex-1 truncate text-sm font-semibold text-foreground">{dict.nav.aiDecks}</span>
+            </Link>
             <ul>
               {SEO_DECK_KEYS.map((key) => {
                 const item = dict.decks.items[key];
