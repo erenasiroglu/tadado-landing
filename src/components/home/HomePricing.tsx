@@ -157,7 +157,6 @@ export function HomePricing({ locale, copy }: Props) {
               <span className="home-plan__period">{p.lifetime.period}</span>
             </p>
             <p className="home-plan__note">{p.lifetime.note}</p>
-            <p className="home-plan__save">{p.lifetime.save}</p>
             <PlanFeatures items={[...p.features, p.lifetime.extra]} />
             <MobileStoreDownloadCta
               locale={locale}

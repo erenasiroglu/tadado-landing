@@ -21,7 +21,7 @@ export interface HomePricingCopy {
     best: string;
     trialBadge: string;
     weekly: { name: string; period: string; note: string; cta: string; extra: string };
-    lifetime: { name: string; period: string; note: string; cta: string; extra: string; save: string };
+    lifetime: { name: string; period: string; note: string; cta: string; extra: string };
     features: [string, string, string, string];
     ai: { title: string; body: string; decks: string; per: string; save: string; cta: string };
     trust: [string, string, string];
@@ -54,7 +54,7 @@ const en: HomePricingCopy = {
     best: "Best value",
     trialBadge: "3 days free",
     weekly: { name: "Weekly", period: "/ week", note: "after your 3-day free trial", cta: "Start 3 days free", extra: "Cancel anytime" },
-    lifetime: { name: "Lifetime", period: "one time", note: "Pay once. Yours forever.", cta: "Get Lifetime", extra: "No renewals, ever", save: "Pays for itself in 7 weeks" },
+    lifetime: { name: "Lifetime", period: "one time", note: "Pay once. Yours forever.", cta: "Get Lifetime", extra: "No renewals, ever" },
     features: ["Every premium deck", "All 3 game modes", "New seasonal decks", "17 languages, no ads"],
     ai: {
       title: "AI deck packs",
@@ -89,7 +89,7 @@ const tr: HomePricingCopy = {
     best: "En avantajlı",
     trialBadge: "3 gün ücretsiz",
     weekly: { name: "Haftalık", period: "/ hafta", note: "3 günlük ücretsiz denemeden sonra", cta: "3 gün ücretsiz başla", extra: "İstediğin zaman iptal et" },
-    lifetime: { name: "Ömür boyu", period: "tek sefer", note: "Bir kez öde. Sonsuza dek senin.", cta: "Ömür boyu al", extra: "Yenileme yok, asla", save: "7 haftada kendini öder" },
+    lifetime: { name: "Ömür boyu", period: "tek sefer", note: "Bir kez öde. Sonsuza dek senin.", cta: "Ömür boyu al", extra: "Yenileme yok, asla" },
     features: ["Tüm premium desteler", "3 oyun modunun hepsi", "Yeni sezon desteleri", "17 dil, reklamsız"],
     ai: {
       title: "AI deste paketleri",
@@ -124,7 +124,7 @@ const es: HomePricingCopy = {
     best: "Mejor precio",
     trialBadge: "3 días gratis",
     weekly: { name: "Semanal", period: "/ semana", note: "tras tu prueba gratis de 3 días", cta: "Empieza 3 días gratis", extra: "Cancela cuando quieras" },
-    lifetime: { name: "Vitalicio", period: "pago único", note: "Paga una vez. Tuyo para siempre.", cta: "Obtener Vitalicio", extra: "Sin renovaciones, nunca", save: "Se amortiza en 7 semanas" },
+    lifetime: { name: "Vitalicio", period: "pago único", note: "Paga una vez. Tuyo para siempre.", cta: "Obtener Vitalicio", extra: "Sin renovaciones, nunca" },
     features: ["Todos los mazos premium", "Los 3 modos de juego", "Nuevos mazos de temporada", "17 idiomas, sin anuncios"],
     ai: {
       title: "Packs de mazos con IA",
@@ -159,7 +159,7 @@ const ptBR: HomePricingCopy = {
     best: "Melhor custo",
     trialBadge: "3 dias grátis",
     weekly: { name: "Semanal", period: "/ semana", note: "depois do teste grátis de 3 dias", cta: "Comece 3 dias grátis", extra: "Cancele quando quiser" },
-    lifetime: { name: "Vitalício", period: "pagamento único", note: "Pague uma vez. Seu para sempre.", cta: "Quero o Vitalício", extra: "Sem renovação, nunca", save: "Se paga em 7 semanas" },
+    lifetime: { name: "Vitalício", period: "pagamento único", note: "Pague uma vez. Seu para sempre.", cta: "Quero o Vitalício", extra: "Sem renovação, nunca" },
     features: ["Todos os baralhos premium", "Os 3 modos de jogo", "Novos baralhos sazonais", "17 idiomas, sem anúncios"],
     ai: {
       title: "Pacotes de baralhos com IA",
@@ -194,7 +194,7 @@ const fr: HomePricingCopy = {
     best: "Meilleur prix",
     trialBadge: "3 jours gratuits",
     weekly: { name: "Hebdo", period: "/ semaine", note: "après ton essai gratuit de 3 jours", cta: "Essai gratuit de 3 jours", extra: "Annulable à tout moment" },
-    lifetime: { name: "À vie", period: "paiement unique", note: "Paie une fois. À toi pour toujours.", cta: "Choisir l'accès à vie", extra: "Aucun renouvellement", save: "Rentabilisé en 7 semaines" },
+    lifetime: { name: "À vie", period: "paiement unique", note: "Paie une fois. À toi pour toujours.", cta: "Choisir l'accès à vie", extra: "Aucun renouvellement" },
     features: ["Tous les decks premium", "Les 3 modes de jeu", "Nouveaux decks de saison", "17 langues, sans pub"],
     ai: {
       title: "Packs de decks IA",
@@ -229,7 +229,7 @@ const de: HomePricingCopy = {
     best: "Bester Preis",
     trialBadge: "3 Tage gratis",
     weekly: { name: "Wöchentlich", period: "/ Woche", note: "nach deinem 3-tägigen Gratis-Test", cta: "3 Tage gratis starten", extra: "Jederzeit kündbar" },
-    lifetime: { name: "Lifetime", period: "einmalig", note: "Einmal zahlen. Für immer deins.", cta: "Lifetime holen", extra: "Nie eine Verlängerung", save: "Lohnt sich nach 7 Wochen" },
+    lifetime: { name: "Lifetime", period: "einmalig", note: "Einmal zahlen. Für immer deins.", cta: "Lifetime holen", extra: "Nie eine Verlängerung" },
     features: ["Alle Premium-Decks", "Alle 3 Spielmodi", "Neue Saison-Decks", "17 Sprachen, keine Werbung"],
     ai: {
       title: "KI-Deck-Pakete",
@@ -264,7 +264,7 @@ const it: HomePricingCopy = {
     best: "Miglior prezzo",
     trialBadge: "3 giorni gratis",
     weekly: { name: "Settimanale", period: "/ settimana", note: "dopo la prova gratuita di 3 giorni", cta: "Inizia 3 giorni gratis", extra: "Disdici quando vuoi" },
-    lifetime: { name: "A vita", period: "pagamento unico", note: "Paghi una volta. Tuo per sempre.", cta: "Prendi A vita", extra: "Nessun rinnovo, mai", save: "Si ripaga in 7 settimane" },
+    lifetime: { name: "A vita", period: "pagamento unico", note: "Paghi una volta. Tuo per sempre.", cta: "Prendi A vita", extra: "Nessun rinnovo, mai" },
     features: ["Tutti i mazzi premium", "Tutte e 3 le modalità", "Nuovi mazzi stagionali", "17 lingue, senza pubblicità"],
     ai: {
       title: "Pacchetti di mazzi IA",
@@ -299,7 +299,7 @@ const ru: HomePricingCopy = {
     best: "Выгоднее всего",
     trialBadge: "3 дня бесплатно",
     weekly: { name: "Неделя", period: "/ неделя", note: "после 3 бесплатных дней", cta: "3 дня бесплатно", extra: "Отмена в любой момент" },
-    lifetime: { name: "Навсегда", period: "один раз", note: "Платишь один раз. Твоё навсегда.", cta: "Купить навсегда", extra: "Никаких продлений", save: "Окупается за 7 недель" },
+    lifetime: { name: "Навсегда", period: "один раз", note: "Платишь один раз. Твоё навсегда.", cta: "Купить навсегда", extra: "Никаких продлений" },
     features: ["Все премиум-колоды", "Все 3 режима игры", "Новые сезонные колоды", "17 языков, без рекламы"],
     ai: {
       title: "Пакеты ИИ-колод",
@@ -334,7 +334,7 @@ const el: HomePricingCopy = {
     best: "Καλύτερη τιμή",
     trialBadge: "3 ημέρες δωρεάν",
     weekly: { name: "Εβδομαδιαίο", period: "/ εβδομάδα", note: "μετά τη δωρεάν δοκιμή 3 ημερών", cta: "3 ημέρες δωρεάν", extra: "Ακύρωση όποτε θες" },
-    lifetime: { name: "Εφ' όρου ζωής", period: "μία πληρωμή", note: "Πληρώνεις μία φορά. Δικό σου για πάντα.", cta: "Πάρε το εφ' όρου ζωής", extra: "Καμία ανανέωση, ποτέ", save: "Αποσβένεται σε 7 εβδομάδες" },
+    lifetime: { name: "Εφ' όρου ζωής", period: "μία πληρωμή", note: "Πληρώνεις μία φορά. Δικό σου για πάντα.", cta: "Πάρε το εφ' όρου ζωής", extra: "Καμία ανανέωση, ποτέ" },
     features: ["Όλες οι premium τράπουλες", "Και οι 3 τρόποι παιχνιδιού", "Νέες εποχικές τράπουλες", "17 γλώσσες, χωρίς διαφημίσεις"],
     ai: {
       title: "Πακέτα τραπουλών AI",
@@ -369,7 +369,7 @@ const ar: HomePricingCopy = {
     best: "أفضل قيمة",
     trialBadge: "3 أيام مجانًا",
     weekly: { name: "أسبوعي", period: "/ أسبوع", note: "بعد التجربة المجانية لمدة 3 أيام", cta: "ابدأ 3 أيام مجانًا", extra: "ألغِ في أي وقت" },
-    lifetime: { name: "مدى الحياة", period: "دفعة واحدة", note: "ادفع مرة واحدة. لك إلى الأبد.", cta: "احصل على مدى الحياة", extra: "بلا تجديد أبدًا", save: "يعوّض تكلفته في 7 أسابيع" },
+    lifetime: { name: "مدى الحياة", period: "دفعة واحدة", note: "ادفع مرة واحدة. لك إلى الأبد.", cta: "احصل على مدى الحياة", extra: "بلا تجديد أبدًا" },
     features: ["كل المجموعات المميزة", "أنماط اللعب الثلاثة", "مجموعات موسمية جديدة", "17 لغة، بدون إعلانات"],
     ai: {
       title: "حزم مجموعات الذكاء الاصطناعي",
@@ -404,7 +404,7 @@ const zh: HomePricingCopy = {
     best: "最划算",
     trialBadge: "免费 3 天",
     weekly: { name: "周订阅", period: "/ 周", note: "3 天免费试用结束后", cta: "免费试用 3 天", extra: "随时取消" },
-    lifetime: { name: "终身版", period: "一次性", note: "一次付费，永久拥有。", cta: "获取终身版", extra: "永不续费", save: "7 周即回本" },
+    lifetime: { name: "终身版", period: "一次性", note: "一次付费，永久拥有。", cta: "获取终身版", extra: "永不续费" },
     features: ["全部高级卡组", "全部 3 种玩法", "新的季节卡组", "17 种语言，无广告"],
     ai: {
       title: "AI 卡组包",
@@ -439,7 +439,7 @@ const ja: HomePricingCopy = {
     best: "いちばんお得",
     trialBadge: "3日間無料",
     weekly: { name: "週額", period: "/ 週", note: "3日間の無料トライアル後", cta: "3日間無料で始める", extra: "いつでも解約OK" },
-    lifetime: { name: "買い切り", period: "1回のみ", note: "一度払えば、ずっと使える。", cta: "買い切りにする", extra: "自動更新なし", save: "7週間で元が取れる" },
+    lifetime: { name: "買い切り", period: "1回のみ", note: "一度払えば、ずっと使える。", cta: "買い切りにする", extra: "自動更新なし" },
     features: ["すべてのプレミアムデッキ", "3つのゲームモード", "新しい季節のデッキ", "17言語・広告なし"],
     ai: {
       title: "AIデッキパック",
@@ -474,7 +474,7 @@ const ko: HomePricingCopy = {
     best: "최고의 가성비",
     trialBadge: "3일 무료",
     weekly: { name: "주간", period: "/ 주", note: "3일 무료 체험 후", cta: "3일 무료로 시작", extra: "언제든 해지" },
-    lifetime: { name: "평생 이용권", period: "1회 결제", note: "한 번 결제로 평생 내 것.", cta: "평생 이용권 받기", extra: "갱신 없음", save: "7주면 본전" },
+    lifetime: { name: "평생 이용권", period: "1회 결제", note: "한 번 결제로 평생 내 것.", cta: "평생 이용권 받기", extra: "갱신 없음" },
     features: ["모든 프리미엄 덱", "3가지 게임 모드 전부", "새로운 시즌 덱", "17개 언어, 광고 없음"],
     ai: {
       title: "AI 덱 팩",
@@ -509,7 +509,7 @@ const hi: HomePricingCopy = {
     best: "सबसे किफ़ायती",
     trialBadge: "3 दिन मुफ़्त",
     weekly: { name: "साप्ताहिक", period: "/ हफ़्ता", note: "3 दिन के मुफ़्त ट्रायल के बाद", cta: "3 दिन मुफ़्त शुरू करें", extra: "कभी भी कैंसल करें" },
-    lifetime: { name: "लाइफ़टाइम", period: "एक बार", note: "एक बार भुगतान। हमेशा के लिए आपका।", cta: "लाइफ़टाइम लें", extra: "कोई रिन्यूअल नहीं", save: "7 हफ़्तों में पैसा वसूल" },
+    lifetime: { name: "लाइफ़टाइम", period: "एक बार", note: "एक बार भुगतान। हमेशा के लिए आपका।", cta: "लाइफ़टाइम लें", extra: "कोई रिन्यूअल नहीं" },
     features: ["सभी प्रीमियम डेक", "तीनों गेम मोड", "नए सीज़नल डेक", "17 भाषाएँ, कोई विज्ञापन नहीं"],
     ai: {
       title: "AI डेक पैक",
@@ -544,7 +544,7 @@ const id: HomePricingCopy = {
     best: "Paling hemat",
     trialBadge: "3 hari gratis",
     weekly: { name: "Mingguan", period: "/ minggu", note: "setelah uji coba gratis 3 hari", cta: "Mulai 3 hari gratis", extra: "Batalkan kapan saja" },
-    lifetime: { name: "Seumur Hidup", period: "sekali bayar", note: "Bayar sekali. Milikmu selamanya.", cta: "Ambil Seumur Hidup", extra: "Tanpa perpanjangan", save: "Balik modal dalam 7 minggu" },
+    lifetime: { name: "Seumur Hidup", period: "sekali bayar", note: "Bayar sekali. Milikmu selamanya.", cta: "Ambil Seumur Hidup", extra: "Tanpa perpanjangan" },
     features: ["Semua dek premium", "Ketiga mode permainan", "Dek musiman baru", "17 bahasa, tanpa iklan"],
     ai: {
       title: "Paket dek AI",
@@ -579,7 +579,7 @@ const vi: HomePricingCopy = {
     best: "Đáng giá nhất",
     trialBadge: "3 ngày miễn phí",
     weekly: { name: "Theo tuần", period: "/ tuần", note: "sau 3 ngày dùng thử miễn phí", cta: "Bắt đầu 3 ngày miễn phí", extra: "Hủy bất cứ lúc nào" },
-    lifetime: { name: "Trọn đời", period: "một lần", note: "Trả một lần. Của bạn mãi mãi.", cta: "Chọn gói Trọn đời", extra: "Không bao giờ gia hạn", save: "Hoàn vốn sau 7 tuần" },
+    lifetime: { name: "Trọn đời", period: "một lần", note: "Trả một lần. Của bạn mãi mãi.", cta: "Chọn gói Trọn đời", extra: "Không bao giờ gia hạn" },
     features: ["Mọi bộ bài premium", "Cả 3 chế độ chơi", "Bộ bài theo mùa mới", "17 ngôn ngữ, không quảng cáo"],
     ai: {
       title: "Gói bộ bài AI",
@@ -614,7 +614,7 @@ const pl: HomePricingCopy = {
     best: "Najbardziej opłacalny",
     trialBadge: "3 dni za darmo",
     weekly: { name: "Tygodniowy", period: "/ tydzień", note: "po 3-dniowym darmowym okresie próbnym", cta: "Zacznij 3 dni za darmo", extra: "Anuluj w dowolnej chwili" },
-    lifetime: { name: "Dożywotni", period: "jednorazowo", note: "Płacisz raz. Twoje na zawsze.", cta: "Wybierz Dożywotni", extra: "Żadnych odnowień", save: "Zwraca się w 7 tygodni" },
+    lifetime: { name: "Dożywotni", period: "jednorazowo", note: "Płacisz raz. Twoje na zawsze.", cta: "Wybierz Dożywotni", extra: "Żadnych odnowień" },
     features: ["Wszystkie talie premium", "Wszystkie 3 tryby gry", "Nowe talie sezonowe", "17 języków, bez reklam"],
     ai: {
       title: "Pakiety talii AI",

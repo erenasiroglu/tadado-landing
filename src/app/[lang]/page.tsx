@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 
 import {
   HomeAiStudio,
+  HomeCommunity,
   HomeChristmas,
   HomeFaq,
   HomeFinalCta,
@@ -52,6 +53,7 @@ export default async function LandingPage({ params }: PageProps<"/[lang]">) {
         <HomePricing locale={locale} copy={copy} />
         <HomeFaq locale={locale} dict={dict} copy={copy} />
         <HomeFinalCta locale={locale} dict={dict} copy={copy} />
+        <HomeCommunity locale={locale} />
       </main>
       <Footer locale={locale} dict={dict} />
       <SmoothScroll />

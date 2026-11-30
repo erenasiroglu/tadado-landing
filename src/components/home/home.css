@@ -1055,3 +1055,110 @@ button.home-topic--active:hover {
   color: #fff;
   letter-spacing: -0.02em;
 }
+
+/* ---------- Product Hunt + contact ---------- */
+.home-community {
+  padding-block: 0 4.5rem;
+}
+@media (min-width: 768px) {
+  .home-community {
+    padding-block: 0 6rem;
+  }
+}
+.home-ph {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  max-width: 60rem;
+  margin-inline: auto;
+  padding: 1.75rem;
+  border-radius: 1.75rem;
+  border: 1px solid var(--h-border);
+  background:
+    radial-gradient(28rem 14rem at 0% 0%, rgb(255 97 84 / 0.14), transparent 70%),
+    rgb(200 186 251 / 0.05);
+}
+@media (min-width: 860px) {
+  .home-ph {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 2rem;
+    padding: 2rem 2.25rem;
+  }
+}
+.home-ph__logo {
+  width: 3.5rem;
+  height: 3.5rem;
+  filter: drop-shadow(0 10px 24px rgb(255 97 84 / 0.35));
+}
+.home-ph__eyebrow {
+  margin: 0;
+  color: #ff8a7d;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.home-ph__title {
+  margin: 0.5rem 0 0;
+  color: #fff;
+  font-weight: 900;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.home-ph__body {
+  margin: 0.6rem 0 0;
+  max-width: 36rem;
+  color: var(--h-lav);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.home-ph__contact {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 0.9rem 0 0;
+  color: var(--h-lav-muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.home-ph__contact svg {
+  transform: translateY(0.15em);
+}
+.home-ph__mail {
+  color: var(--h-cream);
+  font-weight: 700;
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+.home-ph__mail:hover {
+  text-decoration: underline;
+}
+.home-ph__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 3.25rem;
+  padding: 0 1.35rem;
+  border-radius: 999px;
+  background: #ff6154;
+  color: #fff;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 14px 30px -12px rgb(255 97 84 / 0.6);
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+.home-ph__cta:hover {
+  background: #ff7a6e;
+  transform: translateY(-1px);
+}
+@media (max-width: 859px) {
+  .home-ph__cta {
+    white-space: normal;
+    text-align: center;
+  }
+}

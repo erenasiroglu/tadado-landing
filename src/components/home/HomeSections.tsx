@@ -1,8 +1,9 @@
-import { ArrowRight, BadgeCheck, Ban, Gamepad2, Languages, MonitorSmartphone, ChevronDown, Fingerprint, Gift, Smartphone, Snowflake, Sparkles, Star } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BadgeCheck, Ban, Gamepad2, Languages, MonitorSmartphone, ChevronDown, Fingerprint, Gift, Mail, Smartphone, Snowflake, Sparkles, Star } from "lucide-react";
 import Image from "next/image";
 import Link from "@/components/ui/app-link";
 import type { ReactNode } from "react";
 
+import { ProductHuntIcon } from "@/components/icons/SocialBrandIcons";
 import { StoreButton } from "@/components/landing/primitives/StoreButton";
 import { MobileStoreDownloadCta } from "@/components/landing/primitives/MobileStoreDownloadCta";
 import type { DownloadSource } from "@/lib/analytics-events";
@@ -10,6 +11,7 @@ import { getArticleSlug } from "@/lib/article-registry";
 import { getHalloweenSamples } from "@/lib/halloween-samples";
 import type { HomeCopy } from "@/lib/home-copy";
 import { headlineScript } from "@/lib/home-copy";
+import { CONTACT_EMAIL, PRODUCT_HUNT_URL, getHomeCommunityCopy } from "@/lib/home-community-copy";
 import { getHomeFaq, homeFaqPlain } from "@/lib/home-faq";
 import { blogHref, localeHref, type Dictionary, type Locale } from "@/lib/i18n";
 import { modePageHref } from "@/lib/mode-pages";
@@ -369,6 +371,41 @@ export function HomeFinalCta({ locale, dict, copy }: SectionProps) {
         <a href={localeHref(locale, "decks")} className="mt-5 text-sm font-bold text-[var(--h-lav)] underline-offset-4 hover:text-[var(--h-cream)] hover:underline">
           {dict.finalCta.secondary}
         </a>
+      </div>
+    </section>
+  );
+}
+
+/** Product Hunt + contact: the last word on the page, after the final CTA. */
+export function HomeCommunity({ locale }: { locale: Locale }) {
+  const c = getHomeCommunityCopy(locale);
+  return (
+    <section className="home-community" aria-labelledby="home-community-title">
+      <div className="section-shell">
+        <div className="home-ph">
+          <ProductHuntIcon className="home-ph__logo" />
+          <div className="home-ph__copy">
+            <p className="home-ph__eyebrow">{c.eyebrow}</p>
+            <h2 id="home-community-title" className="home-ph__title home-display">
+              {c.title}
+            </h2>
+            <p className="home-ph__body">{c.body}</p>
+            <p className="home-ph__contact">
+              <Mail aria-hidden className="size-4 shrink-0" />
+              <span>
+                {c.contact}{" "}
+                <a href={`mailto:${CONTACT_EMAIL}`} className="home-ph__mail">
+                  {CONTACT_EMAIL}
+                </a>
+              </span>
+            </p>
+          </div>
+          <a href={PRODUCT_HUNT_URL} target="_blank" rel="noopener" className="home-ph__cta">
+            <ProductHuntIcon className="size-5" />
+            {c.cta}
+            <ArrowUpRight aria-hidden className="size-4 rtl:-scale-x-100" />
+          </a>
+        </div>
       </div>
     </section>
   );
