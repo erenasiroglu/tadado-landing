@@ -1,5 +1,5 @@
 /**
- * Current Tadado plan (Nov 2026), in USD. Stores may show local currency.
+ * Current Tadado plan (Dec 2026), in USD. Stores may show local currency.
  * Single source for agent-facing copy (llms.txt, Markdown twins, MCP) and JSON-LD offers.
  */
 export const PRICING_PLAN = {
@@ -19,8 +19,8 @@ export const PRICING_PLAN = {
   },
   lifetime: {
     name: "Tadado Lifetime",
-    priceUsd: 24.99,
-    description: "$24.99 one-time purchase. Unlocks every premium themed deck forever, no renewals.",
+    priceUsd: 14.99,
+    description: "$14.99 one-time purchase. Unlocks every premium themed deck forever, no renewals.",
   },
   aiCreditPacks: [
     { name: "AI credits: 5", credits: 5, priceUsd: 1.99 },

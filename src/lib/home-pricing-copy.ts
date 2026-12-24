@@ -3,7 +3,7 @@ import type { Locale } from "@/lib/i18n-config";
 /**
  * Copy for the home "worldwide" + "pricing" sections (Christmas 2026 / New Year 2027 campaign).
  * Prices themselves live in `pricing-plan.ts` (USD); local store prices vary by country.
- * `{xmas}` = the locale's Christmas deck name, `{n}` = credits, `{price}` = formatted price, `{pct}` = saving.
+ * `{n}` = credits, `{price}` = formatted price, `{pct}` = saving.
  */
 export interface HomePricingCopy {
   world: {
@@ -40,7 +40,7 @@ const en: HomePricingCopy = {
     title: "Buy once. Play in any language, with anyone.",
     body: "Tadado speaks 17 languages. Switch in a tap and play with family abroad, friends from every country or the cousin who just moved away. This Christmas, nobody sits out.",
     points: [
-      { title: "17 languages, one app", body: "Every deck and every mode, translated. Change the language in a tap." },
+      { title: "17 languages, one app", body: "The app is in 17 languages, ready-made decks in 12. Change the language in a tap." },
       { title: "Buy once, yours everywhere", body: "Lifetime stays on your Apple or Google account. Restore it on all your devices." },
       { title: "Christmas with everyone", body: "One phone around the table. Kids, grandparents, new friends: everyone plays." },
     ],
@@ -55,7 +55,7 @@ const en: HomePricingCopy = {
     trialBadge: "3 days free",
     weekly: { name: "Weekly", period: "/ week", note: "after your 3-day free trial", cta: "Start 3 days free", extra: "Cancel anytime" },
     lifetime: { name: "Lifetime", period: "one time", note: "Pay once. Yours forever.", cta: "Get Lifetime", extra: "No renewals, ever" },
-    features: ["Every premium deck", "All 3 game modes", "New seasonal decks", "17 languages, no ads"],
+    features: ["Every premium deck", "All 3 game modes", "New seasonal decks", "Decks in 12 languages, no ads"],
     ai: {
       title: "AI deck packs",
       body: "Type any topic and AI builds the deck. 1 credit = 1 deck, playable in all 3 modes. One-time purchase.",
@@ -65,7 +65,7 @@ const en: HomePricingCopy = {
       cta: "Create with AI",
     },
     trust: ["Secure payment by Apple & Google", "No ads", "Restore purchases anytime"],
-    fine: "Prices in USD. Local prices vary by country and appear in the App Store and Google Play. Weekly renews until you cancel in your store settings. The {xmas} and Tadado Mix decks stay free.",
+    fine: "Prices in USD. Local prices vary by country and appear in the App Store and Google Play. Weekly renews until you cancel in your store settings. The Tadado Mix deck stays free.",
   },
 };
 
@@ -75,7 +75,7 @@ const tr: HomePricingCopy = {
     title: "Bir kez al. Her dilde, herkesle oyna.",
     body: "Tadado 17 dil konuşuyor. Tek dokunuşla dili değiştir; yurt dışındaki ailenle, her ülkeden arkadaşlarınla ya da yeni taşınan kuzeninle oyna. Bu yılbaşı kimse dışarıda kalmasın.",
     points: [
-      { title: "17 dil, tek uygulama", body: "Her deste ve her mod çevrildi. Dili tek dokunuşla değiştir." },
+      { title: "17 dil, tek uygulama", body: "Uygulama 17 dilde, hazır desteler 12 dilde. Dili tek dokunuşla değiştir." },
       { title: "Bir kez al, her yerde senin", body: "Ömür boyu plan Apple veya Google hesabına bağlı. Tüm cihazlarına geri yükle." },
       { title: "Herkesle yılbaşı", body: "Masada tek telefon. Çocuklar, büyükler, yeni arkadaşlar: herkes oyunda." },
     ],
@@ -90,7 +90,7 @@ const tr: HomePricingCopy = {
     trialBadge: "3 gün ücretsiz",
     weekly: { name: "Haftalık", period: "/ hafta", note: "3 günlük ücretsiz denemeden sonra", cta: "3 gün ücretsiz başla", extra: "İstediğin zaman iptal et" },
     lifetime: { name: "Ömür boyu", period: "tek sefer", note: "Bir kez öde. Sonsuza dek senin.", cta: "Ömür boyu al", extra: "Yenileme yok, asla" },
-    features: ["Tüm premium desteler", "3 oyun modunun hepsi", "Yeni sezon desteleri", "17 dil, reklamsız"],
+    features: ["Tüm premium desteler", "3 oyun modunun hepsi", "Yeni sezon desteleri", "12 dilde deste, reklamsız"],
     ai: {
       title: "AI deste paketleri",
       body: "Herhangi bir konu yaz, yapay zeka desteyi kursun. 1 hak = 1 deste, 3 modda da oynanır. Tek seferlik satın alma.",
@@ -100,7 +100,7 @@ const tr: HomePricingCopy = {
       cta: "AI ile oluştur",
     },
     trust: ["Apple ve Google ile güvenli ödeme", "Reklam yok", "Satın alımları geri yükle"],
-    fine: "Fiyatlar USD cinsindendir. Yerel fiyatlar ülkeye göre değişir ve App Store ile Google Play'de gösterilir. Haftalık plan, mağaza ayarlarından iptal edene kadar yenilenir. {xmas} ve Tadado Mix desteleri ücretsiz kalır.",
+    fine: "Fiyatlar USD cinsindendir. Yerel fiyatlar ülkeye göre değişir ve App Store ile Google Play'de gösterilir. Haftalık plan, mağaza ayarlarından iptal edene kadar yenilenir. Tadado Mix destesi ücretsiz kalır.",
   },
 };
 
@@ -110,7 +110,7 @@ const es: HomePricingCopy = {
     title: "Paga una vez. Juega en cualquier idioma, con quien sea.",
     body: "Tadado habla 17 idiomas. Cámbialo con un toque y juega con la familia que vive fuera, amigos de cualquier país o el primo que acaba de mudarse. Esta Navidad, nadie se queda fuera.",
     points: [
-      { title: "17 idiomas, una app", body: "Cada mazo y cada modo, traducidos. Cambia de idioma con un toque." },
+      { title: "17 idiomas, una app", body: "La app está en 17 idiomas y los mazos listos para jugar, en 12. Cambia de idioma con un toque." },
       { title: "Paga una vez, tuyo en todas partes", body: "Vitalicio va con tu cuenta de Apple o Google. Restáuralo en todos tus dispositivos." },
       { title: "Navidad con todos", body: "Un móvil en la mesa. Niños, abuelos, amigos nuevos: todos juegan." },
     ],
@@ -125,7 +125,7 @@ const es: HomePricingCopy = {
     trialBadge: "3 días gratis",
     weekly: { name: "Semanal", period: "/ semana", note: "tras tu prueba gratis de 3 días", cta: "Empieza 3 días gratis", extra: "Cancela cuando quieras" },
     lifetime: { name: "Vitalicio", period: "pago único", note: "Paga una vez. Tuyo para siempre.", cta: "Obtener Vitalicio", extra: "Sin renovaciones, nunca" },
-    features: ["Todos los mazos premium", "Los 3 modos de juego", "Nuevos mazos de temporada", "17 idiomas, sin anuncios"],
+    features: ["Todos los mazos premium", "Los 3 modos de juego", "Nuevos mazos de temporada", "Mazos en 12 idiomas, sin anuncios"],
     ai: {
       title: "Packs de mazos con IA",
       body: "Escribe cualquier tema y la IA crea el mazo. 1 crédito = 1 mazo, jugable en los 3 modos. Pago único.",
@@ -135,7 +135,7 @@ const es: HomePricingCopy = {
       cta: "Crear con IA",
     },
     trust: ["Pago seguro con Apple y Google", "Sin anuncios", "Restaura tus compras"],
-    fine: "Precios en USD. Los precios locales varían según el país y aparecen en App Store y Google Play. El plan semanal se renueva hasta que lo canceles en los ajustes de la tienda. Los mazos {xmas} y Tadado Mix siguen siendo gratis.",
+    fine: "Precios en USD. Los precios locales varían según el país y aparecen en App Store y Google Play. El plan semanal se renueva hasta que lo canceles en los ajustes de la tienda. El mazo Tadado Mix sigue siendo gratis.",
   },
 };
 
@@ -145,7 +145,7 @@ const ptBR: HomePricingCopy = {
     title: "Pague uma vez. Jogue em qualquer idioma, com qualquer pessoa.",
     body: "O Tadado fala 17 idiomas. Troque com um toque e jogue com a família que mora fora, amigos de qualquer país ou o primo que acabou de se mudar. Neste Natal, ninguém fica de fora.",
     points: [
-      { title: "17 idiomas, um app", body: "Todo baralho e todo modo, traduzidos. Troque o idioma com um toque." },
+      { title: "17 idiomas, um app", body: "O app está em 17 idiomas e os baralhos prontos, em 12. Troque o idioma com um toque." },
       { title: "Pague uma vez, seu em todo lugar", body: "O Vitalício fica na sua conta Apple ou Google. Restaure em todos os seus aparelhos." },
       { title: "Natal com todo mundo", body: "Um celular na mesa. Crianças, avós, amigos novos: todo mundo joga." },
     ],
@@ -160,7 +160,7 @@ const ptBR: HomePricingCopy = {
     trialBadge: "3 dias grátis",
     weekly: { name: "Semanal", period: "/ semana", note: "depois do teste grátis de 3 dias", cta: "Comece 3 dias grátis", extra: "Cancele quando quiser" },
     lifetime: { name: "Vitalício", period: "pagamento único", note: "Pague uma vez. Seu para sempre.", cta: "Quero o Vitalício", extra: "Sem renovação, nunca" },
-    features: ["Todos os baralhos premium", "Os 3 modos de jogo", "Novos baralhos sazonais", "17 idiomas, sem anúncios"],
+    features: ["Todos os baralhos premium", "Os 3 modos de jogo", "Novos baralhos sazonais", "Baralhos em 12 idiomas, sem anúncios"],
     ai: {
       title: "Pacotes de baralhos com IA",
       body: "Digite qualquer tema e a IA cria o baralho. 1 crédito = 1 baralho, jogável nos 3 modos. Compra única.",
@@ -170,7 +170,7 @@ const ptBR: HomePricingCopy = {
       cta: "Criar com IA",
     },
     trust: ["Pagamento seguro via Apple e Google", "Sem anúncios", "Restaure suas compras"],
-    fine: "Preços em USD. Os preços locais variam por país e aparecem na App Store e no Google Play. O plano semanal é renovado até você cancelar nas configurações da loja. Os baralhos {xmas} e Tadado Mix continuam grátis.",
+    fine: "Preços em USD. Os preços locais variam por país e aparecem na App Store e no Google Play. O plano semanal é renovado até você cancelar nas configurações da loja. O baralho Tadado Mix continua grátis.",
   },
 };
 
@@ -180,7 +180,7 @@ const fr: HomePricingCopy = {
     title: "Achète une fois. Joue dans toutes les langues, avec tout le monde.",
     body: "Tadado parle 17 langues. Change en un geste et joue avec la famille à l'étranger, des amis de tous les pays ou le cousin qui vient de déménager. Ce Noël, personne n'est mis de côté.",
     points: [
-      { title: "17 langues, une appli", body: "Chaque deck et chaque mode, traduits. Change de langue en un geste." },
+      { title: "17 langues, une appli", body: "L'appli est en 17 langues, les decks prêts à jouer en 12. Change de langue en un geste." },
       { title: "Achète une fois, à toi partout", body: "L'accès à vie reste lié à ton compte Apple ou Google. Restaure-le sur tous tes appareils." },
       { title: "Noël avec tout le monde", body: "Un téléphone sur la table. Enfants, grands-parents, nouveaux amis : tout le monde joue." },
     ],
@@ -195,7 +195,7 @@ const fr: HomePricingCopy = {
     trialBadge: "3 jours gratuits",
     weekly: { name: "Hebdo", period: "/ semaine", note: "après ton essai gratuit de 3 jours", cta: "Essai gratuit de 3 jours", extra: "Annulable à tout moment" },
     lifetime: { name: "À vie", period: "paiement unique", note: "Paie une fois. À toi pour toujours.", cta: "Choisir l'accès à vie", extra: "Aucun renouvellement" },
-    features: ["Tous les decks premium", "Les 3 modes de jeu", "Nouveaux decks de saison", "17 langues, sans pub"],
+    features: ["Tous les decks premium", "Les 3 modes de jeu", "Nouveaux decks de saison", "Decks en 12 langues, sans pub"],
     ai: {
       title: "Packs de decks IA",
       body: "Écris n'importe quel sujet, l'IA crée le deck. 1 crédit = 1 deck, jouable dans les 3 modes. Achat unique.",
@@ -205,7 +205,7 @@ const fr: HomePricingCopy = {
       cta: "Créer avec l'IA",
     },
     trust: ["Paiement sécurisé par Apple et Google", "Sans pub", "Restaure tes achats"],
-    fine: "Prix en USD. Les prix locaux varient selon le pays et s'affichent sur l'App Store et Google Play. La formule hebdo se renouvelle jusqu'à résiliation dans les réglages du store. Les decks {xmas} et Tadado Mix restent gratuits.",
+    fine: "Prix en USD. Les prix locaux varient selon le pays et s'affichent sur l'App Store et Google Play. La formule hebdo se renouvelle jusqu'à résiliation dans les réglages du store. Le deck Tadado Mix reste gratuit.",
   },
 };
 
@@ -215,7 +215,7 @@ const de: HomePricingCopy = {
     title: "Einmal kaufen. In jeder Sprache spielen, mit allen.",
     body: "Tadado spricht 17 Sprachen. Wechsle mit einem Tipp und spiel mit der Familie im Ausland, Freunden aus aller Welt oder dem Cousin, der gerade weggezogen ist. Diese Weihnachten bleibt niemand außen vor.",
     points: [
-      { title: "17 Sprachen, eine App", body: "Jedes Deck und jeder Modus übersetzt. Sprache mit einem Tipp wechseln." },
+      { title: "17 Sprachen, eine App", body: "Die App gibt es in 17 Sprachen, fertige Decks in 12. Sprache mit einem Tipp wechseln." },
       { title: "Einmal kaufen, überall deins", body: "Lifetime hängt an deinem Apple- oder Google-Konto. Auf all deinen Geräten wiederherstellen." },
       { title: "Weihnachten mit allen", body: "Ein Handy am Tisch. Kinder, Großeltern, neue Freunde: alle spielen mit." },
     ],
@@ -230,7 +230,7 @@ const de: HomePricingCopy = {
     trialBadge: "3 Tage gratis",
     weekly: { name: "Wöchentlich", period: "/ Woche", note: "nach deinem 3-tägigen Gratis-Test", cta: "3 Tage gratis starten", extra: "Jederzeit kündbar" },
     lifetime: { name: "Lifetime", period: "einmalig", note: "Einmal zahlen. Für immer deins.", cta: "Lifetime holen", extra: "Nie eine Verlängerung" },
-    features: ["Alle Premium-Decks", "Alle 3 Spielmodi", "Neue Saison-Decks", "17 Sprachen, keine Werbung"],
+    features: ["Alle Premium-Decks", "Alle 3 Spielmodi", "Neue Saison-Decks", "Decks in 12 Sprachen, keine Werbung"],
     ai: {
       title: "KI-Deck-Pakete",
       body: "Gib ein beliebiges Thema ein und die KI baut das Deck. 1 Credit = 1 Deck, spielbar in allen 3 Modi. Einmalkauf.",
@@ -240,7 +240,7 @@ const de: HomePricingCopy = {
       cta: "Mit KI erstellen",
     },
     trust: ["Sichere Zahlung über Apple und Google", "Keine Werbung", "Käufe wiederherstellen"],
-    fine: "Preise in USD. Lokale Preise variieren je nach Land und werden im App Store und bei Google Play angezeigt. Der Wochenplan verlängert sich, bis du ihn in den Store-Einstellungen kündigst. Die Decks {xmas} und Tadado Mix bleiben gratis.",
+    fine: "Preise in USD. Lokale Preise variieren je nach Land und werden im App Store und bei Google Play angezeigt. Der Wochenplan verlängert sich, bis du ihn in den Store-Einstellungen kündigst. Das Deck Tadado Mix bleibt gratis.",
   },
 };
 
@@ -250,7 +250,7 @@ const it: HomePricingCopy = {
     title: "Compra una volta. Gioca in ogni lingua, con chiunque.",
     body: "Tadado parla 17 lingue. Cambiala con un tocco e gioca con la famiglia all'estero, amici di ogni paese o il cugino che si è appena trasferito. Questo Natale nessuno resta escluso.",
     points: [
-      { title: "17 lingue, un'app", body: "Ogni mazzo e ogni modalità, tradotti. Cambia lingua con un tocco." },
+      { title: "17 lingue, un'app", body: "L'app è in 17 lingue, i mazzi pronti in 12. Cambia lingua con un tocco." },
       { title: "Compra una volta, tuo ovunque", body: "Il piano A vita resta sul tuo account Apple o Google. Ripristinalo su tutti i tuoi dispositivi." },
       { title: "Natale con tutti", body: "Un telefono sul tavolo. Bambini, nonni, nuovi amici: giocano tutti." },
     ],
@@ -265,7 +265,7 @@ const it: HomePricingCopy = {
     trialBadge: "3 giorni gratis",
     weekly: { name: "Settimanale", period: "/ settimana", note: "dopo la prova gratuita di 3 giorni", cta: "Inizia 3 giorni gratis", extra: "Disdici quando vuoi" },
     lifetime: { name: "A vita", period: "pagamento unico", note: "Paghi una volta. Tuo per sempre.", cta: "Prendi A vita", extra: "Nessun rinnovo, mai" },
-    features: ["Tutti i mazzi premium", "Tutte e 3 le modalità", "Nuovi mazzi stagionali", "17 lingue, senza pubblicità"],
+    features: ["Tutti i mazzi premium", "Tutte e 3 le modalità", "Nuovi mazzi stagionali", "Mazzi in 12 lingue, senza pubblicità"],
     ai: {
       title: "Pacchetti di mazzi IA",
       body: "Scrivi un tema qualsiasi e l'IA crea il mazzo. 1 credito = 1 mazzo, giocabile in tutte e 3 le modalità. Acquisto unico.",
@@ -275,7 +275,7 @@ const it: HomePricingCopy = {
       cta: "Crea con l'IA",
     },
     trust: ["Pagamento sicuro con Apple e Google", "Senza pubblicità", "Ripristina gli acquisti"],
-    fine: "Prezzi in USD. I prezzi locali variano in base al paese e sono indicati su App Store e Google Play. Il piano settimanale si rinnova finché non lo disdici nelle impostazioni dello store. I mazzi {xmas} e Tadado Mix restano gratis.",
+    fine: "Prezzi in USD. I prezzi locali variano in base al paese e sono indicati su App Store e Google Play. Il piano settimanale si rinnova finché non lo disdici nelle impostazioni dello store. Il mazzo Tadado Mix resta gratis.",
   },
 };
 
@@ -285,7 +285,7 @@ const ru: HomePricingCopy = {
     title: "Купи один раз. Играй на любом языке, с кем угодно.",
     body: "Tadado говорит на 17 языках. Переключи язык одним касанием и играй с родными за границей, друзьями из разных стран или кузеном, который только что переехал. В это Рождество никто не останется в стороне.",
     points: [
-      { title: "17 языков, одно приложение", body: "Каждая колода и каждый режим переведены. Язык меняется одним касанием." },
+      { title: "17 языков, одно приложение", body: "Приложение на 17 языках, готовые колоды на 12. Язык меняется одним касанием." },
       { title: "Купил один раз, твоё везде", body: "Тариф «Навсегда» привязан к аккаунту Apple или Google. Восстанавливай его на всех своих устройствах." },
       { title: "Рождество со всеми", body: "Один телефон на столе. Дети, бабушки, новые друзья: играют все." },
     ],
@@ -300,7 +300,7 @@ const ru: HomePricingCopy = {
     trialBadge: "3 дня бесплатно",
     weekly: { name: "Неделя", period: "/ неделя", note: "после 3 бесплатных дней", cta: "3 дня бесплатно", extra: "Отмена в любой момент" },
     lifetime: { name: "Навсегда", period: "один раз", note: "Платишь один раз. Твоё навсегда.", cta: "Купить навсегда", extra: "Никаких продлений" },
-    features: ["Все премиум-колоды", "Все 3 режима игры", "Новые сезонные колоды", "17 языков, без рекламы"],
+    features: ["Все премиум-колоды", "Все 3 режима игры", "Новые сезонные колоды", "Колоды на 12 языках, без рекламы"],
     ai: {
       title: "Пакеты ИИ-колод",
       body: "Напиши любую тему, и ИИ соберёт колоду. 1 кредит = 1 колода, играется во всех 3 режимах. Разовая покупка.",
@@ -310,7 +310,7 @@ const ru: HomePricingCopy = {
       cta: "Создать с ИИ",
     },
     trust: ["Безопасная оплата через Apple и Google", "Без рекламы", "Восстановление покупок"],
-    fine: "Цены в USD. Местные цены зависят от страны и указаны в App Store и Google Play. Недельный план продлевается, пока ты не отменишь его в настройках магазина. Колоды «{xmas}» и Tadado Mix остаются бесплатными.",
+    fine: "Цены в USD. Местные цены зависят от страны и указаны в App Store и Google Play. Недельный план продлевается, пока ты не отменишь его в настройках магазина. Колода Tadado Mix остаётся бесплатной.",
   },
 };
 
@@ -320,7 +320,7 @@ const el: HomePricingCopy = {
     title: "Αγόρασε μία φορά. Παίξε σε όποια γλώσσα θες, με όποιον θες.",
     body: "Το Tadado μιλά 17 γλώσσες. Άλλαξε γλώσσα με ένα άγγιγμα και παίξε με την οικογένεια στο εξωτερικό, φίλους από κάθε χώρα ή τον ξάδερφο που μόλις μετακόμισε. Αυτά τα Χριστούγεννα κανείς δεν μένει απέξω.",
     points: [
-      { title: "17 γλώσσες, μία εφαρμογή", body: "Κάθε τράπουλα και κάθε τρόπος, μεταφρασμένα. Άλλαξε γλώσσα με ένα άγγιγμα." },
+      { title: "17 γλώσσες, μία εφαρμογή", body: "Η εφαρμογή σε 17 γλώσσες, οι έτοιμες τράπουλες σε 12. Άλλαξε γλώσσα με ένα άγγιγμα." },
       { title: "Μία αγορά, δικό σου παντού", body: "Το Εφ' όρου ζωής μένει στον λογαριασμό σου Apple ή Google. Επανάφερέ το σε όλες τις συσκευές σου." },
       { title: "Χριστούγεννα με όλους", body: "Ένα κινητό στο τραπέζι. Παιδιά, παππούδες, νέοι φίλοι: παίζουν όλοι." },
     ],
@@ -335,7 +335,7 @@ const el: HomePricingCopy = {
     trialBadge: "3 ημέρες δωρεάν",
     weekly: { name: "Εβδομαδιαίο", period: "/ εβδομάδα", note: "μετά τη δωρεάν δοκιμή 3 ημερών", cta: "3 ημέρες δωρεάν", extra: "Ακύρωση όποτε θες" },
     lifetime: { name: "Εφ' όρου ζωής", period: "μία πληρωμή", note: "Πληρώνεις μία φορά. Δικό σου για πάντα.", cta: "Πάρε το εφ' όρου ζωής", extra: "Καμία ανανέωση, ποτέ" },
-    features: ["Όλες οι premium τράπουλες", "Και οι 3 τρόποι παιχνιδιού", "Νέες εποχικές τράπουλες", "17 γλώσσες, χωρίς διαφημίσεις"],
+    features: ["Όλες οι premium τράπουλες", "Και οι 3 τρόποι παιχνιδιού", "Νέες εποχικές τράπουλες", "Τράπουλες σε 12 γλώσσες, χωρίς διαφημίσεις"],
     ai: {
       title: "Πακέτα τραπουλών AI",
       body: "Γράψε οποιοδήποτε θέμα και το AI φτιάχνει την τράπουλα. 1 πίστωση = 1 τράπουλα, παίζεται και στους 3 τρόπους. Εφάπαξ αγορά.",
@@ -345,7 +345,7 @@ const el: HomePricingCopy = {
       cta: "Δημιούργησε με AI",
     },
     trust: ["Ασφαλής πληρωμή μέσω Apple και Google", "Χωρίς διαφημίσεις", "Επαναφορά αγορών"],
-    fine: "Τιμές σε USD. Οι τοπικές τιμές διαφέρουν ανά χώρα και εμφανίζονται στο App Store και στο Google Play. Το εβδομαδιαίο πλάνο ανανεώνεται μέχρι να το ακυρώσεις στις ρυθμίσεις του store. Οι τράπουλες {xmas} και Tadado Mix μένουν δωρεάν.",
+    fine: "Τιμές σε USD. Οι τοπικές τιμές διαφέρουν ανά χώρα και εμφανίζονται στο App Store και στο Google Play. Το εβδομαδιαίο πλάνο ανανεώνεται μέχρι να το ακυρώσεις στις ρυθμίσεις του store. Η τράπουλα Tadado Mix μένει δωρεάν.",
   },
 };
 
@@ -355,7 +355,7 @@ const ar: HomePricingCopy = {
     title: "اشترِ مرة واحدة. العب بأي لغة، مع أي شخص.",
     body: "يتحدث Tadado ‏17 لغة. بدّل اللغة بلمسة والعب مع عائلتك في الخارج أو أصدقائك من كل بلد أو قريبك الذي انتقل للتو. في هذه الأعياد، لا أحد يبقى خارج اللعبة.",
     points: [
-      { title: "17 لغة، تطبيق واحد", body: "كل مجموعة وكل نمط مترجم. غيّر اللغة بلمسة." },
+      { title: "17 لغة، تطبيق واحد", body: "التطبيق بـ17 لغة، والمجموعات الجاهزة بـ12 لغة. غيّر اللغة بلمسة." },
       { title: "اشترِ مرة، وهو لك في كل مكان", body: "خطة مدى الحياة مرتبطة بحسابك على Apple أو Google. استعدها على كل أجهزتك." },
       { title: "أعياد مع الجميع", body: "هاتف واحد على الطاولة. الأطفال والأجداد والأصدقاء الجدد: الجميع يلعب." },
     ],
@@ -370,7 +370,7 @@ const ar: HomePricingCopy = {
     trialBadge: "3 أيام مجانًا",
     weekly: { name: "أسبوعي", period: "/ أسبوع", note: "بعد التجربة المجانية لمدة 3 أيام", cta: "ابدأ 3 أيام مجانًا", extra: "ألغِ في أي وقت" },
     lifetime: { name: "مدى الحياة", period: "دفعة واحدة", note: "ادفع مرة واحدة. لك إلى الأبد.", cta: "احصل على مدى الحياة", extra: "بلا تجديد أبدًا" },
-    features: ["كل المجموعات المميزة", "أنماط اللعب الثلاثة", "مجموعات موسمية جديدة", "17 لغة، بدون إعلانات"],
+    features: ["كل المجموعات المميزة", "أنماط اللعب الثلاثة", "مجموعات موسمية جديدة", "مجموعات بـ12 لغة، بدون إعلانات"],
     ai: {
       title: "حزم مجموعات الذكاء الاصطناعي",
       body: "اكتب أي موضوع ويبني الذكاء الاصطناعي المجموعة. رصيد واحد = مجموعة واحدة، تُلعب بالأنماط الثلاثة. شراء لمرة واحدة.",
@@ -380,7 +380,7 @@ const ar: HomePricingCopy = {
       cta: "أنشئ بالذكاء الاصطناعي",
     },
     trust: ["دفع آمن عبر Apple وGoogle", "بدون إعلانات", "استعادة المشتريات"],
-    fine: "الأسعار بالدولار الأمريكي. تختلف الأسعار المحلية حسب البلد وتظهر في App Store وGoogle Play. تتجدد الخطة الأسبوعية حتى تلغيها من إعدادات المتجر. تبقى مجموعتا {xmas} وTadado Mix مجانيتين.",
+    fine: "الأسعار بالدولار الأمريكي. تختلف الأسعار المحلية حسب البلد وتظهر في App Store وGoogle Play. تتجدد الخطة الأسبوعية حتى تلغيها من إعدادات المتجر. تبقى مجموعة Tadado Mix مجانية.",
   },
 };
 
@@ -390,7 +390,7 @@ const zh: HomePricingCopy = {
     title: "一次购买，任何语言，和任何人一起玩。",
     body: "Tadado 支持 17 种语言。一键切换，和海外的家人、来自各国的朋友，或刚搬走的表亲一起玩。这个圣诞，谁都不会落单。",
     points: [
-      { title: "17 种语言，一个应用", body: "每个卡组、每种玩法都已翻译。一键切换语言。" },
+      { title: "17 种语言，一个应用", body: "应用支持 17 种语言，现成卡组支持 12 种。一键切换语言。" },
       { title: "一次购买，处处可用", body: "终身版绑定你的 Apple 或 Google 账号，可在你的所有设备上恢复。" },
       { title: "和所有人过圣诞", body: "一部手机放桌上。孩子、长辈、新朋友，人人都能玩。" },
     ],
@@ -405,7 +405,7 @@ const zh: HomePricingCopy = {
     trialBadge: "免费 3 天",
     weekly: { name: "周订阅", period: "/ 周", note: "3 天免费试用结束后", cta: "免费试用 3 天", extra: "随时取消" },
     lifetime: { name: "终身版", period: "一次性", note: "一次付费，永久拥有。", cta: "获取终身版", extra: "永不续费" },
-    features: ["全部高级卡组", "全部 3 种玩法", "新的季节卡组", "17 种语言，无广告"],
+    features: ["全部高级卡组", "全部 3 种玩法", "新的季节卡组", "12 种语言的卡组，无广告"],
     ai: {
       title: "AI 卡组包",
       body: "输入任意话题，AI 生成卡组。1 点 = 1 个卡组，3 种玩法都能玩。一次性购买。",
@@ -415,7 +415,7 @@ const zh: HomePricingCopy = {
       cta: "用 AI 创建",
     },
     trust: ["Apple 与 Google 安全支付", "无广告", "可恢复购买"],
-    fine: "价格以美元计。各国当地价格不同，以 App Store 和 Google Play 显示为准。周订阅会自动续订，直到你在商店设置中取消。{xmas}和 Tadado Mix 卡组持续免费。",
+    fine: "价格以美元计。各国当地价格不同，以 App Store 和 Google Play 显示为准。周订阅会自动续订，直到你在商店设置中取消。Tadado Mix 卡组持续免费。",
   },
 };
 
@@ -425,7 +425,7 @@ const ja: HomePricingCopy = {
     title: "一度買えば、どの言語でも、誰とでも。",
     body: "Tadadoは17言語に対応。ワンタップで切り替えて、海外に住む家族や世界中の友だち、引っ越したばかりのいとことも遊べます。このクリスマス、仲間外れはゼロ。",
     points: [
-      { title: "17言語、ひとつのアプリ", body: "すべてのデッキとモードを翻訳済み。言語はワンタップで切り替え。" },
+      { title: "17言語、ひとつのアプリ", body: "アプリは17言語、既製デッキは12言語に対応。言語はワンタップで切り替え。" },
       { title: "一度買えば、どこでも使える", body: "買い切りプランはApple / Googleアカウントに紐づき、手持ちの端末で復元できます。" },
       { title: "みんなでクリスマス", body: "テーブルにスマホ1台。子どもも祖父母も新しい友だちも、みんなで遊べる。" },
     ],
@@ -440,7 +440,7 @@ const ja: HomePricingCopy = {
     trialBadge: "3日間無料",
     weekly: { name: "週額", period: "/ 週", note: "3日間の無料トライアル後", cta: "3日間無料で始める", extra: "いつでも解約OK" },
     lifetime: { name: "買い切り", period: "1回のみ", note: "一度払えば、ずっと使える。", cta: "買い切りにする", extra: "自動更新なし" },
-    features: ["すべてのプレミアムデッキ", "3つのゲームモード", "新しい季節のデッキ", "17言語・広告なし"],
+    features: ["すべてのプレミアムデッキ", "3つのゲームモード", "新しい季節のデッキ", "12言語のデッキ・広告なし"],
     ai: {
       title: "AIデッキパック",
       body: "好きなテーマを入力するとAIがデッキを作成。1クレジット＝1デッキ、3モードすべてで遊べます。買い切り。",
@@ -450,7 +450,7 @@ const ja: HomePricingCopy = {
       cta: "AIで作る",
     },
     trust: ["AppleとGoogleで安全に決済", "広告なし", "購入の復元OK"],
-    fine: "価格は米ドル表記です。現地価格は国によって異なり、App StoreとGoogle Playに表示されます。週額プランはストア設定で解約するまで自動更新されます。{xmas}とTadado Mixのデッキは引き続き無料です。",
+    fine: "価格は米ドル表記です。現地価格は国によって異なり、App StoreとGoogle Playに表示されます。週額プランはストア設定で解約するまで自動更新されます。Tadado Mixデッキは引き続き無料です。",
   },
 };
 
@@ -460,7 +460,7 @@ const ko: HomePricingCopy = {
     title: "한 번 구매로, 어떤 언어로든 누구와도.",
     body: "Tadado는 17개 언어를 지원해요. 탭 한 번으로 바꾸고 해외에 사는 가족, 전 세계 친구, 막 이사 간 사촌과도 함께 즐기세요. 이번 크리스마스엔 아무도 소외되지 않아요.",
     points: [
-      { title: "17개 언어, 하나의 앱", body: "모든 덱과 모드가 번역되어 있어요. 언어는 탭 한 번으로 변경." },
+      { title: "17개 언어, 하나의 앱", body: "앱은 17개 언어, 기본 제공 덱은 12개 언어를 지원해요. 언어는 탭 한 번으로 변경." },
       { title: "한 번 구매, 어디서나 내 것", body: "평생 이용권은 Apple 또는 Google 계정에 연결돼요. 모든 기기에서 복원하세요." },
       { title: "모두와 함께하는 크리스마스", body: "테이블 위 폰 하나. 아이도, 어르신도, 새 친구도 모두 함께." },
     ],
@@ -475,7 +475,7 @@ const ko: HomePricingCopy = {
     trialBadge: "3일 무료",
     weekly: { name: "주간", period: "/ 주", note: "3일 무료 체험 후", cta: "3일 무료로 시작", extra: "언제든 해지" },
     lifetime: { name: "평생 이용권", period: "1회 결제", note: "한 번 결제로 평생 내 것.", cta: "평생 이용권 받기", extra: "갱신 없음" },
-    features: ["모든 프리미엄 덱", "3가지 게임 모드 전부", "새로운 시즌 덱", "17개 언어, 광고 없음"],
+    features: ["모든 프리미엄 덱", "3가지 게임 모드 전부", "새로운 시즌 덱", "12개 언어 덱, 광고 없음"],
     ai: {
       title: "AI 덱 팩",
       body: "어떤 주제든 입력하면 AI가 덱을 만들어요. 크레딧 1개 = 덱 1개, 3가지 모드 모두 플레이 가능. 1회 구매.",
@@ -485,7 +485,7 @@ const ko: HomePricingCopy = {
       cta: "AI로 만들기",
     },
     trust: ["Apple·Google 안전 결제", "광고 없음", "구매 복원"],
-    fine: "가격은 USD 기준입니다. 현지 가격은 국가별로 다르며 App Store와 Google Play에 표시됩니다. 주간 플랜은 스토어 설정에서 해지할 때까지 자동 갱신됩니다. {xmas}와 Tadado Mix 덱은 계속 무료입니다.",
+    fine: "가격은 USD 기준입니다. 현지 가격은 국가별로 다르며 App Store와 Google Play에 표시됩니다. 주간 플랜은 스토어 설정에서 해지할 때까지 자동 갱신됩니다. Tadado Mix 덱은 계속 무료입니다.",
   },
 };
 
@@ -495,7 +495,7 @@ const hi: HomePricingCopy = {
     title: "एक बार खरीदें। किसी भी भाषा में, किसी के भी साथ खेलें।",
     body: "Tadado 17 भाषाएँ बोलता है। एक टैप में भाषा बदलें और विदेश में रहने वाले परिवार, हर देश के दोस्तों या अभी-अभी शिफ़्ट हुए कज़िन के साथ खेलें। इस क्रिसमस कोई पीछे नहीं छूटेगा।",
     points: [
-      { title: "17 भाषाएँ, एक ऐप", body: "हर डेक और हर मोड अनुवादित। एक टैप में भाषा बदलें।" },
+      { title: "17 भाषाएँ, एक ऐप", body: "ऐप 17 भाषाओं में, तैयार डेक 12 भाषाओं में। एक टैप में भाषा बदलें।" },
       { title: "एक बार खरीदें, हर जगह आपका", body: "लाइफ़टाइम आपके Apple या Google अकाउंट से जुड़ा है। इसे अपने सभी डिवाइस पर रिस्टोर करें।" },
       { title: "सबके साथ क्रिसमस", body: "टेबल पर एक फ़ोन। बच्चे, दादा-दादी, नए दोस्त: सब खेलते हैं।" },
     ],
@@ -510,7 +510,7 @@ const hi: HomePricingCopy = {
     trialBadge: "3 दिन मुफ़्त",
     weekly: { name: "साप्ताहिक", period: "/ हफ़्ता", note: "3 दिन के मुफ़्त ट्रायल के बाद", cta: "3 दिन मुफ़्त शुरू करें", extra: "कभी भी कैंसल करें" },
     lifetime: { name: "लाइफ़टाइम", period: "एक बार", note: "एक बार भुगतान। हमेशा के लिए आपका।", cta: "लाइफ़टाइम लें", extra: "कोई रिन्यूअल नहीं" },
-    features: ["सभी प्रीमियम डेक", "तीनों गेम मोड", "नए सीज़नल डेक", "17 भाषाएँ, कोई विज्ञापन नहीं"],
+    features: ["सभी प्रीमियम डेक", "तीनों गेम मोड", "नए सीज़नल डेक", "12 भाषाओं में डेक, कोई विज्ञापन नहीं"],
     ai: {
       title: "AI डेक पैक",
       body: "कोई भी विषय लिखें और AI डेक बना देगा। 1 क्रेडिट = 1 डेक, तीनों मोड में खेलें। एक बार की खरीद।",
@@ -520,7 +520,7 @@ const hi: HomePricingCopy = {
       cta: "AI से बनाएँ",
     },
     trust: ["Apple और Google से सुरक्षित भुगतान", "कोई विज्ञापन नहीं", "खरीदारी रिस्टोर करें"],
-    fine: "कीमतें USD में हैं। स्थानीय कीमतें देश के हिसाब से अलग होती हैं और App Store व Google Play में दिखती हैं। साप्ताहिक प्लान तब तक रिन्यू होता है जब तक आप स्टोर सेटिंग्स में कैंसल न करें। {xmas} और Tadado Mix डेक मुफ़्त रहेंगे।",
+    fine: "कीमतें USD में हैं। स्थानीय कीमतें देश के हिसाब से अलग होती हैं और App Store व Google Play में दिखती हैं। साप्ताहिक प्लान तब तक रिन्यू होता है जब तक आप स्टोर सेटिंग्स में कैंसल न करें। Tadado Mix डेक मुफ़्त रहेगा।",
   },
 };
 
@@ -530,7 +530,7 @@ const id: HomePricingCopy = {
     title: "Beli sekali. Main dalam bahasa apa pun, dengan siapa pun.",
     body: "Tadado bicara 17 bahasa. Ganti dengan sekali ketuk dan main bareng keluarga di luar negeri, teman dari berbagai negara, atau sepupu yang baru pindah. Natal ini, tidak ada yang ketinggalan.",
     points: [
-      { title: "17 bahasa, satu aplikasi", body: "Setiap dek dan mode sudah diterjemahkan. Ganti bahasa sekali ketuk." },
+      { title: "17 bahasa, satu aplikasi", body: "Aplikasi dalam 17 bahasa, dek siap main dalam 12 bahasa. Ganti bahasa sekali ketuk." },
       { title: "Beli sekali, milikmu di mana saja", body: "Paket Seumur Hidup terhubung ke akun Apple atau Google-mu. Pulihkan di semua perangkatmu." },
       { title: "Natal bersama semua orang", body: "Satu HP di meja. Anak-anak, kakek-nenek, teman baru: semua ikut main." },
     ],
@@ -545,7 +545,7 @@ const id: HomePricingCopy = {
     trialBadge: "3 hari gratis",
     weekly: { name: "Mingguan", period: "/ minggu", note: "setelah uji coba gratis 3 hari", cta: "Mulai 3 hari gratis", extra: "Batalkan kapan saja" },
     lifetime: { name: "Seumur Hidup", period: "sekali bayar", note: "Bayar sekali. Milikmu selamanya.", cta: "Ambil Seumur Hidup", extra: "Tanpa perpanjangan" },
-    features: ["Semua dek premium", "Ketiga mode permainan", "Dek musiman baru", "17 bahasa, tanpa iklan"],
+    features: ["Semua dek premium", "Ketiga mode permainan", "Dek musiman baru", "Dek dalam 12 bahasa, tanpa iklan"],
     ai: {
       title: "Paket dek AI",
       body: "Ketik topik apa saja dan AI membuat deknya. 1 kredit = 1 dek, bisa dimainkan di 3 mode. Sekali beli.",
@@ -555,7 +555,7 @@ const id: HomePricingCopy = {
       cta: "Buat dengan AI",
     },
     trust: ["Pembayaran aman lewat Apple dan Google", "Tanpa iklan", "Pulihkan pembelian"],
-    fine: "Harga dalam USD. Harga lokal berbeda di tiap negara dan tampil di App Store dan Google Play. Paket mingguan diperpanjang sampai kamu batalkan di pengaturan toko. Dek {xmas} dan Tadado Mix tetap gratis.",
+    fine: "Harga dalam USD. Harga lokal berbeda di tiap negara dan tampil di App Store dan Google Play. Paket mingguan diperpanjang sampai kamu batalkan di pengaturan toko. Dek Tadado Mix tetap gratis.",
   },
 };
 
@@ -565,7 +565,7 @@ const vi: HomePricingCopy = {
     title: "Mua một lần. Chơi bằng mọi ngôn ngữ, với bất kỳ ai.",
     body: "Tadado nói 17 ngôn ngữ. Đổi chỉ với một chạm và chơi cùng gia đình ở nước ngoài, bạn bè khắp nơi hay người anh họ vừa chuyển đi. Giáng sinh này, không ai bị bỏ lại.",
     points: [
-      { title: "17 ngôn ngữ, một ứng dụng", body: "Mọi bộ bài và chế độ đều đã dịch. Đổi ngôn ngữ chỉ với một chạm." },
+      { title: "17 ngôn ngữ, một ứng dụng", body: "Ứng dụng có 17 ngôn ngữ, bộ bài có sẵn có 12 ngôn ngữ. Đổi ngôn ngữ chỉ với một chạm." },
       { title: "Mua một lần, dùng ở mọi nơi", body: "Gói Trọn đời gắn với tài khoản Apple hoặc Google của bạn. Khôi phục trên mọi thiết bị." },
       { title: "Giáng sinh cùng mọi người", body: "Một điện thoại trên bàn. Trẻ nhỏ, ông bà, bạn mới: ai cũng chơi được." },
     ],
@@ -580,7 +580,7 @@ const vi: HomePricingCopy = {
     trialBadge: "3 ngày miễn phí",
     weekly: { name: "Theo tuần", period: "/ tuần", note: "sau 3 ngày dùng thử miễn phí", cta: "Bắt đầu 3 ngày miễn phí", extra: "Hủy bất cứ lúc nào" },
     lifetime: { name: "Trọn đời", period: "một lần", note: "Trả một lần. Của bạn mãi mãi.", cta: "Chọn gói Trọn đời", extra: "Không bao giờ gia hạn" },
-    features: ["Mọi bộ bài premium", "Cả 3 chế độ chơi", "Bộ bài theo mùa mới", "17 ngôn ngữ, không quảng cáo"],
+    features: ["Mọi bộ bài premium", "Cả 3 chế độ chơi", "Bộ bài theo mùa mới", "Bộ bài 12 ngôn ngữ, không quảng cáo"],
     ai: {
       title: "Gói bộ bài AI",
       body: "Nhập chủ đề bất kỳ và AI tạo bộ bài. 1 lượt = 1 bộ bài, chơi được ở cả 3 chế độ. Mua một lần.",
@@ -590,7 +590,7 @@ const vi: HomePricingCopy = {
       cta: "Tạo bằng AI",
     },
     trust: ["Thanh toán an toàn qua Apple và Google", "Không quảng cáo", "Khôi phục giao dịch"],
-    fine: "Giá tính bằng USD. Giá địa phương khác nhau theo quốc gia và hiển thị trên App Store và Google Play. Gói theo tuần tự gia hạn cho đến khi bạn hủy trong cài đặt cửa hàng. Bộ bài {xmas} và Tadado Mix vẫn miễn phí.",
+    fine: "Giá tính bằng USD. Giá địa phương khác nhau theo quốc gia và hiển thị trên App Store và Google Play. Gói theo tuần tự gia hạn cho đến khi bạn hủy trong cài đặt cửa hàng. Bộ bài Tadado Mix vẫn miễn phí.",
   },
 };
 
@@ -600,7 +600,7 @@ const pl: HomePricingCopy = {
     title: "Kup raz. Graj w dowolnym języku, z kim chcesz.",
     body: "Tadado mówi w 17 językach. Zmień język jednym dotknięciem i graj z rodziną za granicą, znajomymi z każdego kraju albo kuzynem, który właśnie się wyprowadził. W te święta nikt nie zostaje z boku.",
     points: [
-      { title: "17 języków, jedna aplikacja", body: "Każda talia i każdy tryb przetłumaczone. Zmień język jednym dotknięciem." },
+      { title: "17 języków, jedna aplikacja", body: "Aplikacja w 17 językach, gotowe talie w 12. Zmień język jednym dotknięciem." },
       { title: "Kup raz, twoje wszędzie", body: "Plan Dożywotni jest przypisany do konta Apple lub Google. Przywróć go na wszystkich urządzeniach." },
       { title: "Święta ze wszystkimi", body: "Jeden telefon na stole. Dzieci, dziadkowie, nowi znajomi: grają wszyscy." },
     ],
@@ -615,7 +615,7 @@ const pl: HomePricingCopy = {
     trialBadge: "3 dni za darmo",
     weekly: { name: "Tygodniowy", period: "/ tydzień", note: "po 3-dniowym darmowym okresie próbnym", cta: "Zacznij 3 dni za darmo", extra: "Anuluj w dowolnej chwili" },
     lifetime: { name: "Dożywotni", period: "jednorazowo", note: "Płacisz raz. Twoje na zawsze.", cta: "Wybierz Dożywotni", extra: "Żadnych odnowień" },
-    features: ["Wszystkie talie premium", "Wszystkie 3 tryby gry", "Nowe talie sezonowe", "17 języków, bez reklam"],
+    features: ["Wszystkie talie premium", "Wszystkie 3 tryby gry", "Nowe talie sezonowe", "Talie w 12 językach, bez reklam"],
     ai: {
       title: "Pakiety talii AI",
       body: "Wpisz dowolny temat, a AI zbuduje talię. 1 kredyt = 1 talia, grywalna we wszystkich 3 trybach. Zakup jednorazowy.",
@@ -625,7 +625,7 @@ const pl: HomePricingCopy = {
       cta: "Stwórz z AI",
     },
     trust: ["Bezpieczna płatność przez Apple i Google", "Bez reklam", "Przywracanie zakupów"],
-    fine: "Ceny w USD. Ceny lokalne różnią się w zależności od kraju i są widoczne w App Store i Google Play. Plan tygodniowy odnawia się, dopóki nie anulujesz go w ustawieniach sklepu. Talie {xmas} i Tadado Mix pozostają darmowe.",
+    fine: "Ceny w USD. Ceny lokalne różnią się w zależności od kraju i są widoczne w App Store i Google Play. Plan tygodniowy odnawia się, dopóki nie anulujesz go w ustawieniach sklepu. Talia Tadado Mix pozostaje darmowa.",
   },
 };
 

@@ -215,7 +215,7 @@ export function HomePricing({ locale, copy }: Props) {
           />
         </div>
 
-        <p className="home-price__fine">{fill(p.fine, { xmas: copy.xmas.deck })}</p>
+        <p className="home-price__fine">{p.fine}</p>
       </div>
     </section>
   );
