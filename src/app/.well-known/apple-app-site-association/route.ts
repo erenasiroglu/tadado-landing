@@ -1,22 +1,12 @@
 import { NextResponse } from "next/server";
 
-export function GET() {
-  const teamId = process.env.APPLE_TEAM_ID ?? "TEAM_ID";
-  const bundleId = "com.erenasiroglu.tadado";
+import { APP_LINK_PATHS, IOS_APP_ID } from "@/lib/app-links";
 
-  const body = {
+export function GET() {
+  return NextResponse.json({
     applinks: {
       apps: [],
-      details: [
-        {
-          appID: `${teamId}.${bundleId}`,
-          paths: ["/link", "/link/*", "/d/*", "/i/*"],
-        },
-      ],
+      details: [{ appID: IOS_APP_ID, paths: APP_LINK_PATHS }],
     },
-  };
-
-  return NextResponse.json(body, {
-    headers: { "Content-Type": "application/json" },
   });
 }

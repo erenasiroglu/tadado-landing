@@ -23,8 +23,6 @@ Open [http://localhost:3000](http://localhost:3000) — root redirects to your b
 
 Copy `.env.example` to `.env.local` and set:
 
-- `APPLE_TEAM_ID` — for Universal Links
-- `ANDROID_SHA256_FINGERPRINT` — for Android App Links
 - `NEXT_PUBLIC_GA_MEASUREMENT_ID` — Google Analytics 4 (default: `G-LYSWJHHH9L`)
 - `NEXT_PUBLIC_META_PIXEL_ID` — Meta (Facebook) Pixel ID
 - `NEXT_PUBLIC_TIKTOK_PIXEL_ID` — TikTok Pixel ID
