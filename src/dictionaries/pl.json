@@ -67,7 +67,7 @@
     "players": "300 000+ rozegranych gier",
     "modes": "3 tryby gry",
     "ai": "Wspierane przez AI",
-    "languages": "17 języków",
+    "languages": "21 języków",
     "offline": "Graj offline",
     "noAds": "Bez reklam"
   },
@@ -89,7 +89,7 @@
         "body": "Zacznij za darmo z Tadado Mix. Wypróbuj wszystkie talie premium przez 3 dni za darmo, potem $3.99 tygodniowo. Anuluj w dowolnym momencie."
       },
       {
-        "title": "17 języków wbudowanych",
+        "title": "21 języków wbudowanych",
         "body": "Graj w grupach wielojęzycznych. Interfejs i karty dostosowują się, żeby każdy mógł dołączyć."
       }
     ]
@@ -99,7 +99,7 @@
     "gamesPlayedLabel": "gier rozegranych na świecie",
     "modes": "3",
     "modesLabel": "tryby gry",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "języków w aplikacji",
     "developerNote": "Zaufane przez graczy na całym świecie · Tadado Game Development"
   },
@@ -811,7 +811,7 @@
       },
       {
         "q": "Jakie języki są obsługiwane?",
-        "a": "Interfejs aplikacji jest dostępny w 17 językach, w tym angielskim, tureckim, hiszpańskim, niemieckim, francuskim i innych."
+        "a": "Interfejs aplikacji jest dostępny w 21 językach, w tym angielskim, tureckim, hiszpańskim, niemieckim, francuskim i innych."
       }
     ]
   },
@@ -856,7 +856,7 @@
         "others": "partial"
       },
       {
-        "feature": "17 języków",
+        "feature": "21 języków",
         "tadado": "yes",
         "others": "partial"
       },
@@ -1109,7 +1109,7 @@
       }
     ],
     "samplesTitle": "Przykładowe karty z darmowej talii halloweenowej",
-    "samplesSubtitle": "Prawdziwe karty z talii. Opisz duże słowo i nigdy nie mów czterech pod nim. Polskich kart jeszcze nie ma, więc na razie grasz kartami po angielsku.",
+    "samplesSubtitle": "Prawdziwe karty z talii. Opisz duże słowo i nigdy nie mów czterech pod nim.",
     "hostTitle": "Jak zorganizować halloweenowy wieczór gier w 5 krokach",
     "hostSteps": [
       {
@@ -1176,7 +1176,7 @@
       },
       {
         "q": "W jakich językach jest talia halloweenowa?",
-        "a": "Halloweenowe słowa są dostępne w 13 językach kart, w tym po angielsku, i dobrane osobno dla każdego języka. Polskich kart jeszcze nie ma, więc grasz kartami angielskimi, a sama aplikacja działa w 17 językach, w tym po polsku."
+        "a": "Halloweenowe słowa są dobrane osobno dla każdego języka kart, także polskiego, a nie tylko przetłumaczone. Sama aplikacja działa w 21 językach."
       }
     ],
     "ctaTitle": "Twoja impreza halloweenowa zaczyna się za darmo",

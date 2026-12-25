@@ -62,7 +62,7 @@
     "players": "Oltre 300.000 partite giocate",
     "modes": "2 modalità di gioco",
     "ai": "Con IA",
-    "languages": "17 lingue",
+    "languages": "21 lingue",
     "offline": "Gioca offline",
     "noAds": "Senza pubblicità"
   },
@@ -84,7 +84,7 @@
         "body": "Inizia gratis con Tadado Mix. Prova tutti i mazzi premium gratis per 3 giorni, poi $3.99 a settimana. Disdici quando vuoi."
       },
       {
-        "title": "17 lingue integrate",
+        "title": "21 lingue integrate",
         "body": "Gioca con gruppi multilingue. L'interfaccia e le carte si adattano così tutti possono partecipare."
       }
     ]
@@ -94,7 +94,7 @@
     "gamesPlayedLabel": "partite giocate in tutto il mondo",
     "modes": "2",
     "modesLabel": "modalità di gioco",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "lingue nell'app",
     "developerNote": "Scelto da giocatori in tutto il mondo · Tadado Game Development"
   },
@@ -688,7 +688,7 @@
         "others": "partial"
       },
       {
-        "feature": "17 lingue",
+        "feature": "21 lingue",
         "tadado": "yes",
         "others": "partial"
       },

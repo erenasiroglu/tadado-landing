@@ -62,7 +62,7 @@
     "players": "300.000+ ván đã chơi",
     "modes": "2 chế độ chơi",
     "ai": "Hỗ trợ AI",
-    "languages": "17 ngôn ngữ",
+    "languages": "21 ngôn ngữ",
     "offline": "Chơi offline",
     "noAds": "Không quảng cáo"
   },
@@ -84,7 +84,7 @@
         "body": "Bắt đầu miễn phí với Tadado Mix. Dùng thử mọi bộ bài premium miễn phí 3 ngày, sau đó $3.99 mỗi tuần. Hủy bất cứ lúc nào."
       },
       {
-        "title": "17 ngôn ngữ tích hợp sẵn",
+        "title": "21 ngôn ngữ tích hợp sẵn",
         "body": "Chơi với nhóm đa ngôn ngữ. Giao diện ứng dụng và thẻ bài thích ứng để mọi người đều tham gia vui vẻ."
       }
     ]
@@ -94,7 +94,7 @@
     "gamesPlayedLabel": "ván đã chơi trên toàn thế giới",
     "modes": "2",
     "modesLabel": "chế độ chơi",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "ngôn ngữ trong ứng dụng",
     "developerNote": "Được người chơi trên toàn thế giới tin dùng · Tadado Game Development"
   },
@@ -688,7 +688,7 @@
         "others": "partial"
       },
       {
-        "feature": "17 ngôn ngữ",
+        "feature": "21 ngôn ngữ",
         "tadado": "yes",
         "others": "partial"
       },

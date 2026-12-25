@@ -62,7 +62,7 @@
     "players": "300,000+ 局游戏",
     "modes": "2 种游戏模式",
     "ai": "AI 驱动",
-    "languages": "17 种语言",
+    "languages": "21 种语言",
     "offline": "离线游玩",
     "noAds": "无广告"
   },
@@ -84,7 +84,7 @@
         "body": "用 Tadado Mix 免费开始。所有高级卡组免费试用 3 天，之后每周 $3.99。随时取消。"
       },
       {
-        "title": "内置 17 种语言",
+        "title": "内置 21 种语言",
         "body": "与多语言小组一起玩。应用界面和卡牌会自动适配，让每个人都能加入。"
       }
     ]
@@ -94,7 +94,7 @@
     "gamesPlayedLabel": "全球游戏局数",
     "modes": "2",
     "modesLabel": "游戏模式",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "应用内语言",
     "developerNote": "全球玩家信赖 · Tadado Game Development"
   },
@@ -688,7 +688,7 @@
         "others": "partial"
       },
       {
-        "feature": "17 种语言",
+        "feature": "21 种语言",
         "tadado": "yes",
         "others": "partial"
       },

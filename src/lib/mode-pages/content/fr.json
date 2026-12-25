@@ -120,7 +120,7 @@
       { "q": "Comment fonctionne la création de decks par IA ?", "a": "Tapez un ou plusieurs thèmes, choisissez la difficulté et touchez Créer. En 30 secondes environ, l'IA écrit un deck complet avec un mot principal et des mots interdits sur chaque carte." },
       { "q": "Dans quels modes jouer un deck IA ?", "a": "Tous. Chaque deck IA se joue en Mots interdits, Heads Up et Imposteur : changez de mode sans créer de nouveau deck." },
       { "q": "Combien coûtent les decks IA ?", "a": "La création IA utilise des crédits. Les packs : 5 crédits pour $1.99, 15 pour $4.99 ou 40 pour $9.99, chaque crédit crée un deck personnalisé. Consultez le store pour les prix locaux." },
-      { "q": "Puis-je créer des decks en français ?", "a": "Oui. Tadado fonctionne en 17 langues et les decks IA sont écrits dans la langue où vous jouez, avec des noms, des lieux et une culture pop locale." }
+      { "q": "Puis-je créer des decks en français ?", "a": "Oui. Tadado fonctionne en 21 langues et les decks IA sont écrits dans la langue où vous jouez, avec des noms, des lieux et une culture pop locale." }
     ]
   }
 }

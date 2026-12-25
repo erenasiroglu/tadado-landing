@@ -62,7 +62,7 @@
     "players": "300.000+ Spiele gespielt",
     "modes": "2 Spielmodi",
     "ai": "KI-gestützt",
-    "languages": "17 Sprachen",
+    "languages": "21 Sprachen",
     "offline": "Offline spielen",
     "noAds": "Keine Werbung"
   },
@@ -84,7 +84,7 @@
         "body": "Starte gratis mit Tadado Mix. Teste alle Premium-Decks 3 Tage gratis, danach $3.99 pro Woche. Jederzeit kündbar."
       },
       {
-        "title": "17 Sprachen integriert",
+        "title": "21 Sprachen integriert",
         "body": "Spiele mit gemischtsprachigen Gruppen. App-Oberfläche und Karten passen sich an, damit alle mitmachen können."
       }
     ]
@@ -94,7 +94,7 @@
     "gamesPlayedLabel": "Spiele weltweit gespielt",
     "modes": "2",
     "modesLabel": "Spielmodi",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "Sprachen in der App",
     "developerNote": "Vertraut von Spielern weltweit · Tadado Game Development"
   },
@@ -688,7 +688,7 @@
         "others": "partial"
       },
       {
-        "feature": "17 Sprachen",
+        "feature": "21 Sprachen",
         "tadado": "yes",
         "others": "partial"
       },

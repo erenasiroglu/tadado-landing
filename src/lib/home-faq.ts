@@ -107,7 +107,7 @@ const en: HomeFaqCopy = {
     },
     {
       q: "Which languages does Tadado support?",
-      a: "Tadado is available in 17 languages, including English, Spanish, Portuguese, French, German, Turkish and Japanese.",
+      a: "Tadado is available in 21 languages, including English, Spanish, Portuguese, French, German, Turkish and Japanese.",
       more: "Switch the language in the app and play with friends in your own. Mixed-language groups and language learners love it too.",
     },
   ],
@@ -172,7 +172,7 @@ const tr: HomeFaqCopy = {
     },
     {
       q: "Tadado hangi dilleri destekliyor?",
-      a: "Tadado; Türkçe, İngilizce, İspanyolca, Almanca, Fransızca ve Japonca dahil 17 dilde kullanılabilir.",
+      a: "Tadado; Türkçe, İngilizce, İspanyolca, Almanca, Fransızca ve Japonca dahil 21 dilde kullanılabilir.",
       more: "Uygulamada dili değiştir, arkadaşlarınla kendi dilinde oyna. Farklı dillerden arkadaş grupları ve dil öğrenenler de bayılıyor.",
     },
   ],
@@ -237,7 +237,7 @@ const es: HomeFaqCopy = {
     },
     {
       q: "¿En qué idiomas está Tadado?",
-      a: "Tadado está disponible en 17 idiomas, entre ellos español, inglés, portugués, francés, alemán y turco.",
+      a: "Tadado está disponible en 21 idiomas, entre ellos español, inglés, portugués, francés, alemán y turco.",
       more: "Cambia el idioma en la app y juega con tus amigos en el tuyo. También triunfa en grupos internacionales y entre quienes aprenden idiomas.",
     },
   ],
@@ -302,7 +302,7 @@ const ptBR: HomeFaqCopy = {
     },
     {
       q: "Em quais idiomas o Tadado está disponível?",
-      a: "O Tadado está disponível em 17 idiomas, incluindo português, inglês, espanhol, francês, alemão e turco.",
+      a: "O Tadado está disponível em 21 idiomas, incluindo português, inglês, espanhol, francês, alemão e turco.",
       more: "Troque o idioma no app e jogue com os amigos no seu idioma. Também faz sucesso em grupos internacionais e com quem está aprendendo outra língua.",
     },
   ],
@@ -367,7 +367,7 @@ const fr: HomeFaqCopy = {
     },
     {
       q: "En quelles langues Tadado est-il disponible ?",
-      a: "Tadado est disponible en 17 langues, dont le français, l'anglais, l'espagnol, l'allemand, l'italien et le portugais.",
+      a: "Tadado est disponible en 21 langues, dont le français, l'anglais, l'espagnol, l'allemand, l'italien et le portugais.",
       more: "Change la langue dans l'appli et joue avec tes amis dans la tienne. Parfait aussi pour les groupes internationaux et ceux qui apprennent une langue.",
     },
   ],
@@ -432,7 +432,7 @@ const de: HomeFaqCopy = {
     },
     {
       q: "In welchen Sprachen gibt es Tadado?",
-      a: "Tadado gibt es in 17 Sprachen, darunter Deutsch, Englisch, Spanisch, Französisch, Italienisch und Türkisch.",
+      a: "Tadado gibt es in 21 Sprachen, darunter Deutsch, Englisch, Spanisch, Französisch, Italienisch und Türkisch.",
       more: "Stell die Sprache in der App um und spiel mit Freunden in deiner Sprache. Auch beliebt bei internationalen Gruppen und beim Sprachenlernen.",
     },
   ],
@@ -497,7 +497,7 @@ const it: HomeFaqCopy = {
     },
     {
       q: "In quali lingue è disponibile Tadado?",
-      a: "Tadado è disponibile in 17 lingue, tra cui italiano, inglese, spagnolo, francese, tedesco e portoghese.",
+      a: "Tadado è disponibile in 21 lingue, tra cui italiano, inglese, spagnolo, francese, tedesco e portoghese.",
       more: "Cambia lingua nell'app e gioca con gli amici nella tua. Piace molto anche ai gruppi internazionali e a chi studia una lingua.",
     },
   ],
@@ -562,7 +562,7 @@ const ru: HomeFaqCopy = {
     },
     {
       q: "На каких языках доступен Tadado?",
-      a: "Tadado доступен на 17 языках, включая русский, английский, немецкий, испанский, французский и турецкий.",
+      a: "Tadado доступен на 21 языке, включая русский, английский, немецкий, испанский, французский и турецкий.",
       more: "Переключи язык в приложении и играй с друзьями на своём. Отлично подходит и для интернациональных компаний, и для тех, кто учит язык.",
     },
   ],
@@ -627,7 +627,7 @@ const el: HomeFaqCopy = {
     },
     {
       q: "Σε ποιες γλώσσες είναι διαθέσιμο το Tadado;",
-      a: "Το Tadado είναι διαθέσιμο σε 17 γλώσσες, ανάμεσά τους ελληνικά, αγγλικά, γερμανικά, ισπανικά, γαλλικά και ιταλικά.",
+      a: "Το Tadado είναι διαθέσιμο σε 21 γλώσσες, ανάμεσά τους ελληνικά, αγγλικά, γερμανικά, ισπανικά, γαλλικά και ιταλικά.",
       more: "Άλλαξε γλώσσα στην εφαρμογή και παίξε με φίλους στη δική σου. Αρέσει πολύ και σε διεθνείς παρέες και σε όσους μαθαίνουν γλώσσες.",
     },
   ],
@@ -692,7 +692,7 @@ const ar: HomeFaqCopy = {
     },
     {
       q: "ما اللغات التي يدعمها Tadado؟",
-      a: "يتوفر Tadado بـ17 لغة، منها العربية والإنجليزية والفرنسية والإسبانية والتركية والألمانية.",
+      a: "يتوفر Tadado بـ21 لغة، منها العربية والإنجليزية والفرنسية والإسبانية والتركية والألمانية.",
       more: "غيّر اللغة داخل التطبيق والعب مع أصدقائك بلغتك. ويحبه أيضًا الأصدقاء من جنسيات مختلفة ومن يتعلمون لغة جديدة.",
     },
   ],
@@ -756,7 +756,7 @@ const zh: HomeFaqCopy = {
     },
     {
       q: "Tadado 支持哪些语言？",
-      a: "Tadado 支持 17 种语言，包括中文、英语、日语、韩语、西班牙语和法语。",
+      a: "Tadado 支持 21 种语言，包括中文、英语、日语、韩语、西班牙语和法语。",
       more: "在应用中切换语言，就能和朋友用母语开玩。也很适合多国朋友聚会和学外语的人。",
     },
   ],
@@ -820,7 +820,7 @@ const ja: HomeFaqCopy = {
     },
     {
       q: "Tadadoは何語に対応している？",
-      a: "Tadadoは日本語、英語、韓国語、中国語、スペイン語、フランス語を含む17言語に対応しています。",
+      a: "Tadadoは日本語、英語、韓国語、中国語、スペイン語、フランス語を含む21言語に対応しています。",
       more: "アプリで言語を切り替えれば、友達と自分の言葉で遊べます。多国籍のグループや語学学習にも人気です。",
     },
   ],
@@ -884,7 +884,7 @@ const ko: HomeFaqCopy = {
     },
     {
       q: "Tadado는 어떤 언어를 지원하나요?",
-      a: "Tadado는 한국어, 영어, 일본어, 중국어, 스페인어, 프랑스어를 포함해 17개 언어를 지원해요.",
+      a: "Tadado는 한국어, 영어, 일본어, 중국어, 스페인어, 프랑스어를 포함해 21개 언어를 지원해요.",
       more: "앱에서 언어를 바꾸면 친구들과 내 언어로 플레이할 수 있어요. 다국적 모임이나 외국어 공부에도 인기예요.",
     },
   ],
@@ -949,7 +949,7 @@ const hi: HomeFaqCopy = {
     },
     {
       q: "Tadado किन भाषाओं में उपलब्ध है?",
-      a: "Tadado हिंदी, अंग्रेज़ी, स्पेनिश, फ़्रेंच, जर्मन और जापानी समेत 17 भाषाओं में उपलब्ध है।",
+      a: "Tadado हिंदी, अंग्रेज़ी, स्पेनिश, फ़्रेंच, जर्मन और जापानी समेत 21 भाषाओं में उपलब्ध है।",
       more: "ऐप में भाषा बदलें और दोस्तों के साथ अपनी भाषा में खेलें। अलग-अलग देशों के दोस्तों और भाषा सीखने वालों को भी यह खूब पसंद है।",
     },
   ],
@@ -1014,7 +1014,7 @@ const id: HomeFaqCopy = {
     },
     {
       q: "Tadado tersedia dalam bahasa apa saja?",
-      a: "Tadado tersedia dalam 17 bahasa, termasuk Indonesia, Inggris, Spanyol, Prancis, Jerman dan Jepang.",
+      a: "Tadado tersedia dalam 21 bahasa, termasuk Indonesia, Inggris, Spanyol, Prancis, Jerman dan Jepang.",
       more: "Ganti bahasa di aplikasi dan main bareng teman dalam bahasamu sendiri. Juga disukai grup lintas negara dan yang sedang belajar bahasa.",
     },
   ],
@@ -1079,7 +1079,7 @@ const vi: HomeFaqCopy = {
     },
     {
       q: "Tadado hỗ trợ những ngôn ngữ nào?",
-      a: "Tadado có 17 ngôn ngữ, gồm tiếng Việt, tiếng Anh, tiếng Tây Ban Nha, tiếng Pháp, tiếng Đức và tiếng Nhật.",
+      a: "Tadado có 21 ngôn ngữ, gồm tiếng Việt, tiếng Anh, tiếng Tây Ban Nha, tiếng Pháp, tiếng Đức và tiếng Nhật.",
       more: "Đổi ngôn ngữ trong ứng dụng và chơi cùng bạn bè bằng tiếng của bạn. Nhóm bạn quốc tế và người học ngoại ngữ cũng rất thích.",
     },
   ],
@@ -1144,7 +1144,7 @@ const pl: HomeFaqCopy = {
     },
     {
       q: "W jakich językach dostępne jest Tadado?",
-      a: "Tadado jest dostępne w 17 językach, w tym po polsku, angielsku, niemiecku, hiszpańsku, francusku i włosku.",
+      a: "Tadado jest dostępne w 21 językach, w tym po polsku, angielsku, niemiecku, hiszpańsku, francusku i włosku.",
       more: "Zmień język w aplikacji i graj ze znajomymi w swoim. Sprawdza się też w międzynarodowych paczkach i przy nauce języków.",
     },
   ],

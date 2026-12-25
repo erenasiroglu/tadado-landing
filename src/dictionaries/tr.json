@@ -67,7 +67,7 @@
     "players": "300.000+ oyun oynandı",
     "modes": "3 oyun modu",
     "ai": "Yapay zeka destekli",
-    "languages": "17 dil",
+    "languages": "21 dil",
     "offline": "Çevrimdışı oyna",
     "noAds": "Reklam yok"
   },
@@ -89,7 +89,7 @@
         "body": "Tadado Mix ile ücretsiz başla. Tüm premium desteleri 3 gün ücretsiz dene, sonra haftalık $3.99. İstediğin zaman iptal et."
       },
       {
-        "title": "17 dil dahili",
+        "title": "21 dil dahili",
         "body": "Karışık dil gruplarıyla oyna. Uygulama arayüzü ve kartlar herkesin katılması için uyum sağlar."
       }
     ]
@@ -99,7 +99,7 @@
     "gamesPlayedLabel": "dünya genelinde oynanan oyun",
     "modes": "3",
     "modesLabel": "oyun modu",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "uygulama dili",
     "developerNote": "Dünya genelinde oyuncuların güvendiği · Tadado Game Development"
   },
@@ -700,7 +700,7 @@
       }
     ],
     "languagesTitle": "Desteklenen diller",
-    "languagesCaption": "Uygulama 17 dilde, hazır desteler 12 dilde. Dili değiştirmek için üstteki dil menüsünü kullan.",
+    "languagesCaption": "Uygulama da hazır desteler de 21 dilde. Dili değiştirmek için üstteki dil menüsünü kullan.",
     "trendingLabel": "Bu akşam trend",
     "editorialLabel": "Tadado'dan son haberler",
     "editorialItems": [
@@ -927,7 +927,7 @@
       },
       {
         "q": "Hangi diller destekleniyor?",
-        "a": "Uygulama arayüzü İngilizce, Türkçe, İspanyolca, Almanca, Fransızca ve daha fazlası dahil 17 dilde mevcuttur."
+        "a": "Uygulama arayüzü İngilizce, Türkçe, İspanyolca, Almanca, Fransızca ve daha fazlası dahil 21 dilde mevcuttur."
       }
     ]
   },
@@ -977,7 +977,7 @@
         "others": "partial"
       },
       {
-        "feature": "17 dil",
+        "feature": "21 dil",
         "tadado": "yes",
         "others": "partial"
       },
@@ -1218,7 +1218,7 @@
       },
       {
         "q": "Cadılar Bayramı destesi hangi dilleri destekliyor?",
-        "a": "Cadılar Bayramı kelimeleri her kart dili için ayrı hazırlandı, sadece çevrilmedi. Uygulamanın kendisi 17 dilde."
+        "a": "Cadılar Bayramı kelimeleri her kart dili için ayrı hazırlandı, sadece çevrilmedi. Uygulamanın kendisi 21 dilde."
       }
     ],
     "ctaTitle": "Cadılar Bayramı partin ücretsiz başlıyor",

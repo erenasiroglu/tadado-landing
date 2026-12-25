@@ -62,7 +62,7 @@
     "players": "300,000+ プレイ回数",
     "modes": "2つのゲームモード",
     "ai": "AI搭載",
-    "languages": "17言語",
+    "languages": "21言語",
     "offline": "オフラインでプレイ",
     "noAds": "広告なし"
   },
@@ -84,7 +84,7 @@
         "body": "Tadado Mixで無料スタート。すべてのプレミアムデッキを3日間無料で試せて、その後は週$3.99。いつでも解約できます。"
       },
       {
-        "title": "17言語内蔵",
+        "title": "21言語内蔵",
         "body": "多言語混在のグループでもプレイ可能。アプリUIとカードが適応し、誰でも参加できる。"
       }
     ]
@@ -94,7 +94,7 @@
     "gamesPlayedLabel": "世界中のプレイ回数",
     "modes": "2",
     "modesLabel": "ゲームモード",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "アプリ内言語",
     "developerNote": "世界中のプレイヤーに信頼 · Tadado Game Development"
   },
@@ -688,7 +688,7 @@
         "others": "partial"
       },
       {
-        "feature": "17言語",
+        "feature": "21言語",
         "tadado": "yes",
         "others": "partial"
       },

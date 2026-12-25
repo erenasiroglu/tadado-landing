@@ -62,7 +62,7 @@
     "players": "300.000+ oyun oynandı",
     "modes": "2 oyun modu",
     "ai": "Yapay zeka destekli",
-    "languages": "17 dil",
+    "languages": "21 dil",
     "offline": "Çevrimdışı oyna",
     "noAds": "Reklam yok"
   },
@@ -84,7 +84,7 @@
         "body": "Tadado Mix ile ücretsiz başla. Tüm premium desteleri 3 gün ücretsiz dene, sonra haftalık $3.99. İstediğin zaman iptal et."
       },
       {
-        "title": "17 dil dahili",
+        "title": "21 dil dahili",
         "body": "Karışık dil gruplarıyla oyna. Uygulama arayüzü ve kartlar herkesin katılması için uyum sağlar."
       }
     ]
@@ -94,7 +94,7 @@
     "gamesPlayedLabel": "dünya genelinde oynanan oyun",
     "modes": "2",
     "modesLabel": "oyun modu",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "uygulama dili",
     "developerNote": "Dünya genelinde oyuncuların güvendiği · Tadado Game Development"
   },
@@ -688,7 +688,7 @@
         "others": "partial"
       },
       {
-        "feature": "17 dil",
+        "feature": "21 dil",
         "tadado": "yes",
         "others": "partial"
       },

@@ -67,7 +67,7 @@
     "players": "Plus de 300 000 parties jouées",
     "modes": "3 modes de jeu",
     "ai": "Propulsé par l'IA",
-    "languages": "17 langues",
+    "languages": "21 langues",
     "offline": "Jouer hors ligne",
     "noAds": "Sans pub"
   },
@@ -89,7 +89,7 @@
         "body": "Commencez gratuitement avec Tadado Mix. Essayez tous les decks premium 3 jours gratuitement, puis $3.99 par semaine. Résiliable à tout moment."
       },
       {
-        "title": "17 langues intégrées",
+        "title": "21 langues intégrées",
         "body": "Joue avec des groupes multilingues. L'interface et les cartes s'adaptent pour que tout le monde puisse participer."
       }
     ]
@@ -99,7 +99,7 @@
     "gamesPlayedLabel": "parties jouées dans le monde",
     "modes": "3",
     "modesLabel": "modes de jeu",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "langues dans l'app",
     "developerNote": "Plébiscité par des joueurs du monde entier · Tadado Game Development"
   },
@@ -811,7 +811,7 @@
       },
       {
         "q": "Quelles langues sont prises en charge ?",
-        "a": "L'interface de l'app est disponible en 17 langues, dont l'anglais, le turc, l'espagnol, l'allemand, le français et plus encore."
+        "a": "L'interface de l'app est disponible en 21 langues, dont l'anglais, le turc, l'espagnol, l'allemand, le français et plus encore."
       }
     ]
   },
@@ -861,7 +861,7 @@
         "others": "partial"
       },
       {
-        "feature": "17 langues",
+        "feature": "21 langues",
         "tadado": "yes",
         "others": "partial"
       },
@@ -1181,7 +1181,7 @@
       },
       {
         "q": "Dans quelles langues est le deck Halloween ?",
-        "a": "Les mots d'Halloween sont adaptés à chaque langue de cartes, pas seulement traduits, et l'appli est disponible en 17 langues."
+        "a": "Les mots d'Halloween sont adaptés à chaque langue de cartes, pas seulement traduits, et l'appli est disponible en 21 langues."
       }
     ],
     "ctaTitle": "Votre soirée d'Halloween commence gratuitement",

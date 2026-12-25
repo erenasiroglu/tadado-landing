@@ -67,7 +67,7 @@
     "players": "Más de 300.000 partidas jugadas",
     "modes": "3 modos de juego",
     "ai": "Con IA",
-    "languages": "17 idiomas",
+    "languages": "21 idiomas",
     "offline": "Juega sin conexión",
     "noAds": "Sin anuncios"
   },
@@ -89,7 +89,7 @@
         "body": "Empieza gratis con Tadado Mix. Prueba todos los mazos premium gratis 3 días y luego $3.99 por semana. Cancela cuando quieras."
       },
       {
-        "title": "17 idiomas incluidos",
+        "title": "21 idiomas incluidos",
         "body": "Juega con grupos multilingües. La interfaz y las cartas se adaptan para que todos puedan unirse."
       }
     ]
@@ -99,7 +99,7 @@
     "gamesPlayedLabel": "partidas jugadas en todo el mundo",
     "modes": "3",
     "modesLabel": "modos de juego",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "idiomas en la app",
     "developerNote": "Con la confianza de jugadores de todo el mundo · Tadado Game Development"
   },
@@ -811,7 +811,7 @@
       },
       {
         "q": "¿Qué idiomas están disponibles?",
-        "a": "La interfaz de la app está disponible en 17 idiomas, incluidos inglés, turco, español, alemán, francés y más."
+        "a": "La interfaz de la app está disponible en 21 idiomas, incluidos inglés, turco, español, alemán, francés y más."
       }
     ]
   },
@@ -856,7 +856,7 @@
         "others": "partial"
       },
       {
-        "feature": "17 idiomas",
+        "feature": "21 idiomas",
         "tadado": "yes",
         "others": "partial"
       },
@@ -1176,7 +1176,7 @@
       },
       {
         "q": "¿En qué idiomas está el mazo de Halloween?",
-        "a": "Las palabras de Halloween están adaptadas a cada idioma de cartas, no solo traducidas, y la app está disponible en 17 idiomas."
+        "a": "Las palabras de Halloween están adaptadas a cada idioma de cartas, no solo traducidas, y la app está disponible en 21 idiomas."
       }
     ],
     "ctaTitle": "Tu fiesta de Halloween empieza gratis",

@@ -50,7 +50,7 @@ export function buildLlmsTxt(): string {
   const lines: string[] = [
     `# ${BRAND.name}`,
     "",
-    `> ${BRAND.name} is a free-to-start mobile party word game app that combines Taboo (Forbidden Words), Heads Up charades, the Imposter hidden-word game, and AI deck creation in one place. Available in 17 languages on iOS and Android. No ads. ${BRAND.stats.gamesPlayed.toLocaleString("en-US")}+ games played.`,
+    `> ${BRAND.name} is a free-to-start mobile party word game app that combines Taboo (Forbidden Words), Heads Up charades, the Imposter hidden-word game, and AI deck creation in one place. Available in 21 languages on iOS and Android. No ads. ${BRAND.stats.gamesPlayed.toLocaleString("en-US")}+ games played.`,
     "",
     `Developed by ${BRAND.developer}. ${pricingSummaryText()}`,
     "",

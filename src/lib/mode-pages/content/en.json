@@ -3,7 +3,7 @@
     "name": "Forbidden Words",
     "tagline": "The Taboo-style team game: describe the word without saying the forbidden ones.",
     "metaTitle": "Taboo-Style Word Game App for Parties | Forbidden Words by Tadado",
-    "metaDescription": "Play a Taboo-style word game on one phone. Describe the word, dodge the forbidden clues, beat the timer. Free deck, no ads, 17 languages. Download Tadado.",
+    "metaDescription": "Play a Taboo-style word game on one phone. Describe the word, dodge the forbidden clues, beat the timer. Free deck, no ads, 21 languages. Download Tadado.",
     "h1": "Forbidden Words: the Taboo-style party game on your phone",
     "hook": "Describe the word on the card without saying any of the forbidden words underneath. Your team guesses against the clock, harder words score more, and one phone runs the whole game.",
     "facts": [
@@ -263,7 +263,7 @@
       },
       {
         "q": "Can I make decks in my language?",
-        "a": "Yes. Tadado runs in 17 languages, and AI decks are written in the language you play in, including local names, places and pop culture."
+        "a": "Yes. Tadado runs in 21 languages, and AI decks are written in the language you play in, including local names, places and pop culture."
       }
     ]
   }

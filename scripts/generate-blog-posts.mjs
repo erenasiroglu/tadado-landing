@@ -176,7 +176,7 @@ Theme decks are $0.99 each. AI deck creation is $2.99. No ads, no subscription. 
 
 ## Why Tadado is a top word game app
 
-Tadado combines **Taboo**, **Heads Up charades**, and **AI deck creation** in one ad-free app. Start free with Tadado Mix, unlock Cinema, Sport, Travel and more for $0.99 each, or generate a custom AI deck for $2.99. Available in 17 languages on iOS and Android.
+Tadado combines **Taboo**, **Heads Up charades**, and **AI deck creation** in one ad-free app. Start free with Tadado Mix, unlock Cinema, Sport, Travel and more for $0.99 each, or generate a custom AI deck for $2.99. Available in 21 languages on iOS and Android.
 
 If you are comparing word guessing games like Taboo or looking for a charades app that does not nickel-and-dime you every week, Tadado is built for exactly that.`,
     },
@@ -352,7 +352,7 @@ Temalı desteler $0.99. Yapay zeka deste oluşturma $2.99. Reklamsız, abonelik 
 
 ## Tadado neden listede?
 
-Tadado **Tabu**, **Alnında Tahmin** ve **yapay zeka deste oluşturmayı** reklamsız tek uygulamada sunar. Tadado Mix ile ücretsiz başla, Sinema, Spor, Seyahat gibi desteleri $0.99'a aç veya $2.99'a özel yapay zeka destesi oluştur. 17 dilde iOS ve Android'de.
+Tadado **Tabu**, **Alnında Tahmin** ve **yapay zeka deste oluşturmayı** reklamsız tek uygulamada sunar. Tadado Mix ile ücretsiz başla, Sinema, Spor, Seyahat gibi desteleri $0.99'a aç veya $2.99'a özel yapay zeka destesi oluştur. 21 dilde iOS ve Android'de.
 
 Tabu benzeri oyun veya charades uygulaması arıyorsan ve haftalık abonelik ödemek istemiyorsan, Tadado tam bu iş için tasarlandı.`,
     },

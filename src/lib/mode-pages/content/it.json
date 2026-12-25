@@ -120,7 +120,7 @@
       { "q": "Come funziona la creazione di mazzi con IA?", "a": "Scrivi uno o più temi, scegli la difficoltà e tocca Crea. In circa 30 secondi l'IA scrive un mazzo completo con parola principale e parole vietate su ogni carta." },
       { "q": "In quali modalità posso giocare un mazzo IA?", "a": "In tutte. Ogni mazzo IA funziona in Parole vietate, Heads Up e Impostore, così cambi modalità senza creare un altro mazzo." },
       { "q": "Quanto costano i mazzi IA?", "a": "La creazione IA usa crediti. I pacchetti sono 5 crediti a $1.99, 15 a $4.99 o 40 a $9.99, e ogni credito crea un mazzo personalizzato. Controlla lo store per i prezzi locali." },
-      { "q": "Posso creare mazzi in italiano?", "a": "Sì. Tadado funziona in 17 lingue e i mazzi IA vengono scritti nella lingua in cui giochi, con nomi, luoghi e cultura pop locali." }
+      { "q": "Posso creare mazzi in italiano?", "a": "Sì. Tadado funziona in 21 lingue e i mazzi IA vengono scritti nella lingua in cui giochi, con nomi, luoghi e cultura pop locali." }
     ]
   }
 }

@@ -62,7 +62,7 @@
     "players": "300,000+ 플레이",
     "modes": "2가지 게임 모드",
     "ai": "AI 탑재",
-    "languages": "17개 언어",
+    "languages": "21개 언어",
     "offline": "오프라인 플레이",
     "noAds": "광고 없음"
   },
@@ -84,7 +84,7 @@
         "body": "Tadado Mix로 무료로 시작하세요. 모든 프리미엄 덱을 3일간 무료로 체험한 뒤 주 $3.99. 언제든 해지 가능."
       },
       {
-        "title": "17개 언어 내장",
+        "title": "21개 언어 내장",
         "body": "다국어 그룹과 함께 플레이. 앱 UI와 카드가 적응해 모두가 참여할 수 있어요."
       }
     ]
@@ -94,7 +94,7 @@
     "gamesPlayedLabel": "전 세계 플레이",
     "modes": "2",
     "modesLabel": "게임 모드",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "앱 내 언어",
     "developerNote": "전 세계 플레이어의 신뢰 · Tadado Game Development"
   },
@@ -688,7 +688,7 @@
         "others": "partial"
       },
       {
-        "feature": "17개 언어",
+        "feature": "21개 언어",
         "tadado": "yes",
         "others": "partial"
       },

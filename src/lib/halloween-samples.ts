@@ -6,10 +6,9 @@ export interface HalloweenSampleCard {
 }
 
 /**
- * Real cards from the app's free HALLOWEEN deck (Supabase `cards`, Oct 2026), one set per card language.
- * Locales without their own card language show the English cards, as the app does.
+ * Real cards from the app's free HALLOWEEN deck (Supabase `cards`), one set per site language.
  */
-const SAMPLES: Partial<Record<Locale, readonly HalloweenSampleCard[]>> = {
+const SAMPLES: Record<Locale, readonly HalloweenSampleCard[]> = {
   en: [
     { word: "Werewolf", forbidden: ["Full moon", "Howl", "Fur", "Transform"] },
     { word: "Vampire", forbidden: ["Blood", "Fangs", "Dracula", "Bite"] },
@@ -106,8 +105,48 @@ const SAMPLES: Partial<Record<Locale, readonly HalloweenSampleCard[]>> = {
     { word: "Κολοκύθα", forbidden: ["Πορτοκαλί", "Σκαλίζω", "Φθινόπωρο", "Κολοκυθόπιτα"] },
     { word: "Μούμια", forbidden: ["Αίγυπτος", "Επίδεσμοι", "Πυραμίδα", "Φαραώ"] },
   ],
+  ko: [
+    { word: "늑대 인간", forbidden: ["보름달", "털", "은 총알", "변신"] },
+    { word: "뱀파이어", forbidden: ["피", "햇빛", "트와일라잇", "송곳니"] },
+    { word: "마녀", forbidden: ["빗자루", "모자", "김다미", "독사과"] },
+    { word: "귀신", forbidden: ["하얀 소복", "밤", "무섭다", "긴 머리"] },
+    { word: "호박", forbidden: ["잭오랜턴", "주황색", "신데렐라", "죽"] },
+    { word: "미라", forbidden: ["붕대", "이집트", "피라미드", "관"] },
+  ],
+  hi: [
+    { word: "वैम्पायर", forbidden: ["ख़ून पीना", "लंबे दाँत", "लहसुन", "धूप से जलना"] },
+    { word: "ड्रैकुला", forbidden: ["काउंट", "ख़ून", "ताबूत", "ट्रांसिल्वेनिया"] },
+    { word: "चुड़ैल", forbidden: ["उल्टे पैर", "लंबे बाल", "पीपल", "सफ़ेद साड़ी"] },
+    { word: "भूत", forbidden: ["डर", "रात", "सफ़ेद", "हनुमान चालीसा"] },
+    { word: "कद्दू", forbidden: ["नारंगी", "हैलोवीन", "सब्ज़ी", "मोटा"] },
+    { word: "ममी", forbidden: ["पट्टियाँ", "मिस्र", "पिरामिड", "मम्मी जैसा नाम"] },
+  ],
+  id: [
+    { word: "Manusia serigala", forbidden: ["Bulan purnama", "Bulu", "Ganteng-Ganteng", "Melolong"] },
+    { word: "Vampir", forbidden: ["Darah", "Taring", "Bawang putih", "Peti"] },
+    { word: "Penyihir", forbidden: ["Sapu terbang", "Topi", "Ramuan", "Hidung"] },
+    { word: "Kuntilanak", forbidden: ["Baju putih", "Ketawa", "Rambut panjang", "Pohon"] },
+    { word: "Labu", forbidden: ["Oranye", "Halloween", "Ukir", "Kolak"] },
+    { word: "Mumi", forbidden: ["Perban", "Mesir", "Piramida", "Bungkus"] },
+  ],
+  vi: [
+    { word: "Người sói", forbidden: ["Trăng tròn", "Lông", "Biến hình", "Hú"] },
+    { word: "Ma cà rồng", forbidden: ["Máu", "Răng nanh", "Tỏi", "Quan tài"] },
+    { word: "Phù thủy", forbidden: ["Chổi", "Mũ nhọn", "Vạc", "Mũi khoằm"] },
+    { word: "Ma", forbidden: ["Trắng", "Đêm", "Sợ", "Hù"] },
+    { word: "Bí ngô", forbidden: ["Cam", "Khắc", "Nến", "Halloween"] },
+    { word: "Xác ướp", forbidden: ["Băng", "Ai Cập", "Kim tự tháp", "Quan tài"] },
+  ],
+  pl: [
+    { word: "Wilkołak", forbidden: ["Pełnia", "Wyć", "Sierść", "Przemiana"] },
+    { word: "Wampir", forbidden: ["Krew", "Kły", "Drakula", "Trumna"] },
+    { word: "Czarownica", forbidden: ["Miotła", "Kapelusz", "Kocioł", "Zaklęcie"] },
+    { word: "Duch", forbidden: ["Prześcieradło", "Straszyć", "Przezroczysty", "Zamek"] },
+    { word: "Dynia", forbidden: ["Pomarańczowa", "Wycinać", "Świeczka", "Październik"] },
+    { word: "Mumia", forbidden: ["Bandaże", "Egipt", "Piramida", "Faraon"] },
+  ],
 };
 
 export function getHalloweenSamples(locale: Locale): readonly HalloweenSampleCard[] {
-  return SAMPLES[locale] ?? SAMPLES.en ?? [];
+  return SAMPLES[locale];
 }

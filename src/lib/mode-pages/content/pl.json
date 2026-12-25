@@ -120,7 +120,7 @@
       { "q": "Jak działa tworzenie talii z AI?", "a": "Wpisz jeden lub kilka tematów, wybierz poziom trudności i stuknij Utwórz. W około 30 sekund AI napisze pełną talię z hasłem i zakazanymi słowami na każdej karcie." },
       { "q": "W jakich trybach zagram talią AI?", "a": "We wszystkich. Każda talia AI działa w Zakazanych słowach, Heads Up i Oszuście, więc zmieniasz tryb bez tworzenia nowej talii." },
       { "q": "Ile kosztują talie AI?", "a": "Tworzenie AI korzysta z kredytów. Pakiety: 5 kredytów za $1.99, 15 za $4.99 lub 40 za $9.99, a każdy kredyt tworzy jedną własną talię. Ceny lokalne sprawdzisz w sklepie." },
-      { "q": "Czy mogę tworzyć talie po polsku?", "a": "Tak. Tadado działa w 17 językach, a talie AI powstają w języku, w którym grasz, z lokalnymi nazwami, miejscami i popkulturą." }
+      { "q": "Czy mogę tworzyć talie po polsku?", "a": "Tak. Tadado działa w 21 językach, a talie AI powstają w języku, w którym grasz, z lokalnymi nazwami, miejscami i popkulturą." }
     ]
   }
 }

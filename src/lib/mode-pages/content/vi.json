@@ -120,7 +120,7 @@
       { "q": "Tạo bộ thẻ bằng AI hoạt động thế nào?", "a": "Nhập một hoặc vài chủ đề, chọn độ khó và chạm Tạo. Trong khoảng 30 giây, AI viết trọn bộ thẻ với từ chính và từ cấm trên mỗi thẻ." },
       { "q": "Bộ thẻ AI chơi được ở chế độ nào?", "a": "Tất cả. Mỗi bộ thẻ AI chơi được ở Từ cấm, Heads Up và Kẻ mạo danh, nên bạn đổi chế độ mà không cần tạo bộ mới." },
       { "q": "Bộ thẻ AI giá bao nhiêu?", "a": "Tạo bằng AI dùng tín dụng. Các gói gồm 5 tín dụng giá $1.99, 15 giá $4.99 hoặc 40 giá $9.99, mỗi tín dụng tạo một bộ bài riêng. Xem cửa hàng để biết giá địa phương." },
-      { "q": "Tôi có thể tạo bộ thẻ bằng tiếng Việt không?", "a": "Có. Tadado hỗ trợ 17 ngôn ngữ và bộ thẻ AI được viết bằng ngôn ngữ bạn chơi, với tên người, địa danh và văn hóa đại chúng địa phương." }
+      { "q": "Tôi có thể tạo bộ thẻ bằng tiếng Việt không?", "a": "Có. Tadado hỗ trợ 21 ngôn ngữ và bộ thẻ AI được viết bằng ngôn ngữ bạn chơi, với tên người, địa danh và văn hóa đại chúng địa phương." }
     ]
   }
 }

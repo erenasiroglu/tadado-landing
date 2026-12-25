@@ -24,7 +24,7 @@ WHY PLAYERS CHOOSE TADADO
 • Free Tadado Mix deck to start instantly
 • AI deck builder for custom topics
 • Themed decks: Cinema, Sport, Travel, Heroes & more
-• 17 languages
+• 21 languages
 • No ads, no subscription
 
 Perfect for game night, parties, road trips, and family gatherings. Download Tadado and start playing in seconds.`,
@@ -50,7 +50,7 @@ NEDEN TADADO?
 • Ücretsiz Tadado Mix ile hemen başla
 • Yapay zeka ile özel deste oluştur
 • Sinema, Spor, Seyahat ve daha fazla temalı deste
-• 17 dil
+• 21 dil
 • Reklamsız, abonelik yok
 
 Doğum günü, arkadaş buluşması ve aile geceleri için ideal. Hemen indir, saniyeler içinde oynamaya başla.`,
@@ -75,7 +75,7 @@ POR QUÉ TADADO
 • Tres modos en una app: Tabú, Heads Up e Impostor
 • Mazo Tadado Mix gratis
 • Mazos temáticos y creador IA
-• 17 idiomas
+• 21 idiomas
 • Sin anuncios ni suscripción`,
   },
   de: {
@@ -98,7 +98,7 @@ WARUM TADADO
 • Drei Modi in einer App: Tabu, Heads Up und Hochstapler
 • Gratis Tadado Mix Deck
 • Themen-Decks und KI-Ersteller
-• 17 Sprachen
+• 21 Sprachen
 • Keine Werbung, kein Abo`,
   },
   fr: {
@@ -121,7 +121,7 @@ POURQUOI TADADO
 • Trois modes dans une appli : Tabou, Heads Up et Imposteur
 • Deck Tadado Mix gratuit
 • Decks thématiques et créateur IA
-• 17 langues
+• 21 langues
 • Sans pub ni abonnement`,
   },
   "pt-BR": {
@@ -144,7 +144,7 @@ POR QUE TADADO
 • Três modos em um app: Tabu, Heads Up e Impostor
 • Baralho Tadado Mix grátis
 • Baralhos temáticos e criador IA
-• 17 idiomas
+• 21 idiomas
 • Sem anúncios nem assinatura`,
   },
   ja: {
@@ -167,7 +167,7 @@ Tadadoの特長
 • 2モードを1アプリで
 • 無料Tadado Mixデッキ
 • テーマデッキとAI作成
-• 17言語
+• 21言語
 • 広告なし・サブスクなし`,
   },
 } as const;

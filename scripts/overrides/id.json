@@ -62,7 +62,7 @@
     "players": "300.000+ permainan dimainkan",
     "modes": "2 mode permainan",
     "ai": "Didukung AI",
-    "languages": "17 bahasa",
+    "languages": "21 bahasa",
     "offline": "Main offline",
     "noAds": "Tanpa iklan"
   },
@@ -84,7 +84,7 @@
         "body": "Mulai gratis dengan Tadado Mix. Coba semua deste premium gratis 3 hari, lalu $3.99 per minggu. Batalkan kapan saja."
       },
       {
-        "title": "17 bahasa bawaan",
+        "title": "21 bahasa bawaan",
         "body": "Main dengan grup berbahasa campuran. UI aplikasi dan kartu menyesuaikan agar semua orang bisa ikut bersenang-senang."
       }
     ]
@@ -94,7 +94,7 @@
     "gamesPlayedLabel": "permainan dimainkan di seluruh dunia",
     "modes": "2",
     "modesLabel": "mode permainan",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "bahasa dalam aplikasi",
     "developerNote": "Dipercaya pemain di seluruh dunia · Tadado Game Development"
   },
@@ -688,7 +688,7 @@
         "others": "partial"
       },
       {
-        "feature": "17 bahasa",
+        "feature": "21 bahasa",
         "tadado": "yes",
         "others": "partial"
       },

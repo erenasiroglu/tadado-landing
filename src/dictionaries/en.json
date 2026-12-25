@@ -67,7 +67,7 @@
     "players": "300,000+ games played",
     "modes": "3 game modes",
     "ai": "AI-powered",
-    "languages": "17 languages",
+    "languages": "21 languages",
     "offline": "Play offline",
     "noAds": "No ads"
   },
@@ -89,7 +89,7 @@
         "body": "Start free with Tadado Mix. Try every premium deck free for 3 days, then $3.99 per week. Cancel anytime."
       },
       {
-        "title": "17 languages built in",
+        "title": "21 languages built in",
         "body": "Play with mixed-language groups. The app UI and cards adapt so everyone can join the fun."
       }
     ]
@@ -99,7 +99,7 @@
     "gamesPlayedLabel": "games played worldwide",
     "modes": "3",
     "modesLabel": "game modes",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "languages in app",
     "developerNote": "Trusted by players worldwide · Tadado Game Development"
   },
@@ -700,7 +700,7 @@
       }
     ],
     "languagesTitle": "Supported languages",
-    "languagesCaption": "The app is in 17 languages and ready-made decks are in 12. Use the language menu in the header to switch.",
+    "languagesCaption": "The app and all ready-made decks are in 21 languages. Use the language menu in the header to switch.",
     "trendingLabel": "Trending tonight",
     "editorialLabel": "Latest from Tadado",
     "editorialItems": [
@@ -927,7 +927,7 @@
       },
       {
         "q": "What languages are supported?",
-        "a": "The app UI is available in 17 languages including English, Turkish, Spanish, German, French, and more."
+        "a": "The app UI is available in 21 languages including English, Turkish, Spanish, German, French, and more."
       }
     ]
   },
@@ -977,7 +977,7 @@
         "others": "partial"
       },
       {
-        "feature": "17 languages",
+        "feature": "21 languages",
         "tadado": "yes",
         "others": "partial"
       },
@@ -1218,7 +1218,7 @@
       },
       {
         "q": "Which languages does the Halloween deck support?",
-        "a": "The Halloween words are localized for each card language, not just translated, and the app itself is available in 17 languages."
+        "a": "The Halloween words are localized for each card language, not just translated, and the app itself is available in 21 languages."
       }
     ],
     "ctaTitle": "Your Halloween party starts free",

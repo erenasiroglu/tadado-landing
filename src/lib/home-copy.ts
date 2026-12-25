@@ -111,7 +111,7 @@ const en: HomeCopy = {
   pitch: {
     title: "Tired of board games?",
     body: "Buy Tadado once and the fun is yours: anywhere, in any language, any time, with 3 game modes on one phone. No box, no lost cards, no setup.",
-    perks: ["Lifetime: buy once, keep forever", "Yours on every device", "Play in 12 languages", "3 game modes, one phone"],
+    perks: ["Lifetime: buy once, keep forever", "Yours on every device", "Play in 21 languages", "3 game modes, one phone"],
   },
   modesTitle: "Three ways to play",
   modesMore: "How to play",
@@ -172,7 +172,7 @@ const tr: HomeCopy = {
   pitch: {
     title: "Kutu oyunlarından sıkıldın mı?",
     body: "Tadado'yu bir kez al, eğlence hep seninle: istediğin yerde, istediğin dilde, istediğin an. Tek telefonda 3 farklı oyun modu. Kutu yok, kaybolan kart yok, kurulum yok.",
-    perks: ["Ömür boyu: bir kez al, hep senin", "Tüm cihazlarında senin", "12 dilde oyna", "Tek telefonda 3 oyun modu"],
+    perks: ["Ömür boyu: bir kez al, hep senin", "Tüm cihazlarında senin", "21 dilde oyna", "Tek telefonda 3 oyun modu"],
   },
   modesTitle: "Üç farklı oyun",
   modesMore: "Nasıl oynanır",
@@ -233,7 +233,7 @@ const es: HomeCopy = {
   pitch: {
     title: "¿Cansado de los juegos de mesa?",
     body: "Compra Tadado una vez y la diversión es tuya: en cualquier lugar, en cualquier idioma, cuando quieras. 3 modos de juego en un solo móvil. Sin caja, sin cartas perdidas, sin preparación.",
-    perks: ["Vitalicio: paga una vez, para siempre", "Tuyo en todos tus dispositivos", "Juega en 12 idiomas", "3 modos en un solo móvil"],
+    perks: ["Vitalicio: paga una vez, para siempre", "Tuyo en todos tus dispositivos", "Juega en 21 idiomas", "3 modos en un solo móvil"],
   },
   modesTitle: "Tres formas de jugar",
   modesMore: "Cómo se juega",
@@ -294,7 +294,7 @@ const ptBR: HomeCopy = {
   pitch: {
     title: "Cansou dos jogos de tabuleiro?",
     body: "Compre o Tadado uma vez e a diversão é sua: em qualquer lugar, em qualquer idioma, a qualquer hora. 3 modos de jogo em um só celular. Sem caixa, sem cartas perdidas, sem preparação.",
-    perks: ["Vitalício: pague uma vez, para sempre", "Seu em todos os aparelhos", "Jogue em 12 idiomas", "3 modos em um só celular"],
+    perks: ["Vitalício: pague uma vez, para sempre", "Seu em todos os aparelhos", "Jogue em 21 idiomas", "3 modos em um só celular"],
   },
   modesTitle: "Três jeitos de jogar",
   modesMore: "Como jogar",
@@ -355,7 +355,7 @@ const fr: HomeCopy = {
   pitch: {
     title: "Marre des jeux de société ?",
     body: "Achète Tadado une fois et le fun est à toi : partout, dans toutes les langues, à tout moment. 3 modes de jeu sur un seul téléphone. Pas de boîte, pas de cartes perdues, pas de mise en place.",
-    perks: ["À vie : payé une fois, pour toujours", "À toi sur tous tes appareils", "Joue en 12 langues", "3 modes sur un seul téléphone"],
+    perks: ["À vie : payé une fois, pour toujours", "À toi sur tous tes appareils", "Joue en 21 langues", "3 modes sur un seul téléphone"],
   },
   modesTitle: "Trois façons de jouer",
   modesMore: "Comment jouer",
@@ -416,7 +416,7 @@ const de: HomeCopy = {
   pitch: {
     title: "Keine Lust mehr auf Brettspiele?",
     body: "Kauf Tadado einmal und der Spaß gehört dir: überall, in jeder Sprache, jederzeit. 3 Spielmodi auf einem Handy. Keine Schachtel, keine verlorenen Karten, kein Aufbau.",
-    perks: ["Lifetime: einmal kaufen, für immer", "Auf all deinen Geräten", "In 12 Sprachen spielen", "3 Spielmodi, ein Handy"],
+    perks: ["Lifetime: einmal kaufen, für immer", "Auf all deinen Geräten", "In 21 Sprachen spielen", "3 Spielmodi, ein Handy"],
   },
   modesTitle: "Drei Arten zu spielen",
   modesMore: "So wird gespielt",
@@ -477,7 +477,7 @@ const it: HomeCopy = {
   pitch: {
     title: "Stanco dei giochi da tavolo?",
     body: "Compra Tadado una volta e il divertimento è tuo: ovunque, in ogni lingua, quando vuoi. 3 modalità di gioco su un solo telefono. Niente scatola, niente carte perse, niente preparazione.",
-    perks: ["A vita: paghi una volta, per sempre", "Tuo su tutti i dispositivi", "Gioca in 12 lingue", "3 modalità, un telefono"],
+    perks: ["A vita: paghi una volta, per sempre", "Tuo su tutti i dispositivi", "Gioca in 21 lingue", "3 modalità, un telefono"],
   },
   modesTitle: "Tre modi di giocare",
   modesMore: "Come si gioca",
@@ -538,7 +538,7 @@ const ru: HomeCopy = {
   pitch: {
     title: "Надоели настольные игры?",
     body: "Купи Tadado один раз, и веселье всегда с тобой: где угодно, на любом языке, в любой момент. 3 игровых режима на одном телефоне. Ни коробки, ни потерянных карточек, ни подготовки.",
-    perks: ["Навсегда: купи один раз", "На всех твоих устройствах", "Играй на 12 языках", "3 режима на одном телефоне"],
+    perks: ["Навсегда: купи один раз", "На всех твоих устройствах", "Играй на 21 языке", "3 режима на одном телефоне"],
   },
   modesTitle: "Три способа играть",
   modesMore: "Как играть",
@@ -599,7 +599,7 @@ const el: HomeCopy = {
   pitch: {
     title: "Βαρέθηκες τα επιτραπέζια;",
     body: "Αγόρασε το Tadado μία φορά και η διασκέδαση είναι δική σου: παντού, σε κάθε γλώσσα, όποτε θες. 3 τρόποι παιχνιδιού σε ένα κινητό. Χωρίς κουτί, χωρίς χαμένες κάρτες, χωρίς στήσιμο.",
-    perks: ["Εφ' όρου ζωής: μία αγορά, για πάντα", "Δικό σου σε όλες τις συσκευές", "Παίξε σε 12 γλώσσες", "3 τρόποι σε ένα κινητό"],
+    perks: ["Εφ' όρου ζωής: μία αγορά, για πάντα", "Δικό σου σε όλες τις συσκευές", "Παίξε σε 21 γλώσσες", "3 τρόποι σε ένα κινητό"],
   },
   modesTitle: "Τρεις τρόποι να παίξεις",
   modesMore: "Πώς παίζεται",
@@ -660,7 +660,7 @@ const ar: HomeCopy = {
   pitch: {
     title: "مللت من ألعاب الطاولة؟",
     body: "اشترِ Tadado مرة واحدة والمتعة لك: في أي مكان وبأي لغة وفي أي وقت. ثلاثة أنماط لعب على هاتف واحد. بلا علبة ولا بطاقات ضائعة ولا تجهيز.",
-    perks: ["مدى الحياة: ادفع مرة واحدة للأبد", "لك على كل أجهزتك", "العب بـ12 لغة", "3 أنماط على هاتف واحد"],
+    perks: ["مدى الحياة: ادفع مرة واحدة للأبد", "لك على كل أجهزتك", "العب بـ21 لغة", "3 أنماط على هاتف واحد"],
   },
   modesTitle: "ثلاث طرق للعب",
   modesMore: "طريقة اللعب",
@@ -720,7 +720,7 @@ const zh: HomeCopy = {
   pitch: {
     title: "玩腻了桌游？",
     body: "Tadado 一次购买，乐趣随身：随时随地，任何语言。一部手机，3 种玩法。没有盒子，不丢卡牌，无需准备。",
-    perks: ["终身版：一次购买，永久拥有", "所有设备通用", "支持 12 种语言", "一部手机 3 种玩法"],
+    perks: ["终身版：一次购买，永久拥有", "所有设备通用", "支持 21 种语言", "一部手机 3 种玩法"],
   },
   modesTitle: "三种玩法",
   modesMore: "玩法说明",
@@ -780,7 +780,7 @@ const ja: HomeCopy = {
   pitch: {
     title: "ボードゲームに飽きた？",
     body: "Tadadoは一度買えばずっと楽しめる。どこでも、どの言語でも、いつでも。スマホ1台で3つのゲームモード。箱もカードの紛失も準備もいらない。",
-    perks: ["買い切り：一度買えばずっと", "すべての端末で使える", "12言語でプレイ", "スマホ1台で3モード"],
+    perks: ["買い切り：一度買えばずっと", "すべての端末で使える", "21言語でプレイ", "スマホ1台で3モード"],
   },
   modesTitle: "3つの遊び方",
   modesMore: "遊び方",
@@ -840,7 +840,7 @@ const ko: HomeCopy = {
   pitch: {
     title: "보드게임이 지겨워졌나요?",
     body: "Tadado는 한 번 구매로 끝. 어디서든, 어떤 언어로든, 언제든 즐기세요. 폰 하나로 3가지 게임 모드. 상자도, 잃어버릴 카드도, 준비도 필요 없어요.",
-    perks: ["평생 이용권: 한 번 구매로 영원히", "모든 기기에서 사용", "12개 언어로 플레이", "폰 하나로 3가지 모드"],
+    perks: ["평생 이용권: 한 번 구매로 영원히", "모든 기기에서 사용", "21개 언어로 플레이", "폰 하나로 3가지 모드"],
   },
   modesTitle: "세 가지 플레이 방식",
   modesMore: "플레이 방법",
@@ -900,7 +900,7 @@ const hi: HomeCopy = {
   pitch: {
     title: "बोर्ड गेम्स से ऊब गए?",
     body: "Tadado एक बार खरीदें और मज़ा हमेशा आपका: कहीं भी, किसी भी भाषा में, कभी भी। एक फ़ोन पर 3 गेम मोड। न डिब्बा, न खोए कार्ड, न कोई तैयारी।",
-    perks: ["लाइफ़टाइम: एक बार खरीदें, हमेशा के लिए", "आपके हर डिवाइस पर", "12 भाषाओं में खेलें", "एक फ़ोन, 3 गेम मोड"],
+    perks: ["लाइफ़टाइम: एक बार खरीदें, हमेशा के लिए", "आपके हर डिवाइस पर", "21 भाषाओं में खेलें", "एक फ़ोन, 3 गेम मोड"],
   },
   modesTitle: "खेलने के तीन तरीके",
   modesMore: "कैसे खेलें",
@@ -960,7 +960,7 @@ const id: HomeCopy = {
   pitch: {
     title: "Bosan dengan board game?",
     body: "Beli Tadado sekali dan keseruannya milikmu: di mana saja, dalam bahasa apa saja, kapan saja. 3 mode permainan di satu HP. Tanpa kotak, tanpa kartu hilang, tanpa persiapan.",
-    perks: ["Seumur Hidup: beli sekali, selamanya", "Milikmu di semua perangkat", "Main dalam 12 bahasa", "3 mode di satu HP"],
+    perks: ["Seumur Hidup: beli sekali, selamanya", "Milikmu di semua perangkat", "Main dalam 21 bahasa", "3 mode di satu HP"],
   },
   modesTitle: "Tiga cara bermain",
   modesMore: "Cara bermain",
@@ -1020,7 +1020,7 @@ const vi: HomeCopy = {
   pitch: {
     title: "Chán board game rồi?",
     body: "Mua Tadado một lần, niềm vui là của bạn: ở bất cứ đâu, bằng mọi ngôn ngữ, bất cứ lúc nào. 3 chế độ chơi trên một điện thoại. Không hộp, không mất thẻ, không cần chuẩn bị.",
-    perks: ["Trọn đời: mua một lần, dùng mãi", "Dùng trên mọi thiết bị", "Chơi bằng 12 ngôn ngữ", "3 chế độ trên một điện thoại"],
+    perks: ["Trọn đời: mua một lần, dùng mãi", "Dùng trên mọi thiết bị", "Chơi bằng 21 ngôn ngữ", "3 chế độ trên một điện thoại"],
   },
   modesTitle: "Ba cách chơi",
   modesMore: "Cách chơi",
@@ -1080,7 +1080,7 @@ const pl: HomeCopy = {
   pitch: {
     title: "Masz dość gier planszowych?",
     body: "Kup Tadado raz, a zabawa jest twoja: wszędzie, w każdym języku, o każdej porze. 3 tryby gry na jednym telefonie. Bez pudełka, bez zgubionych kart, bez przygotowań.",
-    perks: ["Dożywotni: płacisz raz, na zawsze", "Twoje na każdym urządzeniu", "Graj w 12 językach", "3 tryby na jednym telefonie"],
+    perks: ["Dożywotni: płacisz raz, na zawsze", "Twoje na każdym urządzeniu", "Graj w 21 językach", "3 tryby na jednym telefonie"],
   },
   modesTitle: "Trzy sposoby gry",
   modesMore: "Jak grać",

@@ -120,7 +120,7 @@
       { "q": "¿Cómo funciona la creación de mazos con IA?", "a": "Escribe uno o varios temas, elige la dificultad y pulsa Crear. En unos 30 segundos la IA escribe un mazo completo con palabra principal y palabras prohibidas en cada tarjeta." },
       { "q": "¿En qué modos puedo jugar un mazo con IA?", "a": "En todos. Cada mazo con IA funciona en Palabras prohibidas, Heads Up e Impostor, así que puedes cambiar de modo sin crear otro mazo." },
       { "q": "¿Cuánto cuestan los mazos con IA?", "a": "La creación con IA usa créditos. Los packs son 5 créditos por $1.99, 15 por $4.99 o 40 por $9.99, y cada crédito crea un mazo propio. Consulta la tienda para ver precios locales." },
-      { "q": "¿Puedo crear mazos en español?", "a": "Sí. Tadado funciona en 17 idiomas y los mazos con IA se escriben en el idioma en que juegas, con nombres, lugares y cultura pop locales." }
+      { "q": "¿Puedo crear mazos en español?", "a": "Sí. Tadado funciona en 21 idiomas y los mazos con IA se escriben en el idioma en que juegas, con nombres, lugares y cultura pop locales." }
     ]
   }
 }

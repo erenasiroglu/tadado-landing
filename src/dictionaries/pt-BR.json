@@ -67,7 +67,7 @@
     "players": "300.000+ partidas jogadas",
     "modes": "3 modos de jogo",
     "ai": "Com IA",
-    "languages": "17 idiomas",
+    "languages": "21 idiomas",
     "offline": "Jogue offline",
     "noAds": "Sem anúncios"
   },
@@ -89,7 +89,7 @@
         "body": "Comece grátis com o Tadado Mix. Teste todos os baralhos premium grátis por 3 dias e depois pague $3.99 por semana. Cancele quando quiser."
       },
       {
-        "title": "17 idiomas integrados",
+        "title": "21 idiomas integrados",
         "body": "Jogue com grupos multilíngues. A interface e as cartas se adaptam para todo mundo participar."
       }
     ]
@@ -99,7 +99,7 @@
     "gamesPlayedLabel": "partidas jogadas no mundo",
     "modes": "3",
     "modesLabel": "modos de jogo",
-    "languages": "17",
+    "languages": "21",
     "languagesLabel": "idiomas no app",
     "developerNote": "Confiado por jogadores no mundo todo · Tadado Game Development"
   },
@@ -811,7 +811,7 @@
       },
       {
         "q": "Quais idiomas são suportados?",
-        "a": "A interface do app está disponível em 17 idiomas, incluindo inglês, turco, espanhol, alemão, francês e mais."
+        "a": "A interface do app está disponível em 21 idiomas, incluindo inglês, turco, espanhol, alemão, francês e mais."
       }
     ]
   },
@@ -856,7 +856,7 @@
         "others": "partial"
       },
       {
-        "feature": "17 idiomas",
+        "feature": "21 idiomas",
         "tadado": "yes",
         "others": "partial"
       },
@@ -1176,7 +1176,7 @@
       },
       {
         "q": "Em quais idiomas está o baralho de Halloween?",
-        "a": "As palavras de Halloween foram adaptadas para cada idioma de cartas, não só traduzidas, e o app está disponível em 17 idiomas."
+        "a": "As palavras de Halloween foram adaptadas para cada idioma de cartas, não só traduzidas, e o app está disponível em 21 idiomas."
       }
     ],
     "ctaTitle": "Sua festa de Halloween começa grátis",
