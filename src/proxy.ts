@@ -87,10 +87,9 @@ export function proxy(request: NextRequest) {
   }
 
   // App deep links (/d/<code>, /i/<code>) stay on the same URL (rewrite) so Android App Links
-  // and Play Console checks see 200 instead of a locale redirect.
-  const deckShare = pathname.match(/^\/d\/([^/]+)$/);
-  const inviteShare = pathname.match(/^\/i\/([^/]+)$/);
-  if (deckShare || inviteShare) {
+  // and Play Console checks see 200 instead of a locale redirect. Imposter rooms (/r/<code>) are
+  // opened by scanning a QR code and stay in the browser.
+  if (/^\/[dir]\/[^/]+$/.test(pathname)) {
     const locale = getLocale(request);
     const rewriteUrl = request.nextUrl.clone();
     rewriteUrl.pathname = `/${locale}${pathname}`;

@@ -1,9 +1,6 @@
 import { cache } from "react";
 
-/** Public Supabase project the app uses. The publishable key is safe to ship to browsers. */
-const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "https://ztgofrwncdclgbvurclf.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY =
-  process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? "sb_publishable_wsa8FpiD_thxc6Y52GmsVQ_Bnyu4x6p";
+import { callSupabase } from "@/lib/supabase-rpc";
 
 export interface SharedDeckSample {
   word: string;
@@ -35,19 +32,10 @@ export function normalizeReferralSource(raw: string | string[] | undefined | nul
 /** Deduped per request, so metadata and the page share one RPC call (it counts opens). */
 export const getSharedDeckPreview = cache(async (code: string): Promise<SharedDeckPreview | null> => {
   try {
-    const response = await fetch(`${SUPABASE_URL}/rest/v1/rpc/get_shared_deck_preview`, {
-      method: "POST",
-      headers: {
-        apikey: SUPABASE_PUBLISHABLE_KEY,
-        Authorization: `Bearer ${SUPABASE_PUBLISHABLE_KEY}`,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({ p_code: code }),
-      cache: "no-store",
+    const deck = await callSupabase<SharedDeckPreview | null>("get_shared_deck_preview", {
+      p_code: code,
     });
-    if (!response.ok) return null;
-    const data = (await response.json()) as SharedDeckPreview | null;
-    return data?.name ? data : null;
+    return deck?.name ? deck : null;
   } catch {
     return null;
   }

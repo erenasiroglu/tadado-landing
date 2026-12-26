@@ -2091,6 +2091,12 @@ body.season-night:has(main.landing-home) {
   }
 }
 
+/* Imposter room (/r/<code>): the app's night stage, up to the edges of the phone. */
+html:has(.imposter-room),
+body:has(.imposter-room) {
+  background: #1f1033;
+}
+
 /* Product Hunt launch badge, floating in the bottom corner (above the mobile sticky bar). */
 .ph-float {
   position: fixed;
