@@ -1,6 +1,6 @@
 /** Public Supabase project the app uses. The publishable key is safe to ship to browsers. */
-const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "https://ztgofrwncdclgbvurclf.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY =
+export const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "https://ztgofrwncdclgbvurclf.supabase.co";
+export const SUPABASE_PUBLISHABLE_KEY =
   process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? "sb_publishable_wsa8FpiD_thxc6Y52GmsVQ_Bnyu4x6p";
 
 /** Runs a public database function; throws with its message when it refuses. */

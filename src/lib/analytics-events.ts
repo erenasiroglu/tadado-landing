@@ -70,6 +70,7 @@ export type DownloadSource =
   | "deck_catalog"
   | "trending_deck"
   | "imposter_room"
+  | "auction_room"
   | "ai_demo"
   | "share_link"
   | "halloween_event"

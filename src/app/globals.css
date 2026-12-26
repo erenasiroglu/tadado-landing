@@ -2092,8 +2092,8 @@ body.season-night:has(main.landing-home) {
 }
 
 /* Imposter room (/r/<code>): the app's night stage, up to the edges of the phone. */
-html:has(.imposter-room),
-body:has(.imposter-room) {
+html:has(.game-room),
+body:has(.game-room) {
   background: #1f1033;
 }
 

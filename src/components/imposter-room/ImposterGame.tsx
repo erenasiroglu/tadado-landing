@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-import { RoleCard } from "@/components/imposter-room/RoleCard";
+import type { RoomGameProps } from "@/components/game-room/GameRoom";
 import {
   Kicker,
   NameTiles,
@@ -11,26 +11,18 @@ import {
   RoomButton,
   RoomInput,
   RoomScreen,
-} from "@/components/imposter-room/RoomParts";
-import { useRoom, useWakeLock } from "@/components/imposter-room/use-room";
+} from "@/components/game-room/RoomParts";
+import { useWakeLock } from "@/components/game-room/use-wake-lock";
+import { RoleCard } from "@/components/imposter-room/RoleCard";
+import { useImposterRoom } from "@/components/imposter-room/use-imposter-room";
 import { guessWord, markCardSeen, voteFor } from "@/lib/imposter-room";
-import type { Translate } from "@/lib/imposter-room/translate";
 import { cn } from "@/lib/utils";
 
 const GUESS_MAX_LENGTH = 40;
 
-interface RoomGameProps {
-  token: string;
-  language: string;
-  t: Translate;
-  onGone: () => void;
-  /** Under the result: where to get the app. */
-  storeLinks: React.ReactNode;
-}
-
 /** One player's phone, from the lobby to the result. The host leads the game in the app. */
-export function RoomGame({ token, language, t, onGone, storeLinks }: RoomGameProps) {
-  const { room, secondsLeft, isOffline, act } = useRoom(token, onGone);
+export function ImposterGame({ token, language, t, onGone, storeLinks }: RoomGameProps) {
+  const { room, secondsLeft, isOffline, act } = useImposterRoom(token, onGone);
   const [guess, setGuess] = useState("");
   useWakeLock();
 

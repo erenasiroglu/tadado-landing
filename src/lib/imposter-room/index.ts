@@ -38,17 +38,9 @@ export interface ImposterRoom {
 }
 
 /**
- * The room's language, or null when it is closed. The functions live in the app's repository:
+ * Returns the secret token this phone plays with. The functions live in the app's repository:
  * `supabase/migrations/20261226044425_imposter_rooms.sql`.
  */
-export async function getImposterRoomLanguage(code: string): Promise<string | null> {
-  const room = await callSupabase<{ language: string } | null>("get_imposter_room", {
-    p_code: code,
-  });
-  return room?.language ?? null;
-}
-
-/** Returns the secret token this phone plays with. */
 export function joinImposterRoom(code: string, name: string): Promise<string> {
   return callSupabase("join_imposter_room", { p_code: code, p_name: name });
 }

@@ -8,7 +8,7 @@ const POLL_WHILE_TALKING_MS = 3000;
 const CLOCK_TICK_MS = 250;
 
 /** Keeps this phone in step with the room by asking for changes; sleeps while the page is hidden. */
-export function useRoom(token: string, onGone: () => void) {
+export function useImposterRoom(token: string, onGone: () => void) {
   const [room, setRoom] = useState<ImposterRoom | null>(null);
   const [endsAt, setEndsAt] = useState<number | null>(null);
   const [isOffline, setIsOffline] = useState(false);
@@ -75,21 +75,4 @@ function useSecondsLeft(endsAt: number | null): number {
     };
   }, [endsAt]);
   return secondsLeft;
-}
-
-/** The screen stays on while the page is open: a phone that locks itself misses its turn. */
-export function useWakeLock() {
-  useEffect(() => {
-    let lock: WakeLockSentinel | undefined;
-    const request = async () => {
-      if (document.visibilityState !== "visible") return;
-      lock = await navigator.wakeLock?.request("screen").catch(() => undefined);
-    };
-    void request();
-    document.addEventListener("visibilitychange", request);
-    return () => {
-      document.removeEventListener("visibilitychange", request);
-      void lock?.release();
-    };
-  }, []);
 }

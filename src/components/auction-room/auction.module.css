@@ -1,0 +1,359 @@
+/* The auction on a friend's phone: same table, colours and times as in the app. */
+
+.table {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Snow would fall over the cards. */
+body:has(.table) :global(.site-snowfall) {
+  display: none;
+}
+
+/* ---- The card under the hammer ---- */
+
+.stage {
+  container-type: size;
+  display: grid;
+  place-items: center;
+  /* The price hangs over the lower edge of the card. */
+  padding-bottom: 22px;
+}
+
+.lot {
+  container-type: inline-size;
+  position: relative;
+  width: min(84cqw, calc((100cqh - 12px) * 1.36));
+  aspect-ratio: 1.36;
+  perspective: 900px;
+  animation: deal 480ms cubic-bezier(0.22, 0.72, 0.28, 1) both;
+}
+
+.flight,
+.lean,
+.face {
+  position: absolute;
+  inset: 0;
+}
+
+.flight[data-leaving="true"] {
+  opacity: 0;
+  transform: translate(var(--x), var(--y)) scale(0.24);
+  transition:
+    transform 360ms cubic-bezier(0.55, 0.06, 0.68, 0.19),
+    opacity 110ms 250ms linear;
+}
+
+/* Towards whoever leads; `--lean` is -1, 0 or 1. */
+.lean {
+  transform: translateX(calc(var(--lean) * 5.5cqw)) rotate(calc(var(--lean) * 3deg));
+  transition: transform 420ms cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+
+.face {
+  display: grid;
+  place-items: center;
+  border: max(2px, 1.1cqw) solid #f4ece0;
+  border-radius: 9cqw;
+  overflow: hidden;
+  box-shadow: 0 18px 34px rgb(8 3 18 / 0.45);
+}
+
+.front {
+  background: linear-gradient(150deg, #4d2e93, #3a2174 48%, #27144f);
+  padding: 0 7cqw 9cqw;
+  animation: turn-in 200ms 260ms ease-out both;
+}
+
+.back {
+  background: #3a2174 center / cover url("/images/auction/card-back.webp");
+  animation: turn-away 200ms 60ms ease-in both;
+}
+
+.name {
+  color: #f4ece0;
+  font-size: calc(var(--size) * 1cqw);
+  font-weight: 900;
+  line-height: 1.14;
+  letter-spacing: -0.01em;
+  text-align: center;
+  text-wrap: balance;
+  transition: opacity 160ms;
+}
+/* Under the stamp. */
+.name[data-faded="true"] {
+  opacity: 0.25;
+  transition-delay: var(--wait);
+}
+
+/* A mystery opens once it is sold. */
+.mystery[data-open="true"] {
+  animation: turn-away 210ms ease-in both;
+}
+.revealed {
+  animation: turn-in 210ms 210ms ease-out both;
+}
+
+.stamp {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  padding: 0.35em 0.75em;
+  border-radius: 0.8em;
+  background: #f4ece0;
+  color: #1b1030;
+  font-size: 10.5cqw;
+  font-weight: 900;
+  line-height: 1.2;
+  white-space: nowrap;
+  animation: stamp 190ms var(--wait) cubic-bezier(0.5, 0, 0.9, 0.6) both;
+}
+
+/* ---- The price ---- */
+
+.price {
+  position: absolute;
+  left: 50%;
+  bottom: -22px;
+  display: grid;
+  place-items: center;
+  width: 132px;
+  height: 44px;
+  margin-left: -66px;
+  border: 2.5px solid var(--accent, #f4ece0);
+  border-radius: 22px;
+  background: #140b20;
+  transition: border-color 220ms;
+  animation: pop 320ms cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+
+.price img {
+  position: absolute;
+  top: 4.5px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  transition:
+    opacity 180ms,
+    transform 320ms cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+.price img[data-on="false"] {
+  opacity: 0;
+  transform: scale(0.6);
+}
+
+.amount {
+  color: #f4ece0;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  transform: translateX(calc(var(--lean) * -16px));
+  transition: transform 320ms cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+.amount span {
+  display: block;
+  animation: roll-in 150ms ease-out both;
+}
+
+/* ---- Clock and voice ---- */
+
+.clock {
+  width: 62%;
+  height: 6px;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: 3px;
+  background: rgb(236 228 250 / 0.14);
+  transition: opacity 200ms;
+}
+.clock > div {
+  height: 100%;
+  border-radius: 3px;
+  transition: background-color 200ms;
+}
+
+.call {
+  animation: pop 260ms cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+
+/* ---- The two sides ---- */
+
+.seat {
+  position: relative;
+  border: 1px solid var(--edge);
+  border-radius: 26px;
+  background: linear-gradient(155deg, var(--surface));
+  color: var(--ink);
+  transition: transform 260ms cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+.seat::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border: 3px solid var(--accent);
+  border-radius: 26px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms;
+}
+.seat[data-leading="true"] {
+  transform: translateY(-5px);
+}
+.seat[data-leading="true"]::after {
+  opacity: 1;
+}
+
+.violet {
+  --surface: #3a2369, #2b1950 50%, #20123c;
+  --edge: rgb(200 186 251 / 0.18);
+  --accent: #c8bafb;
+  --ink: #f4ece0;
+  --faint: rgb(244 236 224 / 0.7);
+  --line: rgb(244 236 224 / 0.14);
+  --chip: #f4ece0;
+  --on-chip: #140b20;
+}
+.cream {
+  --surface: #fbf4e7, #f1e6d3 50%, #e3d2b4;
+  --edge: rgb(255 255 255 / 0.5);
+  --accent: #e6c487;
+  --ink: #140b20;
+  --faint: rgb(20 11 32 / 0.62);
+  --line: rgb(20 11 32 / 0.13);
+  --chip: #140b20;
+  --on-chip: #f4ece0;
+}
+
+.won {
+  animation: roll-in 220ms ease-out both;
+}
+
+/* ---- The button ---- */
+
+.bid {
+  border-radius: 24px;
+  transition:
+    transform 160ms cubic-bezier(0.3, 1.5, 0.5, 1),
+    opacity 220ms;
+}
+.bid:active {
+  transform: scale(0.96);
+}
+
+/* ---- The results ---- */
+
+.chip {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  flex: none;
+  perspective: 300px;
+}
+.chip > span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  font-size: 16px;
+  font-weight: 900;
+  backface-visibility: hidden;
+  transition: transform 360ms cubic-bezier(0.33, 1, 0.68, 1);
+}
+.chip > span:first-child {
+  background: var(--line);
+  color: var(--faint);
+}
+.chip > span:last-child {
+  background: var(--chip);
+  color: var(--on-chip);
+  transform: rotateY(-180deg);
+}
+.chip[data-open="true"] > span:first-child {
+  transform: rotateY(180deg);
+}
+.chip[data-open="true"] > span:last-child {
+  transform: none;
+}
+
+.winner {
+  animation: pop 460ms cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+
+.glow {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 70%;
+  background: radial-gradient(48% 60% at 50% 22%, rgb(214 176 110 / 0.5), transparent);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 700ms;
+}
+.glow[data-on="true"] {
+  opacity: 1;
+}
+
+@keyframes deal {
+  from {
+    transform: translateY(-120cqh) rotate(-12deg);
+  }
+}
+@keyframes turn-in {
+  from {
+    opacity: 0;
+    transform: rotateY(-90deg);
+  }
+  1% {
+    opacity: 1;
+  }
+}
+@keyframes turn-away {
+  99% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: rotateY(90deg);
+  }
+}
+@keyframes stamp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) rotate(-7deg) scale(2.2);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) rotate(-7deg);
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+}
+@keyframes roll-in {
+  from {
+    opacity: 0;
+    transform: translateY(40%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lot,
+  .front,
+  .back,
+  .stamp,
+  .price,
+  .call,
+  .won,
+  .winner,
+  .amount span {
+    animation-duration: 1ms;
+    animation-delay: 0ms;
+  }
+}

@@ -4,7 +4,7 @@ import { EyeOff, Fingerprint } from "lucide-react";
 import { useState } from "react";
 
 import type { ImposterRoom } from "@/lib/imposter-room";
-import type { Translate } from "@/lib/imposter-room/translate";
+import type { Translate } from "@/lib/game-room/translate";
 import { cn } from "@/lib/utils";
 
 interface RoleCardProps {
