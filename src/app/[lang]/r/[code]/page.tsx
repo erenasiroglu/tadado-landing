@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import { cache } from "react";
 
+import type { Phone } from "@/components/game-room/AppInvite";
 import { GameRoom } from "@/components/game-room/GameRoom";
 import { getGameRoom } from "@/lib/game-room";
 import { getRoomCopy } from "@/lib/game-room/copy";
@@ -9,6 +11,11 @@ import { hasLocale } from "@/lib/i18n";
 import { normalizeShareCode } from "@/lib/share-links";
 
 export const dynamic = "force-dynamic";
+
+function getPhone(userAgent: string): Phone | null {
+  if (/android/i.test(userAgent)) return "android";
+  return /iphone|ipad|ipod/i.test(userAgent) ? "ios" : null;
+}
 
 /** One lookup per request, shared by the metadata and the page. */
 const findRoom = cache(async (code: string | null) =>
@@ -32,6 +39,7 @@ export default async function GameRoomPage({ params }: PageProps<"/[lang]/r/[cod
   const code = normalizeShareCode(rawCode);
   const room = await findRoom(code);
   const language = room?.language ?? lang;
+  const phone = getPhone((await headers()).get("user-agent") ?? "");
 
   return (
     <main className="flex flex-1 flex-col">
@@ -45,6 +53,7 @@ export default async function GameRoomPage({ params }: PageProps<"/[lang]/r/[cod
           room={room}
           copy={getRoomCopy(room, lang)}
           locale={lang}
+          phone={phone}
         />
       </div>
     </main>

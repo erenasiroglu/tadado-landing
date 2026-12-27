@@ -6,7 +6,13 @@
     "join_missing_title": "هذه الغرفة مغلقة",
     "join_missing_body": "اطلب رمزًا جديدًا من صديقك.",
     "join_own_game": "أنشئ لعبتك الخاصة",
-    "join_reconnecting": "في انتظار الاتصال"
+    "join_reconnecting": "في انتظار الاتصال",
+    "invited": "أنت مدعو إلى لعبة",
+    "app_better": "في التطبيق أصوات واهتزاز، واللعب أكثر سلاسة. التنزيل مجاني.",
+    "app_play": "العب في التطبيق",
+    "app_get": "تنزيل مجاني",
+    "app_have": "التطبيق عندي",
+    "app_skip": "المتابعة في المتصفح"
   },
   "de": {
     "room_your_name": "Dein Name",
@@ -15,7 +21,13 @@
     "join_missing_title": "Dieser Raum ist geschlossen",
     "join_missing_body": "Frag nach einem neuen Code.",
     "join_own_game": "Eigenes Spiel starten",
-    "join_reconnecting": "Warte auf Verbindung"
+    "join_reconnecting": "Warte auf Verbindung",
+    "invited": "Du bist zu einem Spiel eingeladen",
+    "app_better": "In der App gibt es Ton und Vibration, und alles läuft flüssiger. Der Download ist kostenlos.",
+    "app_play": "In der App spielen",
+    "app_get": "Kostenlos laden",
+    "app_have": "Ich habe die App",
+    "app_skip": "Im Browser weiter"
   },
   "el": {
     "room_your_name": "Το όνομά σου",
@@ -24,7 +36,13 @@
     "join_missing_title": "Αυτό το δωμάτιο έκλεισε",
     "join_missing_body": "Ζήτησε νέο κωδικό από τον φίλο σου.",
     "join_own_game": "Στήσε το δικό σου παιχνίδι",
-    "join_reconnecting": "Αναμονή για σύνδεση"
+    "join_reconnecting": "Αναμονή για σύνδεση",
+    "invited": "Σε κάλεσαν σε ένα παιχνίδι",
+    "app_better": "Στην εφαρμογή υπάρχουν ήχοι και δόνηση, και το παιχνίδι είναι πιο ομαλό. Η λήψη είναι δωρεάν.",
+    "app_play": "Παίξε στην εφαρμογή",
+    "app_get": "Δωρεάν λήψη",
+    "app_have": "Έχω την εφαρμογή",
+    "app_skip": "Συνέχεια στο πρόγραμμα περιήγησης"
   },
   "en": {
     "room_your_name": "Your name",
@@ -33,7 +51,13 @@
     "join_missing_title": "This room is closed",
     "join_missing_body": "Ask your friend for a new code.",
     "join_own_game": "Host your own game",
-    "join_reconnecting": "Waiting for connection"
+    "join_reconnecting": "Waiting for connection",
+    "invited": "You’re invited to a game",
+    "app_better": "The app has sound and haptics, and plays smoother. It’s free to download.",
+    "app_play": "Play in the app",
+    "app_get": "Download for free",
+    "app_have": "I have the app",
+    "app_skip": "Continue in browser"
   },
   "es": {
     "room_your_name": "Tu nombre",
@@ -42,7 +66,13 @@
     "join_missing_title": "Esta sala está cerrada",
     "join_missing_body": "Pide un código nuevo a tu amigo.",
     "join_own_game": "Crea tu propia partida",
-    "join_reconnecting": "Esperando conexión"
+    "join_reconnecting": "Esperando conexión",
+    "invited": "Te han invitado a una partida",
+    "app_better": "En la app hay sonido y vibración, y todo va más fluido. Descargarla es gratis.",
+    "app_play": "Jugar en la app",
+    "app_get": "Descargar gratis",
+    "app_have": "Ya tengo la app",
+    "app_skip": "Seguir en el navegador"
   },
   "fr": {
     "room_your_name": "Ton prénom",
@@ -51,7 +81,13 @@
     "join_missing_title": "Cette salle est fermée",
     "join_missing_body": "Demande un nouveau code à ton ami.",
     "join_own_game": "Lance ta propre partie",
-    "join_reconnecting": "En attente de connexion"
+    "join_reconnecting": "En attente de connexion",
+    "invited": "Tu es invité à une partie",
+    "app_better": "Dans l’app, il y a le son, les vibrations et un jeu plus fluide. Le téléchargement est gratuit.",
+    "app_play": "Jouer dans l’app",
+    "app_get": "Télécharger gratuitement",
+    "app_have": "J’ai déjà l’app",
+    "app_skip": "Continuer dans le navigateur"
   },
   "hi": {
     "room_your_name": "आपका नाम",
@@ -60,7 +96,13 @@
     "join_missing_title": "यह रूम बंद है",
     "join_missing_body": "अपने दोस्त से नया कोड माँगें।",
     "join_own_game": "अपना खेल शुरू करें",
-    "join_reconnecting": "कनेक्शन का इंतज़ार"
+    "join_reconnecting": "कनेक्शन का इंतज़ार",
+    "invited": "आपको एक गेम में बुलाया गया है",
+    "app_better": "ऐप में आवाज़ और वाइब्रेशन है, और गेम ज़्यादा स्मूद चलता है। डाउनलोड मुफ़्त है।",
+    "app_play": "ऐप में खेलें",
+    "app_get": "मुफ़्त डाउनलोड करें",
+    "app_have": "मेरे पास ऐप है",
+    "app_skip": "ब्राउज़र में जारी रखें"
   },
   "id": {
     "room_your_name": "Namamu",
@@ -69,7 +111,13 @@
     "join_missing_title": "Ruangan ini sudah ditutup",
     "join_missing_body": "Minta kode baru ke temanmu.",
     "join_own_game": "Buat permainanmu sendiri",
-    "join_reconnecting": "Menunggu koneksi"
+    "join_reconnecting": "Menunggu koneksi",
+    "invited": "Kamu diundang ke sebuah permainan",
+    "app_better": "Di aplikasi ada suara dan getaran, dan mainnya lebih lancar. Unduh gratis.",
+    "app_play": "Main di aplikasi",
+    "app_get": "Unduh gratis",
+    "app_have": "Aku sudah punya aplikasinya",
+    "app_skip": "Lanjut di browser"
   },
   "it": {
     "room_your_name": "Il tuo nome",
@@ -78,7 +126,13 @@
     "join_missing_title": "Questa stanza è chiusa",
     "join_missing_body": "Chiedi un nuovo codice al tuo amico.",
     "join_own_game": "Crea la tua partita",
-    "join_reconnecting": "In attesa di connessione"
+    "join_reconnecting": "In attesa di connessione",
+    "invited": "Ti hanno invitato a una partita",
+    "app_better": "Nell’app ci sono suoni e vibrazione, e il gioco è più fluido. Scaricarla è gratis.",
+    "app_play": "Gioca nell’app",
+    "app_get": "Scarica gratis",
+    "app_have": "Ho già l’app",
+    "app_skip": "Continua nel browser"
   },
   "ja": {
     "room_your_name": "あなたの名前",
@@ -87,7 +141,13 @@
     "join_missing_title": "このルームは閉じられています",
     "join_missing_body": "友だちに新しいコードを聞いてね。",
     "join_own_game": "自分でゲームを開く",
-    "join_reconnecting": "接続を待っています"
+    "join_reconnecting": "接続を待っています",
+    "invited": "ゲームに招待されています",
+    "app_better": "アプリなら音と振動つきで、もっとなめらかに遊べます。ダウンロードは無料です。",
+    "app_play": "アプリで遊ぶ",
+    "app_get": "無料でダウンロード",
+    "app_have": "アプリを持っています",
+    "app_skip": "ブラウザで続ける"
   },
   "ko": {
     "room_your_name": "이름",
@@ -96,7 +156,13 @@
     "join_missing_title": "닫힌 방이에요",
     "join_missing_body": "친구에게 새 코드를 물어보세요.",
     "join_own_game": "내 게임 만들기",
-    "join_reconnecting": "연결을 기다리는 중"
+    "join_reconnecting": "연결을 기다리는 중",
+    "invited": "게임에 초대받았어요",
+    "app_better": "앱에서는 소리와 진동이 있고 더 부드럽게 즐길 수 있어요. 다운로드는 무료예요.",
+    "app_play": "앱에서 플레이",
+    "app_get": "무료로 다운로드",
+    "app_have": "앱이 이미 있어요",
+    "app_skip": "브라우저에서 계속하기"
   },
   "nl": {
     "room_your_name": "Je naam",
@@ -105,7 +171,13 @@
     "join_missing_title": "Deze kamer is gesloten",
     "join_missing_body": "Vraag je vriend om een nieuwe code.",
     "join_own_game": "Start je eigen spel",
-    "join_reconnecting": "Wachten op verbinding"
+    "join_reconnecting": "Wachten op verbinding",
+    "invited": "Je bent uitgenodigd voor een spel",
+    "app_better": "In de app heb je geluid en trillingen, en speelt het soepeler. Downloaden is gratis.",
+    "app_play": "Speel in de app",
+    "app_get": "Gratis downloaden",
+    "app_have": "Ik heb de app al",
+    "app_skip": "Verder in de browser"
   },
   "pl": {
     "room_your_name": "Twoje imię",
@@ -114,7 +186,13 @@
     "join_missing_title": "Ten pokój jest zamknięty",
     "join_missing_body": "Poproś znajomego o nowy kod.",
     "join_own_game": "Stwórz własną grę",
-    "join_reconnecting": "Czekam na połączenie"
+    "join_reconnecting": "Czekam na połączenie",
+    "invited": "Masz zaproszenie do gry",
+    "app_better": "W aplikacji są dźwięki i wibracje, a gra działa płynniej. Pobranie jest darmowe.",
+    "app_play": "Graj w aplikacji",
+    "app_get": "Pobierz za darmo",
+    "app_have": "Mam już aplikację",
+    "app_skip": "Kontynuuj w przeglądarce"
   },
   "pt-BR": {
     "room_your_name": "Seu nome",
@@ -123,7 +201,13 @@
     "join_missing_title": "Esta sala foi fechada",
     "join_missing_body": "Peça um código novo pro seu amigo.",
     "join_own_game": "Crie seu próprio jogo",
-    "join_reconnecting": "Esperando conexão"
+    "join_reconnecting": "Esperando conexão",
+    "invited": "Você foi convidado para um jogo",
+    "app_better": "No app tem som e vibração, e o jogo é mais fluido. Baixar é grátis.",
+    "app_play": "Jogar no app",
+    "app_get": "Baixar grátis",
+    "app_have": "Já tenho o app",
+    "app_skip": "Continuar no navegador"
   },
   "ru": {
     "room_your_name": "Твоё имя",
@@ -132,7 +216,13 @@
     "join_missing_title": "Эта комната закрыта",
     "join_missing_body": "Попроси у друга новый код.",
     "join_own_game": "Создать свою игру",
-    "join_reconnecting": "Ждём соединения"
+    "join_reconnecting": "Ждём соединения",
+    "invited": "Тебя пригласили в игру",
+    "app_better": "В приложении есть звук и вибрация, и играть удобнее. Скачать можно бесплатно.",
+    "app_play": "Играть в приложении",
+    "app_get": "Скачать бесплатно",
+    "app_have": "Приложение уже есть",
+    "app_skip": "Продолжить в браузере"
   },
   "sv": {
     "room_your_name": "Ditt namn",
@@ -141,7 +231,13 @@
     "join_missing_title": "Det här rummet är stängt",
     "join_missing_body": "Be din vän om en ny kod.",
     "join_own_game": "Starta ett eget spel",
-    "join_reconnecting": "Väntar på anslutning"
+    "join_reconnecting": "Väntar på anslutning",
+    "invited": "Du är inbjuden till ett spel",
+    "app_better": "I appen finns ljud och vibration, och spelet flyter bättre. Den är gratis att ladda ner.",
+    "app_play": "Spela i appen",
+    "app_get": "Ladda ner gratis",
+    "app_have": "Jag har redan appen",
+    "app_skip": "Fortsätt i webbläsaren"
   },
   "th": {
     "room_your_name": "ชื่อของคุณ",
@@ -150,7 +246,13 @@
     "join_missing_title": "ห้องนี้ปิดแล้ว",
     "join_missing_body": "ขอโค้ดใหม่จากเพื่อน",
     "join_own_game": "สร้างเกมของคุณเอง",
-    "join_reconnecting": "กำลังรอการเชื่อมต่อ"
+    "join_reconnecting": "กำลังรอการเชื่อมต่อ",
+    "invited": "คุณได้รับเชิญให้มาเล่นเกม",
+    "app_better": "ในแอปมีเสียงและการสั่น เล่นได้ลื่นกว่า ดาวน์โหลดฟรี",
+    "app_play": "เล่นในแอป",
+    "app_get": "ดาวน์โหลดฟรี",
+    "app_have": "มีแอปอยู่แล้ว",
+    "app_skip": "เล่นต่อในเบราว์เซอร์"
   },
   "tr": {
     "room_your_name": "Adın",
@@ -159,7 +261,13 @@
     "join_missing_title": "Bu oda kapanmış",
     "join_missing_body": "Arkadaşından yeni kodu iste.",
     "join_own_game": "Kendi oyununu kur",
-    "join_reconnecting": "Bağlantı bekleniyor"
+    "join_reconnecting": "Bağlantı bekleniyor",
+    "invited": "Bir oyuna davetlisin",
+    "app_better": "Uygulamada ses ve titreşim var, oyun daha akıcı. İndirmesi ücretsiz.",
+    "app_play": "Uygulamada oyna",
+    "app_get": "Ücretsiz indir",
+    "app_have": "Uygulama bende var",
+    "app_skip": "Tarayıcıda devam et"
   },
   "vi": {
     "room_your_name": "Tên của bạn",
@@ -168,7 +276,13 @@
     "join_missing_title": "Phòng này đã đóng",
     "join_missing_body": "Hỏi bạn của bạn mã mới nhé.",
     "join_own_game": "Tự tạo trò chơi",
-    "join_reconnecting": "Đang chờ kết nối"
+    "join_reconnecting": "Đang chờ kết nối",
+    "invited": "Bạn được mời vào một ván chơi",
+    "app_better": "Ứng dụng có âm thanh, có rung và chơi mượt hơn. Tải về miễn phí.",
+    "app_play": "Chơi trong ứng dụng",
+    "app_get": "Tải miễn phí",
+    "app_have": "Tôi đã có ứng dụng",
+    "app_skip": "Tiếp tục trên trình duyệt"
   },
   "zh": {
     "room_your_name": "你的名字",
@@ -177,7 +291,13 @@
     "join_missing_title": "这个房间已关闭",
     "join_missing_body": "向朋友要一个新的二维码。",
     "join_own_game": "自己开一局",
-    "join_reconnecting": "正在等待连接"
+    "join_reconnecting": "正在等待连接",
+    "invited": "你被邀请加入一局游戏",
+    "app_better": "App 里有声音和振动，玩起来更流畅。免费下载。",
+    "app_play": "在 App 中玩",
+    "app_get": "免费下载",
+    "app_have": "我已有 App",
+    "app_skip": "在浏览器中继续"
   },
   "zh-TW": {
     "room_your_name": "你的名字",
@@ -186,6 +306,12 @@
     "join_missing_title": "這個房間已關閉",
     "join_missing_body": "向朋友要新的 QR Code。",
     "join_own_game": "自己開一局",
-    "join_reconnecting": "正在等待連線"
+    "join_reconnecting": "正在等待連線",
+    "invited": "你受邀加入一局遊戲",
+    "app_better": "App 裡有聲音和震動，玩起來更順暢。免費下載。",
+    "app_play": "在 App 中玩",
+    "app_get": "免費下載",
+    "app_have": "我已有 App",
+    "app_skip": "在瀏覽器中繼續"
   }
 }

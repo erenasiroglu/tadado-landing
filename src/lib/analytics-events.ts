@@ -71,6 +71,7 @@ export type DownloadSource =
   | "trending_deck"
   | "imposter_room"
   | "auction_room"
+  | "letter_room"
   | "ai_demo"
   | "share_link"
   | "halloween_event"

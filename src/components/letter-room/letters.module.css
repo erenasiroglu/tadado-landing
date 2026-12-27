@@ -1,0 +1,254 @@
+/* The duel from A to Z on a friend's phone: same wheel, colours and times as in the app. */
+
+.duel {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Snow would fall over the questions. */
+body:has(.duel) :global(.site-snowfall) {
+  display: none;
+}
+
+/* ---- Both players ---- */
+
+.seat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 56px;
+  padding: 0 12px;
+  border: 1px solid rgb(200 186 251 / 0.18);
+  border-radius: 22px;
+  background: linear-gradient(155deg, #3a2369, #2b1950 50%, #20123c);
+  color: #f4ece0;
+}
+.seat[data-side="1"] {
+  border-color: rgb(255 255 255 / 0.5);
+  background: linear-gradient(155deg, #fbf4e7, #f1e6d3 50%, #e3d2b4);
+  color: #140b20;
+}
+.score {
+  font-size: 26px;
+  font-weight: 900;
+  line-height: 36px;
+  font-variant-numeric: tabular-nums;
+  animation: pop 320ms cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+
+/* ---- The wheel ---- */
+
+.stage {
+  container-type: size;
+  display: grid;
+  flex: 1;
+  min-height: 0;
+  place-items: center;
+}
+.stage .wheel {
+  width: min(100cqw, 100cqh);
+}
+
+/* Runs clockwise in every language. */
+.wheel {
+  container-type: inline-size;
+  direction: ltr;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.letter {
+  /* Shares of the wheel's width, as in the app's `LetterWheel`. */
+  --size: min(9.6cqw, calc(284cqw / var(--count) * 0.86));
+  --angle: calc(360deg / var(--count) * var(--place));
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: var(--size);
+  height: var(--size);
+  margin: calc(var(--size) / -2);
+  border: 1.5px solid transparent;
+  border-radius: 50%;
+  background: rgb(200 186 251 / 0.13);
+  color: #c8bafb;
+  font-size: calc(var(--size) * 0.5);
+  font-weight: 700;
+  line-height: 1;
+  transform: rotate(var(--angle)) translateY(-45.2cqw) rotate(calc(-1 * var(--angle)));
+  transition:
+    transform 320ms cubic-bezier(0.3, 1.5, 0.5, 1),
+    background-color 220ms,
+    color 220ms;
+}
+.letter[data-tone="passed"] {
+  border-color: rgb(200 186 251 / 0.42);
+  background: transparent;
+}
+.letter[data-tone="0"] {
+  background: #c8bafb;
+  color: #140b20;
+}
+.letter[data-tone="1"] {
+  background: #e6c487;
+  color: #140b20;
+}
+.letter[data-now="true"] {
+  z-index: 1;
+  background: #f4ece0;
+  color: #140b20;
+  transform: rotate(var(--angle)) translateY(-45.2cqw) rotate(calc(-1 * var(--angle))) scale(1.36);
+}
+
+.middle {
+  position: absolute;
+  inset: 12%;
+  display: grid;
+  direction: inherit;
+  place-items: center;
+}
+.question {
+  width: 84%;
+  text-align: center;
+  animation: arrive 220ms ease-out both;
+}
+.now {
+  font-size: 18cqw;
+  font-weight: 900;
+  line-height: 1.3;
+}
+.clue {
+  font-size: clamp(14px, 5.2cqw, 21px);
+  font-weight: 600;
+  line-height: 1.36;
+  text-wrap: balance;
+}
+.answer {
+  display: inline-block;
+  max-width: 100%;
+  padding: 6px 18px;
+  border-radius: 18px;
+  background: #f4ece0;
+  color: #140b20;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+/* ---- Clock ---- */
+
+.clock {
+  width: 62%;
+  height: 6px;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: 3px;
+  background: rgb(236 228 250 / 0.14);
+}
+.clock > div {
+  height: 100%;
+  border-radius: 3px;
+  background: #f4ece0;
+}
+
+/* ---- Typing ---- */
+
+.controls {
+  container-type: inline-size;
+  transition: opacity 160ms;
+}
+.controls[inert] {
+  opacity: 0.16;
+}
+
+.boxes {
+  --box: min(42px, calc((100cqw - var(--gaps) * 5px) / var(--units)));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 49px;
+}
+.gap {
+  width: calc(var(--box) * 0.45);
+}
+.box {
+  display: grid;
+  place-items: center;
+  width: var(--box);
+  height: calc(var(--box) * 1.16);
+  border-radius: calc(var(--box) * 0.27);
+  background: rgb(200 186 251 / 0.12);
+  color: #140b20;
+  font-size: calc(var(--box) * 0.56);
+  font-weight: 900;
+  line-height: 1;
+}
+.box[data-kind="typed"] {
+  background: #f4ece0;
+}
+.box[data-kind="given"] {
+  background: #c8bafb;
+}
+.box[data-lit="true"] {
+  animation: wave 300ms calc(var(--place) * 26ms) ease-out;
+}
+.wrong {
+  animation: shake 280ms ease-in-out;
+}
+
+.key {
+  border: 1px solid rgb(200 186 251 / 0.16);
+  border-radius: 16px;
+  background: rgb(200 186 251 / 0.1);
+  color: #f4ece0;
+  font-weight: 700;
+  transition: transform 120ms;
+}
+.key:active {
+  background: rgb(200 186 251 / 0.26);
+  transform: scale(0.96);
+}
+.key:disabled {
+  opacity: 0.22;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.5);
+  }
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes wave {
+  40% {
+    transform: translateY(-9px);
+  }
+}
+@keyframes shake {
+  20%,
+  60% {
+    transform: translateX(-9px);
+  }
+  40%,
+  80% {
+    transform: translateX(9px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .box,
+  .wrong,
+  .score,
+  .question {
+    animation: none;
+  }
+}

@@ -73,7 +73,7 @@ export function AuctionGame({ token, language, t, onGone, storeLinks }: RoomGame
         language={language}
         t={t}
         isOffline={isOffline}
-        onBid={() => void bid()}
+        onBid={bid}
       />
     );
   }

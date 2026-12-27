@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import { useCallback, useMemo, useState, type ReactNode } from "react";
 
 import { TrackedOutboundLink } from "@/components/analytics/TrackedOutboundLink";
+import { AppInvite, type Phone } from "@/components/game-room/AppInvite";
 import { Note, RoomButton, RoomInput, RoomScreen } from "@/components/game-room/RoomParts";
 import { saveRoomToken, useRoomToken } from "@/components/game-room/room-token";
 import { StoreBrandIcon } from "@/components/icons/StoreBrandIcon";
@@ -13,6 +14,7 @@ import { getGameRoom, type GameRoom as Room } from "@/lib/game-room";
 import { createTranslate, type RoomCopy, type Translate } from "@/lib/game-room/translate";
 import type { Locale } from "@/lib/i18n";
 import { joinImposterRoom } from "@/lib/imposter-room";
+import { joinLetterRoom } from "@/lib/letter-room";
 import { getAppStoreUrl, getPlayStoreUrl } from "@/lib/store-links";
 
 type RoomGameName = Room["game"];
@@ -27,6 +29,12 @@ export interface RoomGameProps {
   /** Under the result: where to get the app. */
   storeLinks: ReactNode;
 }
+
+const DOWNLOAD_SOURCES: Record<RoomGameName, DownloadSource> = {
+  imposter: "imposter_room",
+  auction: "auction_room",
+  letters: "letter_room",
+};
 
 /** Each game loads only its own code. Names are as long as the app allows them. */
 const GAMES = {
@@ -46,6 +54,14 @@ const GAMES = {
     nameMaxLength: 14,
     picture: "/images/auction/bidder.webp",
   },
+  letters: {
+    Game: dynamic(() =>
+      import("@/components/letter-room/LetterGame").then(({ LetterGame }) => LetterGame),
+    ),
+    join: joinLetterRoom,
+    nameMaxLength: 14,
+    picture: "/images/auction/bidder.webp",
+  },
 } as const;
 
 interface GameRoomProps {
@@ -55,14 +71,17 @@ interface GameRoomProps {
   copy: RoomCopy;
   /** Site locale: picks the store page. */
   locale: Locale;
+  /** Null on a computer, where there is no app to open. */
+  phone: Phone | null;
 }
 
-/** Joins a game that a friend hosts in the app. Nothing to install, no account. */
-export function GameRoom({ code, room, copy, locale }: GameRoomProps) {
+/** Joins a game that a friend hosts in the app: in the app too, or right here without it. */
+export function GameRoom({ code, room, copy, locale, phone }: GameRoomProps) {
   const language = room?.language ?? locale;
   const t = useMemo(() => createTranslate(copy, language), [copy, language]);
   const token = useRoomToken(code);
   const [isClosed, setIsClosed] = useState(room === null);
+  const [staysInBrowser, setStaysInBrowser] = useState(phone === null);
 
   /** The host closed the room, or only removed this player: then they may come back. */
   const handleGone = useCallback(async () => {
@@ -71,11 +90,12 @@ export function GameRoom({ code, room, copy, locale }: GameRoomProps) {
     saveRoomToken(code, null);
   }, [code]);
 
+  const downloadSource = DOWNLOAD_SOURCES[room?.game ?? "imposter"];
   const storeLinks = (
     <StoreLinks
       label={t("join_own_game")}
       locale={locale}
-      downloadSource={room?.game === "auction" ? "auction_room" : "imposter_room"}
+      downloadSource={downloadSource}
     />
   );
 
@@ -84,6 +104,18 @@ export function GameRoom({ code, room, copy, locale }: GameRoomProps) {
       <RoomScreen title={t("join_missing_title")} footer={storeLinks}>
         <Note>{t("join_missing_body")}</Note>
       </RoomScreen>
+    );
+  }
+  if (!token && phone && !staysInBrowser) {
+    return (
+      <AppInvite
+        code={code}
+        phone={phone}
+        locale={locale}
+        downloadSource={downloadSource}
+        t={t}
+        onSkip={() => setStaysInBrowser(true)}
+      />
     );
   }
   if (!token) {
